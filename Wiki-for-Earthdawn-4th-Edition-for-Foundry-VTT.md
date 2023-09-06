@@ -5,11 +5,11 @@ on the following pages you will find an introduction about the system functional
 ## System Functionality
 
 * Actor
-*   PC
-*   NPCs
-*   Creatures
+**   PC
+**   NPCs
+**   Creatures
 * Itmes
-*   Weapons
+**   Weapons
   
 
 ## Change Logs
