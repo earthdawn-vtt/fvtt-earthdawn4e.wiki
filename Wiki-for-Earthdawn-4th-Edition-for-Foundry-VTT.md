@@ -19,7 +19,7 @@ on the following pages you will find an introduction about the system functional
   * PC
   * NPCs
   * Creatures
-* Itmes
+* Items
   * Namegiver
   * Disciplines
   * Weapons
