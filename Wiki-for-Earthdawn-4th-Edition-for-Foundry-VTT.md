@@ -1,6 +1,6 @@
 Welcome to the wiki of the Earthdawn 4th Edition V2 for Foundry VTT. This second version of the Foundry VTT system was created after about two years of experience with Foundry VTT. We decided to do a complete overhaul instead of a big refactoring.
 
-on the following pages you will find an introduction about the system functionality, configuration - and setup support change logs for every version, as well as a roadmap for planned features. 
+on the following pages you will find an introduction about the system functionality, supported Modules, configuration - and setup support change logs for every version, as well as a roadmap for planned features. 
 
 ## System Functionality
 
@@ -36,10 +36,33 @@ on the following pages you will find an introduction about the system functional
   * Effect carrier
   * Fractions
   * Thread items
-* System Settings
+  * Earthdawn Active Effects
 
-### 
-  
+### Actual Play
+
+* Dice Rolling
+* Attacks
+* Raw Spell casting
+* Grimoire Casting
+* Matrix Casting
+  * attune Matrix
+  * Matrix Casting
+* Reactions
+* Social Interactions
+* Damage workflow
+* Usage of EAEs
+* Makros
+
+### Game Master Play
+
+* Request Roll
+* Combat Tracker
+
+## Supported Modules
+
+* Token Action Hud
+* Automatic Animations
+* SecondSteps2Foundry
 
 ## Change Logs
 
