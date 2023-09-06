@@ -4,23 +4,52 @@ on the following pages you will find an introduction about the system functional
 
 ## System Functionality
 
+### System Basics
+
+* System Settings & Configurations
+  * Dice - System
+  * Split modes
+  * Amount Tracking
+  * Dark Mode
+  * Earthdawn Active Effects
+  * Key Words
+  * Languages
+  * Coinage
 * Actor
   * PC
   * NPCs
   * Creatures
 * Itmes
+  * Namegiver
+  * Disciplines
   * Weapons
+  * Armor
+  * Shields
+  * Equipment's
+  * Talents
+  * Skills
+  * Devotions
+  * Knacks
+  * Spells
+  * Matrices
+  * Poisons
+  * Effect carrier
+  * Fractions
+  * Thread items
+* System Settings
+
+### 
   
 
 ## Change Logs
 
-- Change Log V0.0.1
-- Change Log V0.0.2
-- Change Log V0.0.3
-- Change Log V0.0.4
-- Change Log V0.0.5
-- Change Log V0.0.6
-- Change Log V0.0.7
-- Change Log V0.0.8
-- Change Log V0.0.9
-- Change Log V0.1.0
+* Change Log V0.0.1
+* Change Log V0.0.2
+* Change Log V0.0.3
+* Change Log V0.0.4
+* Change Log V0.0.5
+* Change Log V0.0.6
+* Change Log V0.0.7
+* Change Log V0.0.8
+* Change Log V0.0.9
+* Change Log V0.1.0
