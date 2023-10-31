@@ -1,7 +1,7 @@
 ### System Basics
 
 * System Settings & Configurations
-  #### [Dice - System](Dice-System)
+  *[Dice - System](Dice-System)
   * Split modes
   * Amount Tracking
   * Dark Mode
