@@ -1,7 +1,7 @@
 ### System Basics
 
 * System Settings & Configurations
-  * Dice - System
+  * [Dice - System](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Dice-System)
   * Split modes
   * Amount Tracking
   * Dark Mode
