@@ -54,4 +54,4 @@
 
 ### Automatic calculations
 
-* Durability
+* [Durability](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Durability-calculation)
