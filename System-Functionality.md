@@ -51,3 +51,7 @@
 
 * Request Roll
 * Combat Tracker
+
+### Automatic calculations
+
+* Durability
