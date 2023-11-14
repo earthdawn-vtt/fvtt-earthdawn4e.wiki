@@ -9,10 +9,10 @@ the death rating will receive another bonus equal to the highest discipline Circ
 
 Durability bonuses from Items or pattern threads will increase death and unconscious rating by the highest rank/circle of all durability items multiplied by the Durability bonus
 
-example:
+### Example
 Todward is a Warrior C 5 (durability 7) and a wizard C7 (Durability 3) and a questor of Floranuus Rank 6 with Durability Devotion Rank 6 (Durability 5). In addition he has woven a pattern thread of thread rank 2 to increase Durability (2)
 
-### Calculation
+#### Calculation
 
 Maximum Circle/Rank => 7
 
