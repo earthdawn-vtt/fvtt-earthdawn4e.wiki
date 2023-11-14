@@ -1,5 +1,7 @@
 Durability in the Earthdawn Foundry system will be calculated as followed:
+
 Disciplines and Devotions with a Durability value > 0 are considered for the calculation.
+
 The highest Circle or the highest durability value rank of a devotion will set the Limit for the Durability Rate multiplier
 the highest durability value will be multiplied by the acording circle/rank. The circle/rank will reduce the durability Rate multiplieer
 now the second highest durability value will be multiplied by the according cirlce/rank (maximum the left over Durability Rate multiplier) and so on, until the durability Rate multiplier reaches 0
