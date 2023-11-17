@@ -14,6 +14,7 @@
   * NPCs
   * Creatures
 * Items
+  * [physical Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Physical-Items)
   * Namegiver
   * Disciplines
   * Weapons
