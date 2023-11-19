@@ -1,3 +1,5 @@
+### Calculation
+
 Durability in the Earthdawn Foundry system will be calculated as followed:
 
 Disciplines and Devotions with a Durability value > 0 are considered for the calculation.
