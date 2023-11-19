@@ -11,6 +11,11 @@ the death rating will receive another bonus equal to the highest discipline Circ
 
 Durability bonuses from Items or pattern threads will increase death and unconscious rating by the highest rank/circle of all durability items multiplied by the Durability bonus
 
+#### see clarification from errata ([official Earthdawn Errata](https://docs.google.com/document/d/1ts_bx53HtB5-ThUxzHFsCPM4-g9wjIzHdJLdGy4XcfY/edit))
+_Clarification: When Durability is improved through the use of thread magic (e.g. pattern items or thread items), the adept’s highest Circle is effectively increased by the bonus for determining their Durability. For example, Beispeil has a Band of the Elements, which gives them +1 Durability. Their highest Circle is in Example (Circle 7). This improves them to Circle 8 for the purposes of determining their Durability._
+
+_Note: the increase to Death Rating from Circle is not from Durability._
+
 ### Example
 Todward is a Warrior C 5 (durability 7) and a wizard C7 (Durability 3) and a questor of Floranuus Rank 6 with Durability Devotion Rank 6 (Durability 5). In addition he has woven a pattern thread of thread rank 2 to increase Durability (2)
 
