@@ -61,7 +61,7 @@ included the different step tables form the  first-, classic-, third- and fourth
 * Classic edition step table [#131](https://github.com/patrickmohrmann/earthdawn4eV2/issues/131)
 * First edition step table [#130](https://github.com/patrickmohrmann/earthdawn4eV2/issues/130)
 
-### Dark Mode
+### [Dark Mode](#anchorLink)
 include a slider, which can be changed per client (user) to set the Dark Mode from Normal (1) to Dark (10) [#223](https://github.com/patrickmohrmann/earthdawn4eV2/issues/223)
 
 **Add Pictures from 1 and 10**
