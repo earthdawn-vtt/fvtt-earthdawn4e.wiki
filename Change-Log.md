@@ -1,4 +1,4 @@
-# General system setup(#anchorLink)
+# General system setup (#anchorLink)
 the first version of the Earthdawn4e System contains the following content:
 
 ## System Settings and Configurations
