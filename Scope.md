@@ -73,11 +73,11 @@ Every Workflow will be supported by a small tour
 
 #### Chat
 
-##### Roll Dice from Dice Symbol #138
+##### Roll Dice from Dice Symbol [#138](https://github.com/patrickmohrmann/earthdawn4eV2/issues/138)
 
 if the dice symbol is clicked, prompt will open with the option to roll a Step. In addition to the Step it is possible to use x amount of Karma or Devotion with changeable steps (karma step is by default 4 and devotion step is by default 3).
 
-##### Roll Dice from Chat #137
+##### Roll Dice from Chat [#137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/137)
 
 it is possible to roll any step from the chat by either using the foundry standard functionality to enter `/r 1d10x+1d8x` the x will let the dice explode. or to enter `/s 15` to roll a step 15. In addition it is possible to enter more than one step like `/s 15+4+8` which will roll Step 15 & Step 4 and Step 8 and sums up the result.
 
