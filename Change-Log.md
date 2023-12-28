@@ -37,7 +37,7 @@ the first version of the Earthdawn4e System contains the following content:
 
 ## System Settings and Configurations
 
-### Step Table (Global)
+### [[Step Table (Global)|sonstwas]]
 included the different step tables form the  first-, classic-, third- and fourth edition
 * Fourth edition step table [#133](https://github.com/patrickmohrmann/earthdawn4eV2/issues/133)
 * Third edition step table [#132](https://github.com/patrickmohrmann/earthdawn4eV2/issues/132)
