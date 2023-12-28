@@ -65,8 +65,26 @@ there are four different step tables available for the different Earthdawn Versi
 
 For user who prefer a dark mode UI, this slider provides a 10 step option from the default ui to a total black background and white letters.
 The UI is automatically responding to the movement of the slider. No reload is necessary to see the changes 
-
 [#329](https://github.com/patrickmohrmann/earthdawn4eV2/issues/329) (open)
+
+### Legend Point Tracking
+
+#### Attribute Enhancement [#330](https://github.com/patrickmohrmann/earthdawn4eV2/issues/330) (Open)
+
+there are several options for Attribute Enhancement. 
+* Pay Legend points without a limit when to do it
+* Pay Legend Points limited to one Attribute per Circle
+* One Free Attribute Point per circle
+
+#### Talent enhancement
+
+#### Skill enhancement
+
+#### Circle enhancement
+
+##### all Talents for circle enhancement [#331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/331) (open)
+
+this option enables the circle enhancement, if a number of Talents have reached a certain rank, no matter the Tier or if they are optional or discipline. The Rules for this option are to be found in the Players Guide P.~453 with the title **Using All Talents To Advance**
 
 ## Change Log
 
