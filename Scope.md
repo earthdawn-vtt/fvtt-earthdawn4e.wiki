@@ -35,6 +35,22 @@ Every workflow shall be supported by an individual tour
 
 # Sidebar
 
+## Chat
+
+### Roll Dice from Dice Symbol [#138](https://github.com/patrickmohrmann/earthdawn4eV2/issues/138)
+
+if the dice symbol is clicked, prompt will open with the option to roll a Step. In addition to the Step it is possible to use x amount of Karma or Devotion with changeable steps (karma step is by default 4 and devotion step is by default 3).
+
+Image to be changed with dialog
+![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/c53ed2f4-f092-402e-9398-4be62839f5de)
+
+
+### Roll Dice from Chat [#137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/137)
+
+it is possible to roll any step from the chat by either using the foundry standard functionality to enter `/r 1d10x+1d8x` the x will let the dice explode. or to enter `/s 15` to roll a step 15. In addition it is possible to enter more than one step like `/s 15+4+8` which will roll Step 15 & Step 4 and Step 8 and sums up the result.
+![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/811bb454-2f4c-423b-8ffd-e80ccce824b6)
+
+
 ## System Settings
 
 the Earthdawn system has its own section for in the system settings. There are Settings which are **Global**, which means they count for every Actor/User and there are **Client** settings, which can be set by every User individually. Global settings are only editable by the Gamemaster. Each setting is marked with either (Global) or (Client) right next to the header.
@@ -73,13 +89,7 @@ Every Workflow will be supported by a small tour
 
 #### Chat
 
-##### Roll Dice from Dice Symbol [#138](https://github.com/patrickmohrmann/earthdawn4eV2/issues/138)
 
-if the dice symbol is clicked, prompt will open with the option to roll a Step. In addition to the Step it is possible to use x amount of Karma or Devotion with changeable steps (karma step is by default 4 and devotion step is by default 3).
-
-##### Roll Dice from Chat [#137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/137)
-
-it is possible to roll any step from the chat by either using the foundry standard functionality to enter `/r 1d10x+1d8x` the x will let the dice explode. or to enter `/s 15` to roll a step 15. In addition it is possible to enter more than one step like `/s 15+4+8` which will roll Step 15 & Step 4 and Step 8 and sums up the result.
 
 #### Encounter
 
