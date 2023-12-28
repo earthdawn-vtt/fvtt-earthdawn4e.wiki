@@ -37,15 +37,47 @@ Every workflow shall be supported by an individual tour
 
 ## System Settings
 
-### Change Log
+the Earthdawn system has its own section for in the system settings. There are Settings which are **Global**, which means they count for every Actor/User and there are **Client** settings, which can be set by every User individually. Global settings are only editable by the Gamemaster. Each setting is marked with either (Global) or (Client) right next to the header.
 
-### Help
+### Step Table (Global)
 
-### Bug Report
+there are four different step tables available for the different Earthdawn Version since 1990. The First Edition, Classic Edition, Third Edition and Fourth Edition.
 
-### Tours
+### Dark Mode (Client)
 
-### Community
+For user who prefer a dark mode UI, this slider provides a 10 step option from the default ui to a total black background and white letters.
+
+## Change Log
+
+the Change log option is a link to the change log of the current version. inside the Change log, it is possible to navigate to older versions as well
+
+## Help
+
+### Find Support
+
+this section provides all necessary links to youtube, discord etc.
+
+### How to Manual
+
+In addition to the **Find Support** Section, there is another one which links to the user Manual and points to the Tours
+
+## Bug Report
+
+A direct link to the Github to create Bugs or Feature Requests 
+
+## Tours
+
+Every Workflow will be supported by a small tour
+
+### Sidebar
+
+#### Scenes
+
+#### 
+
+#### 
+
+## Community
 
 
 ***
