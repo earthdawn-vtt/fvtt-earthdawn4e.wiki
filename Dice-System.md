@@ -1,1 +1,0 @@
-Over the last editions of the Earthdawn system, there were some changes to the step/dice tables. The GM has the option to chose the prefered Dice/Step version from the System Setting **Step-Table (Global)**. The default is Fourth Edition.
