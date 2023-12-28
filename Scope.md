@@ -64,7 +64,9 @@ there are four different step tables available for the different Earthdawn Versi
 ### Dark Mode (Client) [#223](https://github.com/patrickmohrmann/earthdawn4eV2/issues/223) (closed)
 
 For user who prefer a dark mode UI, this slider provides a 10 step option from the default ui to a total black background and white letters.
-The UI is automatically responding to the movement of the slider. No reload is necessary to see the changes [#329](https://github.com/patrickmohrmann/earthdawn4eV2/issues/329) (open)
+The UI is automatically responding to the movement of the slider. No reload is necessary to see the changes 
+
+[#329](https://github.com/patrickmohrmann/earthdawn4eV2/issues/329) (open)
 
 ## Change Log
 
