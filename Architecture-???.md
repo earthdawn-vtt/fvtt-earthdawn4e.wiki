@@ -1,10 +1,13 @@
-Brainstorming:
+# Introduction
 
-workflow differentiation:
+this document is a quick overview for externals or as a reminder how workflows are triggered, processed etc.
 
-Rolls:
+## Triggering Roll Prompts
 
-all data preparation will be handled somewhere inside the actor.
+### Attribute test
 
-the dice rolling will be a small function getting only the inputs from the actor preparation,
-followed by the toMessage function which will handle all the Chat relevant information.
+Attribue Tests are triggerd by an HTML listener:
+
+"table.table__attribute .rollable"
+
+located in module/applications/actor/base-sheet.mjs
