@@ -16,8 +16,12 @@ Arbitrary tests are triggered, from the dice symbol in the Chat Sidebar.
 
 under hooks.once
 `// Listen for dice icon click`
+
     `const diceIconSelector = '#chat-controls i.fas.fa-dice-d20';`
+
     `$( document ).on( 'click', diceIconSelector, () => {`
+
       `rollArbitrary();`
+
     `} );`
 
