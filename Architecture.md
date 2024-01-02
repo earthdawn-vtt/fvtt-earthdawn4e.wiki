@@ -15,6 +15,7 @@ Attribue Tests are triggerd by an HTML listener:
 Arbitrary tests are triggered, from the dice symbol in the Chat Sidebar.
 
 under hooks.once
+
 `// Listen for dice icon click`
 
     `const diceIconSelector = '#chat-controls i.fas.fa-dice-d20';`
@@ -24,4 +25,6 @@ under hooks.once
       `rollArbitrary();`
 
     `} );`
+
+the roll-prompt html file filters out the options for strain and modifier
 
