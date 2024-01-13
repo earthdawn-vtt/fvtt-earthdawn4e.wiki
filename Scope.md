@@ -1,5 +1,7 @@
 # Introduction
 
+https://docs.google.com/document/d/16wvk5lI6LzQEs-MSf0_2LlK7M9pranBdgXouwIhdLfc/edit?usp=sharing
+
 The Earthdawn Version Second System for Foundry VTT was started with the Idea in mind to rethink the approach of the first Version, which was rather an step by step approach than planned or thought through. 
 The V2 leans more heavily on the dataModel Foundry supports and relies heavily on Earthdawn Active Effects to handle all special modifiers.
 
