@@ -29,7 +29,7 @@ the Recovery type has a value from 0 to 6, this are the effects behind the numbe
 
 | recovery property Value  | description/example | Recovery required | Step | roll type|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 0  | not a healing item | no  | no  | none  |
+| 0  | not a healing item | no  | no  | item |
 | 1  | pure healing  | no | arbitrary step  | recovery |
 | 2  | Booster Potion  | yes  | arbitrary step + Toughness  | recovery  |
 | 3  | Healing Potion | yes/no | arbitrary step + Toughness or arbitrary step  | recovery   |
