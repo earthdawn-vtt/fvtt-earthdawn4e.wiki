@@ -27,7 +27,7 @@ all physical items have a field **usable** which enables the item to be rolled l
 
 the Recovery type has a value from 0 to 6, this are the effects behind the numbers:
 
-| recovery property Value  | description | Recovery required | Step | roll type|
+| recovery property Value  | description/example | Recovery required | Step | roll type|
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 0  | not a healing item | no  | no  | none  |
 | 1  | pure healing  | no | arbitrary step  | recovery |
