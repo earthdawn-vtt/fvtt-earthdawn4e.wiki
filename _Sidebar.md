@@ -51,7 +51,7 @@ System Design Description
 
 * character Creation
 * character Advancement
-* Item weight calculation
+* [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Item-weight-calculation)
 * arbitrary Rolls
 * ability rolls
 * attack rolls
