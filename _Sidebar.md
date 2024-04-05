@@ -6,62 +6,62 @@ System Design Description
 
 
 # settings
-- System Settings
-- Tours
+- [System Settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)
+- [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Tours)
 
 # actors
-* Characters
-* NPCs
-* Creatures
-* Spirits
-* Dragons
-* Horrors
-* Vehicles
-* Groups
-* Traps
-* Loot
+* [Characters](
+* [NPCs](
+* [Creatures](
+* [Spirits](
+* [Dragons](
+* [Horrors](
+* [Vehicles](
+* [Groups](
+* [Traps](
+* [Loot](
 
 # items
-* armor
-* weapon
-* shield
-* equipment
-* talent
-* skill
-* devotion
-* knack
-* karma knack
-* maneuver knack
-* spell knack
-* spell
-* binding secrets
-* attacks
-* powers
-* maneuvers
-* shipweapons
-* poisons/diseases
-* curse/mark
-* thread
-* special ability
-* effect
-* matrix
+* [armor](
+* [weapon](
+* [shield](
+* [equipment](
+* [talent](
+* [skill](
+* [devotion](
+* [knack](
+* [karma knack](
+* [maneuver knack](
+* [spell knack](
+* [spell](
+* [binding secrets](
+* [attacks](
+* [powers](
+* [maneuvers](
+* [shipweapons](
+* [poisons/diseases](
+* [curse/mark](
+* [thread](
+* [special ability](
+* [effect](
+* [matrix](
 
 
 # Game mechanics
 
-* character Creation
-* character Advancement
+* [character Creation](
+* [character Advancement](
 * [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Item-weight-calculation)
-* arbitrary Rolls
-* ability rolls
-* attack rolls
-* reactions
-* spell casting
+* [arbitrary Rolls](
+* [ability rolls](
+* [attack rolls](
+* [reactions](
+* [spell casting](
 
 # advanced game mechanics
 
-* create hooks
-* create effects 
+* [create hooks](
+* [create effects](
 
 # supported Modules
 
