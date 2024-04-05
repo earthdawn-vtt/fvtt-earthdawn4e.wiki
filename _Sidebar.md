@@ -1,16 +1,67 @@
 de / en / fr / pl
+
 check out how this lang stuff works by cloning the wiki locally of https://github.com/Plushtoast/dsa5-foundryVTT/wiki
 
 System Design Description
 
 
 # settings
+- System Settings
+- Tours
 
 # actors
+* Characters
+* NPCs
+* Creatures
+* Spirits
+* Dragons
+* Horrors
+* Vehicles
+* Groups
+* Traps
+* Loot
 
 # items
+* armor
+* weapon
+* shield
+* equipment
+* talent
+* skill
+* devotion
+* knack
+* karma knack
+* maneuver knack
+* spell knack
+* spell
+* binding secrets
+* attacks
+* powers
+* maneuvers
+* shipweapons
+* poisons/diseases
+* curse/mark
+* thread
+* special ability
+* effect
+* matrix
 
-# workflows
+
+# Game mechanics
+
+* character Creation
+* character Advancement
+* Item weight calculation
+* arbitrary Rolls
+* ability rolls
+* attack rolls
+* reactions
+* spell casting
+
+# advanced game mechanics
+
+* create hooks
+* create effects 
 
 # supported Modules
 
