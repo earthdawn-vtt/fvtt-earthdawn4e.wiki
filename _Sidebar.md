@@ -54,7 +54,7 @@ System Design Description
 * [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Item-weight-calculation)
 * [arbitrary Rolls](
 * [ability rolls](
-* [attack rolls](
+* [attack rolls](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-attack-workflow)
 * [reactions](
 * [spell casting](
 
