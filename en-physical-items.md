@@ -21,7 +21,6 @@ the amount of items will be tracked if the _Ammo tracking_ system setting is act
 
 all physical items have a field **usable** which enables the item to be rolled like an Ability. If this field is checked, a few additional options appear:
 * arbitrary step (the basic step used for the roll)
-* action (the type of action the activation costs)
 * recovery type (for abilities and healing potions, this menu provides different options (see below).
 
 the Recovery type has a value from 0 to 6, this are the effects behind the numbers:
