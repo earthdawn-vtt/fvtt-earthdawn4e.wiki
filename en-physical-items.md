@@ -8,7 +8,6 @@ Physical Items are **Armor**, **Equipment**, **Shields** and **Weapons**, those 
 * Blood Magic Damage
 * Usable item check box
 * * arbitrary Step
-* * action
 * * recovery value
 * Equipped status
 
