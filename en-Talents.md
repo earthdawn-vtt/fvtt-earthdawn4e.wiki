@@ -1,5 +1,5 @@
 Talents are the main ability of adapt Characters. 
-All talents will be divided by category on the Actor sheet and/or the circle. this is a client configuration each user can decide (see [system settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)). 
+All talents will be shown in the talent tab of the main section. The view of the talents can be selected by every user in the system settings (see [system settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)).
 
 By hovering over an talent entry (except for the icon) a light dice symbol will appear turning at instead of the talent icon. if hovered over that (or the talent icon itself) a black dice icon will appear instead and the name of the talent will be highlighted. This will not be the case if the talent is not configured to be used.
 
