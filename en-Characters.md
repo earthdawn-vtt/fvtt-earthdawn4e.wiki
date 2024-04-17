@@ -1,0 +1,1 @@
+Actors of type Character are meant to be used by Players. 
