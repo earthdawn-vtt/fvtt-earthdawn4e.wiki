@@ -2,7 +2,7 @@ Actors of type Character (further only referred as Character) are meant to be us
 
 ###Place 1
 
-link: [Go to Heading section] (#-this-is-a-heading)
+link: [Go to Heading section](#-this-is-a-heading)
 heading: 
 
 
