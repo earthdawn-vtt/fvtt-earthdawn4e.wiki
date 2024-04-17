@@ -12,4 +12,33 @@ awef
  awefa wefawef 
  awefa wefawef 
 
+
+
+awef
+awe
+fa
+wef
+awef
+a
+we
+f
+awef
+aw
+ef
+aw
+ef
+awef
+aw
+ef
+awef 
+awef 
+wef
+aw f
+aw
+e f
+aef 
+aw
+ef
+ awef
+
 ### Character Generation (#CharGen)
