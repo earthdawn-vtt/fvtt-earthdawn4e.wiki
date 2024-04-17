@@ -27,7 +27,7 @@ System Design Description
 * [weapon](
 * [shield](
 * [equipment](
-* [talent](
+* [talent](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-talents)
 * [skill](
 * [devotion](
 * [knack](
