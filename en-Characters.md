@@ -2,6 +2,12 @@ Actors of type Character (further only referred as Character) are meant to be us
 
 ###Place 1
 
+link: [Go to Heading section] (#-this-is-a-heading)
+heading: 
+
+
+
+
 Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
 * aölskjdfölasjkdfölak efa wef
 * awef
@@ -46,7 +52,7 @@ Hello, this is some text to fill in this, [here](#place-2), is a link to the sec
 
 ##Title
 
-
+# This is a heading
 
 ###Place 2
 
