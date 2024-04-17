@@ -35,8 +35,8 @@ the main tab contains the Attributes of a Character, including:
 * an option to trigger Legend Point tracking (see [Legend Point Tracking](#lptracking))
 ![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/d239fd7e-000d-4741-8b41-b6245f53c712)
 
-If a user is clicking the dice symbol, an Attriute Roll is triggered
-
+If a user is clicking the dice symbol, an [attribute roll](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Attribute-Workflow) is triggered. 
+the information about the increases is showing one star for each increase. 
 
 #### Talents
 #### Skills
