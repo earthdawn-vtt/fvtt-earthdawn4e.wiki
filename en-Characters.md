@@ -2,7 +2,7 @@ Actors of type Character (further only referred as Character) are meant to be us
 
 ###Place 1
 
-Hello, this is some text to fill in this, [here](#place2), is a link to the second place.
+Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
 * aölskjdfölasjkdfölak efa wef
 * awef
 *  awefa wefawef 
