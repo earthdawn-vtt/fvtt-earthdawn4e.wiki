@@ -10,16 +10,16 @@ System Design Description
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Tours)
 
 # actors
-* [Characters](
-* [NPCs](
-* [Creatures](
-* [Spirits](
-* [Dragons](
-* [Horrors](
-* [Vehicles](
-* [Groups](
-* [Traps](
-* [Loot](
+* [Characters](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Characters)
+* [NPCs](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-NPCs)
+* [Creatures](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creatures)
+* [Spirits](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Spirits)
+* [Dragons](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Dragons)
+* [Horrors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Horrors)
+* [Vehicles](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Vehicles)
+* [Groups](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Groups)
+* [Traps](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Traps)
+* [Loot](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Loot)
 
 # items
 * [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
