@@ -1,4 +1,4 @@
-Actors of type Character (further only referred as Character) are meant to be used by Players. Creating a new Character will automatically trigger the Character Generation (see [below](#CharGen))
+Actors of type Character (further only referred as Character) are meant to be used by Players. Creating a new Character will automatically trigger the Character Generation (see [below](#chargen))
 
 * aölskjdfölasjkdfölak efa wef
 * awef
@@ -41,4 +41,4 @@ Actors of type Character (further only referred as Character) are meant to be us
 * ef
 *  awef
 
-(###CharGen)
+###[char Gen](#chargen)
