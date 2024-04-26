@@ -28,4 +28,4 @@ the chat command **/char** will trigger the character generation for actors of t
 
 ## Message Options
 
-## Roll Messages #403
+## Roll Messages [#403](https://github.com/patrickmohrmann/earthdawn4eV2/issues/403)
