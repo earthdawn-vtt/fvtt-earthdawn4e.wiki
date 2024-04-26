@@ -53,7 +53,7 @@ System Design Description
 * [character Creation](
 * [character Advancement](
 * [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Item-weight-calculation)
-* [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-chat)
+* [Chat](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-chat)
 * [arbitrary Rolls](
 * [attribute workflow](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Attribute-Workflow)
 * [[ability workflow]](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Ability-Workflow)
