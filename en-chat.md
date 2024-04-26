@@ -12,7 +12,7 @@ for further information on arbitrary rolls, please check out [arbitrary Rolls](h
 
 ## Character Creation
 
-the chat command /char will trigger the character generation for actors of type Characters. This option requires the user to have the right to create new actors (see [foundry vtt user permissions](https://foundryvtt.com/article/users/) )
+the chat command **/char** will trigger the character generation for actors of type Characters. This option requires the user to have the right to create new actors (see [foundry vtt user permissions](https://foundryvtt.com/article/users/) )
 
 # Chat messages
 
