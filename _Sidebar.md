@@ -47,6 +47,10 @@ System Design Description
 * [effect](
 * [matrix](
 
+# Journals
+
+* [Trigger roll from text](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Trigger-roll-from-chat)
+
 # Game mechanics
 
 * [character Creation](
