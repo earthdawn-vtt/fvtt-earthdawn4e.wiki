@@ -10,6 +10,10 @@ it is possible to trigger the roll of any step via the chat command:
 
 for further information on arbitrary rolls, please check out [arbitrary Rolls](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Arbitrary-Rolls)
 
+## Character Creation
+
+the chat command /char will trigger the character generation for actors of type Characters. This option requires the user to have the right to create new actors (see [foundry vtt user permissions](https://foundryvtt.com/article/users/) )
+
 # Chat messages
 
 ## Message Options
