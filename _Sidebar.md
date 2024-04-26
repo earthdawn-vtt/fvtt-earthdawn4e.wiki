@@ -36,6 +36,9 @@ System Design Description
 * [spell knack](
 * [spell](
 * [binding secrets](
+* [disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Disciplines)
+* [questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Questors)
+* [paths](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Paths)
 * [attacks](
 * [powers](
 * [maneuvers](
