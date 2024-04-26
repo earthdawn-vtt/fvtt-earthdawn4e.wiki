@@ -3,3 +3,9 @@ Welcome to the wiki of the Earthdawn 4th Edition V2 for Foundry VTT. This second
 on the following pages you will find an introduction about the system functionality, supported Modules, configuration - and setup support change logs for every version, as well as a roadmap for planned features. 
 
 Links to Requirements are shown with the usual #<ISSUENUMBER>
+
+
+
+Progress:
+
+weiter bei 21 Advancement https://github.com/users/patrickmohrmann/projects/47/views/1?filterQuery=
