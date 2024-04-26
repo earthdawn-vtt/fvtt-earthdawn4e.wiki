@@ -1,5 +1,16 @@
 # system settings
 
+this page will provide an overview off all system settings available. Each entry uses the same global terminology:
+- Setting Type, either Global or Client. Global settings can only be changed by the GM and will effect all user
+- Default setting, what is the default.
+
+## Step System
+
+Earthdawn dice are based on a step system. During the different iterations of Earthdawn, the step system faced some changes. The options are: 
+first-, classic-, third- or fourth Edition. 
+**Setting Type**: Global
+**Default Setting**: Fourth Edition
+
 ## LP tracking
 
 ### auto removal of silver
