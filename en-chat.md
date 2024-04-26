@@ -8,7 +8,7 @@ Chat commands:
 - /s
 - /char
 
-## Help ( **/help** )
+## Help $${\color{red}Red}$$( **/help** )
 
 the **/help** command will show a list of all chat commands possible as a chat message.
 
