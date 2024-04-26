@@ -12,7 +12,7 @@ Chat commands:
 
 the **/help** command will show a list of all chat commands possible as a chat message.
 
-## Roll from Chat ${\color{red}/s}$
+## Roll from Chat ${\color{red}/s}$ [#401](https://github.com/patrickmohrmann/earthdawn4eV2/issues/401)
 
 it is possible to trigger the roll of any step via the chat command: 
 
