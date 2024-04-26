@@ -10,6 +10,11 @@ this tour leads through the process of actor or item creation
 
 **availability:** all
 
-## Tour 2 
+## Arbitrary Rolls [#457](https://github.com/patrickmohrmann/earthdawn4eV2/issues/457)
 
-etc.
+this tour leads through all types of arbitrary rolls triggered from:
+- chat command
+- journal
+- dice symbol
+
+**availability:** all
