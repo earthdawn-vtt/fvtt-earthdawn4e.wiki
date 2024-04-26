@@ -1,1 +1,2 @@
+# Attribute Rolls [#399](https://github.com/patrickmohrmann/earthdawn4eV2/issues/399)
 attributes can be rolled by clicking on the dice symbol of the related attribute. A roll prompt will pop up to enable the potential usage of Karma, devotion etc. 
