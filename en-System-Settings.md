@@ -10,6 +10,7 @@ Earthdawn dice are based on a step system. During the different iterations of Ea
 first-, classic-, third- or fourth Edition. 
 
 **Setting Type**: Global
+
 **Default Setting**: Fourth Edition
 
 ## LP tracking
