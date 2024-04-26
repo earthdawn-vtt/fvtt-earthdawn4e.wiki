@@ -47,7 +47,6 @@ System Design Description
 * [effect](
 * [matrix](
 
-
 # Game mechanics
 
 * [character Creation](
