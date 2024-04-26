@@ -8,6 +8,7 @@ this page will provide an overview off all system settings available. Each entry
 
 Earthdawn dice are based on a step system. During the different iterations of Earthdawn, the step system faced some changes. The options are: 
 first-, classic-, third- or fourth Edition. 
+
 **Setting Type**: Global
 **Default Setting**: Fourth Edition
 
