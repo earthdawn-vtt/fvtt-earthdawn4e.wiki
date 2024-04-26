@@ -2,7 +2,17 @@
 
 In addition to the chat commands of Foundry VTT the following enhancements are done:
 
-## Roll from Chat
+Chat commands:
+
+- /help
+- /s
+- /char
+
+## Help ( **/help** )
+
+the **/help** command will show a list of all chat commands possible as a chat message.
+
+## Roll from Chat ( **/s** )
 
 it is possible to trigger the roll of any step via the chat command: 
 
@@ -10,7 +20,7 @@ it is possible to trigger the roll of any step via the chat command:
 
 for further information on arbitrary rolls, please check out [arbitrary Rolls](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Arbitrary-Rolls)
 
-## Character Creation
+## Character Creation ( **/char** )
 
 the chat command **/char** will trigger the character generation for actors of type Characters. This option requires the user to have the right to create new actors (see [foundry vtt user permissions](https://foundryvtt.com/article/users/) )
 
