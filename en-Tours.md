@@ -18,3 +18,9 @@ this tour leads through all types of arbitrary rolls triggered from:
 - dice symbol
 
 **availability:** all
+
+## Disciplin/Class: [#484](https://github.com/patrickmohrmann/earthdawn4eV2/issues/484)
+
+this tour provides an overview of the discipline item (and respectively to all other class items as well)
+
+**availability:** all
