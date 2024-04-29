@@ -22,7 +22,7 @@ System Design Description
 * [Loot](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Loot)
 
 # items
-* [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
+## [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
 * [armor](
 * [weapon](
 * [shield](
