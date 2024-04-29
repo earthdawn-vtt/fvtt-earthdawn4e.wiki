@@ -8,4 +8,6 @@ Links to Requirements are shown with the usual #<ISSUENUMBER>
 
 Progress:
 
-weiter bei 21 Advancement https://github.com/users/patrickmohrmann/projects/47/views/1?filterQuery=
+weiter bei 35 Namegiver https://github.com/users/patrickmohrmann/projects/47/views/1?filterQuery=
+
+fertig machen
