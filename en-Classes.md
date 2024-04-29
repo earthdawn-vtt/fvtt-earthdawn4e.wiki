@@ -27,7 +27,7 @@ the details tab will be described in the section of each item:
 
 this tab holds all Earthdawn Active Effects. For more Information see [Earthdawn Active Effects](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408)
 
-### advancement
+### advancement [#404](https://github.com/patrickmohrmann/earthdawn4eV2/issues/404)
 
 this tab holds all the information about the different Circles/Ranks. Inside of this Tab, there is another Navigation. the first tab in this new Navigation contains the optional Abilities divided by Tier. in addition to this tab, there is an option to add circles/Ranks. Each circle/Rank created contains a list of optional fields for Talents, special abilities, Karma abilities, effects etc. 
 
