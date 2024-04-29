@@ -32,3 +32,17 @@ this tab holds all Earthdawn Active Effects. For more Information see [Earthdawn
 this tab holds all the information about the different Circles/Ranks. Inside of this Tab, there is another Navigation. the first tab in this new Navigation contains the optional Abilities divided by Tier. in addition to this tab, there is an option to add circles/Ranks. Each circle/Rank created contains a list of optional fields for Talents, special abilities, Karma abilities, effects etc. 
 
 All list fields can be filled by dragging and dropping items onto these fields. 
+
+
+The Advancement Tab has a sub-navigation. The first tab in this sub-navigation is **Options**. The second tab is "Circle/Rank 1**. An **add** button can be used to add **Circle/Ranks** to the item. 
+
+A Bin icon will remove the highest Circle/Rank
+A Lock icon either enables changes, or protects changes to all advancements (including the deletion). 
+
+#### Options:
+
+the options tab contains four ability pools, one per Tier. in edit mode (unlocked) it is possible to add items to each of the pools.
+
+#### Circle/Rank X
+
+each Circle/Rank contains four pools. the first pool shall hold abilities, like talents or devotions. The second pool is supposed to hold free abilities. The third one shall hold special abilities, like karma abilities etc.. The last pool is for effects (characteristic bonuses etc.)
