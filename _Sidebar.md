@@ -61,7 +61,7 @@ System Design Description
 
 # Game mechanics
 
-* [character Creation](
+* [character Creation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Character-Generation)
 * [character Advancement](
 * [item weight calculation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Item-weight-calculation)
 * [Chat](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-chat)
