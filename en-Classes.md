@@ -46,3 +46,6 @@ the options tab contains four ability pools, one per Tier. in edit mode (unlocke
 #### Circle/Rank X
 
 each Circle/Rank contains four pools. the first pool shall hold abilities, like talents or devotions. The second pool is supposed to hold free abilities. The third one shall hold special abilities, like karma abilities etc.. The last pool is for effects (characteristic bonuses etc.)
+
+
+**--> BILDER**
