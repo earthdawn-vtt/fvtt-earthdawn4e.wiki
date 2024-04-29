@@ -35,8 +35,9 @@ System Design Description
 * [karma knack](
 * [maneuver knack](
 ## [Spellcasting items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Spellcasting-Items)
+* [Spell](
+* [matrix](
 * [spell knack](
-* [spell](
 * [binding secrets](
 ## [Classes](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Classes)
 * [disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Disciplines)
@@ -46,14 +47,15 @@ System Design Description
 * [attacks](
 * [powers](
 * [maneuvers](
-## [Other Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Other-Abilities)
+## [Other Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Other-Items)
+* [Namegiver](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Namegiver)
 * [shipweapons](
 * [poisons/diseases](
 * [curse/mark](
 * [thread](
 * [special ability](
 * [effect](
-* [matrix](
+
 
 # Journals
 
