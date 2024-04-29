@@ -27,21 +27,26 @@ System Design Description
 * [weapon](
 * [shield](
 * [equipment](
+## [Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Abilities)
 * [talent](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-talents)
 * [skill](
 * [devotion](
 * [knack](
 * [karma knack](
 * [maneuver knack](
+## [Spellcasting items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Spellcasting-Items)
 * [spell knack](
 * [spell](
 * [binding secrets](
+## [Classes](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Classes)
 * [disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Disciplines)
 * [questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Questors)
 * [paths](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Paths)
+## [Creature Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creature-Abilities)
 * [attacks](
 * [powers](
 * [maneuvers](
+## [Other Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Other-Abilities)
 * [shipweapons](
 * [poisons/diseases](
 * [curse/mark](
