@@ -2,10 +2,13 @@ all general information of the Class item can be found under [Classes](https://g
 
 The discipline sheet has a few special options. The other Classes don't:
 
+### Description
+
+the description tab contains the following fields:
+
+* durability
+
 
 ### details
 
-the details tab contains the following fields:
-
-* durability
 
