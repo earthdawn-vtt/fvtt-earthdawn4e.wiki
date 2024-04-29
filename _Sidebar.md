@@ -73,4 +73,6 @@ System Design Description
 * [create effects](
 
 # supported Modules
-
+* [Pop Out](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Pop-out)
+* [Splatter](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Splatter)
+* [Automated Animations](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Automated-Animations)
