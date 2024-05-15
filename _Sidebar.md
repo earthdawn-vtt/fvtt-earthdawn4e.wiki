@@ -81,6 +81,7 @@ System Design Description
 # Compendium
 - [Manuals](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-manual)
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-tours)
+- [Macros](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-macros)
 
 # supported Modules
 * [Pop Out](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Pop-out)
