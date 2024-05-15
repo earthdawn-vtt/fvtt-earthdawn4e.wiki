@@ -26,6 +26,15 @@ the chat command **/char** will trigger the character generation for actors of t
 
 # Chat messages 
 
+## Message Content (WIP)
+
+each chat message triggered by the system has some basic components:
+- image (see [system settings - chat avatar](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings) )
+- name who executed the message
+- Content (see below)
+
+
+
 ## Message Options
 
 ## Roll Messages [#403](https://github.com/patrickmohrmann/earthdawn4eV2/issues/403)
