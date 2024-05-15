@@ -50,7 +50,3 @@ based on the message and action, several action buttons appear in the message co
 - assign damage
 - assign effect
 - Reaction
-
-## Message Options
-
-## Roll Messages [#403](https://github.com/patrickmohrmann/earthdawn4eV2/issues/403)
