@@ -75,9 +75,12 @@ System Design Description
 * [spell casting](
 
 # advanced game mechanics
-
 * [create hooks](
 * [create effects](
+
+# Compendium
+- [Manuals](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-manual)
+- [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-tours)
 
 # supported Modules
 * [Pop Out](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Pop-out)
