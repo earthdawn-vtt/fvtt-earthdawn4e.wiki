@@ -20,3 +20,15 @@ an entry is created in the journal page indicating that it is a clickable arbitr
 ![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/da7cd787-638a-4794-a87f-9eebab981ee4)
 
 clicking this roll will create a roll and a chat message. there will not be a roll prompt but instead the roll will be executed directly. The Description will be shown in the chat message as part of the content.
+
+Journal Rolls do not have a difficulty
+
+## Chat Rolls [#401](https://github.com/patrickmohrmann/earthdawn4eV2/issues/401)
+
+the third option to create an arbitrary roll is by entering a step command into the chat command window. 
+
+/s <STEP>
+
+this will create a roll with the entered step.
+
+Chat Rolls do not have a difficulty.
