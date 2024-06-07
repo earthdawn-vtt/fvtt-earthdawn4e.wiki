@@ -21,7 +21,7 @@ System Design Description
 * [Traps](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Traps)
 * [Loot](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Loot)
 
-# items
+# [Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Items)
 * [Earthdawn ID](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-earthdawn-id)
 ## [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
 * [armor](
