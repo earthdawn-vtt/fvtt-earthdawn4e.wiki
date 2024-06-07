@@ -9,7 +9,7 @@ System Design Description
 - [System Settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Tours)
 
-# actors
+# [Actors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Actors)
 * [Characters](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Characters)
 * [NPCs](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-NPCs)
 * [Creatures](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creatures)
