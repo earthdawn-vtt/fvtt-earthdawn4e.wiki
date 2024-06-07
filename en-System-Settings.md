@@ -22,6 +22,14 @@ If a chat message is triggered by an user, the chat message shall contain some k
 
 **Default Setting**: Image from Configuration
 
+## Dark Mode [#398](https://github.com/patrickmohrmann/earthdawn4eV2/issues/398)
+
+The Dark Mode setting can be set individually for each client (user). The slider for this setting has 10 different steps, each step upwards is increasing the background darkness by 10% and increasing the text color lightness by 10% and vice versa. the first step of the dark mode slider will although overwrite the background image and instead use a fixed background color for all sheets etc.
+
+**Setting Type**: Client
+
+**Default Setting**: 1
+
 ## LP tracking
 
 ### auto removal of silver
