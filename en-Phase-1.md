@@ -37,7 +37,7 @@ Objective Our first Objective enable playing Earthdawn 4th Edition using Foundry
 - [x] "discipline": "discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function"
 
  "actorCoverage":
-- [/] "PC": "PC - mostly calculation",
+- [ ] "PC": "PC - mostly calculation",
 - [ ] "NPC": "NPC - all manual overwrite",
 - [ ] "creature": "creature - all manual overwrite"
 
@@ -46,19 +46,20 @@ Objective Our first Objective enable playing Earthdawn 4th Edition using Foundry
 - [ ] "combatEncounter": "Combat Encounter"
 
  "ungroupedFunctions":
-- [ ] "languageSupport": "Language Support - show different languages",
+- [X] "languageSupport": "Language Support - show different languages",
 - [ ] "ThreadItems": "Thread Items - create threads with some minor options for bonuses.",
 - [ ] "HealingPotions": "Healing Potions",
-- [ ] "karma": "Karma usage and Resource tracking",
-- [ ] "Devotions": "Devotions usage and Resource tracking",
+- [x] "karma": "Karma usage and Resource tracking",
+- [x] "Devotions": "Devotions usage and Resource tracking",
 - [ ] "LPTracking": "LP Tracking - only skills, talenst and devotions",
-- [ ] "characterGeneration": "Character Generation - only attributes",
-- [ ] "characteristicCalculations": "Characteristic Calculations + manual overwrite",
-- [ ] "KnockdownTest": "Knockdown Test",
-- [ ] "JumpUp": "Jump Up",
-- [ ] "halfMagic": "Half Magic",
-- [ ] "encumbrance": "Encumbrance",
+- [x] "characterGeneration": "Character Generation - only attributes",
+- [x] "characteristicCalculations": "Characteristic Calculations + manual overwrite",
+- [x] "KnockdownTest": "Knockdown Test",
+- [x] "JumpUp": "Jump Up",
+- [x] "halfMagic": "Half Magic",
+- [x] "encumbrance": "Encumbrance",
 - [ ] "CombatCOnditions": "Combat Conditions - aggressive, defensive, harried, and knockedDown",
 - [ ] "permanentThreads": "Permanent Threads - with some minor options for bonuses, AND the optino to provide bonus to ranks",
 - [ ] "globalBonuses": "Global Bonuses",
-- [ ] "triggerAbilityRollFromJounral": "Trigger Ability Roll From Journal",
+- [x] "triggerAbilityRollFromJounral": "Trigger Ability Roll From Journal",
+- [x] "triggerROllFromDice": "use the dice symbol to roll any step"
