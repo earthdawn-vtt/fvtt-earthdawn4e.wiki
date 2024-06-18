@@ -1,4 +1,4 @@
-Objective Our first Objective enable playing Earthdawn 4th Edition using Foundry VTT. Support general Workflows, like attacking and spell casting was already covered by the old system, so if was clear that we wanted in the first step to get a system with at least the current functionality of the old system.
+Cover old system functionality
 
 "actions":
 - [x] "rolls": "Roll actions, optional against DN with or without Karma/Devotion",
