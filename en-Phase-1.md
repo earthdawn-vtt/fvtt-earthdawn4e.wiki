@@ -1,6 +1,6 @@
 
     "actions":
-        "rolls": "Roll actions, optional against DN with or without Karma/Devotion",
+        (/) "rolls": "Roll actions, optional against DN with or without Karma/Devotion",
         "attributes": "Roll Atttributes",
         "talents":  "roll talents",
         "skills": "roll skills",
