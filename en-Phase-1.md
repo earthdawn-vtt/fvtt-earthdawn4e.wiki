@@ -1,29 +1,29 @@
 Objective Our first Objective enable playing Earthdawn 4th Edition using Foundry VTT. Support general Workflows, like attacking and spell casting was already covered by the old system, so if was clear that we wanted in the first step to get a system with at least the current functionality of the old system.
 
 "actions":
-- [ ] "rolls": "Roll actions, optional against DN with or without Karma/Devotion",
-- [ ] "attributes": "Roll Atttributes",
-- [ ] "talents":  "roll talents",
-- [ ] "skills": "roll skills",
-- [ ] "devotions": "roll devotions",  
+- [x] "rolls": "Roll actions, optional against DN with or without Karma/Devotion",
+- [x] "attributes": "Roll Atttributes",
+- [x] "talents":  "roll talents",
+- [x] "skills": "roll skills",
+- [x] "devotions": "roll devotions",  
 - [ ] "attacks": "trigger attacks for creatures and trigger damage roll and assign damage",
 - [ ] "weaponAttacks": "trigger weaponAttacks and trigger damage roll and assign damage",
 - [ ] "spells": "attune, weave and cast spells, with extra threads",
 - [ ] "powers": "as attacks",
-- [ ] "items": "roll items with arbitrary step",
-- [ ] "recovery": "recovery",
-- [ ] "damage": "damage, causing wounds and damage",
+- [x] "items": "roll items with arbitrary step",
+- [x] "recovery": "recovery",
+- [x] "damage": "damage, causing wounds and damage",
 - [ ] "EffectsAsignment": "effects assign active effects after effect/Damagage/attack/Ability rolls",
 - [ ] "rollInitiative": "rollInitiative"
 
 "itemCoverage":
-- [ ] "armor": "armor - adds to characteristics",
-- [ ] "shield": "armor - adds to characteristics",
-- [ ] "weapon": "weapon - usable item",
-- [ ] "equipment": "equipment",
-- [ ] "talent": "talent - usable item",
-- [ ] "skill": "skill - usable item",
-- [ ] "devotion": "devotion - usable item",
+- [x] "armor": "armor - adds to characteristics",
+- [x] "shield": "armor - adds to characteristics",
+- [x] "weapon": "weapon - usable item",
+- [x] "equipment": "equipment",
+- [x] "talent": "talent - usable item",
+- [x] "skill": "skill - usable item",
+- [x] "devotion": "devotion - usable item",
 - [ ] "spell": "spell - usable item",
 - [ ] "power": "power - usable item",
 - [ ] "Attacks": "attacks - usable item",
@@ -34,10 +34,10 @@ Objective Our first Objective enable playing Earthdawn 4th Edition using Foundry
 - [ ] "knacks": "knacks - usable item",
 - [ ] "spellknacks": "spellknacks - usable item",
 - [ ] "mask": "mask - ...SUPER AWESOME FEATURE... only for creatures",
-- [ ] "discipline": "discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function"
+- [x] "discipline": "discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function"
 
  "actorCoverage":
-- [ ] "PC": "PC - mostly calculation",
+- [/] "PC": "PC - mostly calculation",
 - [ ] "NPC": "NPC - all manual overwrite",
 - [ ] "creature": "creature - all manual overwrite"
 
