@@ -2,14 +2,20 @@ de / en / fr / pl
 
 check out how this lang stuff works by cloning the wiki locally of https://github.com/Plushtoast/dsa5-foundryVTT/wiki
 
-System Design Description
+# Vision and Objectives
+- [Vision](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Vision)
+- [Phase 1](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-1)
+- [Phase 2](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-2)
+- [Phase 3](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-3)
+- [Phase 4](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-4)
 
+# System Design Description
 
-# settings
+## settings
 - [System Settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Tours)
 
-# [Actors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Actors)
+## [Actors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Actors)
 * [Characters](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Characters)
 * [NPCs](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-NPCs)
 * [Creatures](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creatures)
@@ -21,34 +27,34 @@ System Design Description
 * [Traps](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Traps)
 * [Loot](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Loot)
 
-# [Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Items)
+## [Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Items)
 * [Earthdawn ID](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-earthdawn-id)
-## [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
+### [physical items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-physical-items)
 * [armor](
 * [weapon](
 * [shield](
 * [equipment](
-## [Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Abilities)
+### [Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Abilities)
 * [talent](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-talents)
 * [skill](
 * [devotion](
 * [knack](
 * [karma knack](
 * [maneuver knack](
-## [Spellcasting items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Spellcasting-Items)
+### [Spellcasting items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Spellcasting-Items)
 * [Spell](
 * [matrix](
 * [spell knack](
 * [binding secrets](
-## [Classes](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Classes)
+### [Classes](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Classes)
 * [disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Disciplines)
 * [questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Questors)
 * [paths](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Paths)
-## [Creature Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creature-Abilities)
+### [Creature Abilities](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Creature-Abilities)
 * [attacks](
 * [powers](
 * [maneuvers](
-## [Other Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Other-Items)
+### [Other Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Other-Items)
 * [Namegiver](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Namegiver)
 * [shipweapons](
 * [poisons/diseases](
@@ -58,11 +64,11 @@ System Design Description
 * [effect](
 
 
-# Journals
+## Journals
 
 * [Trigger roll from text](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Trigger-roll-from-chat)
 
-# Game mechanics
+## Game mechanics
 
 * [Character Creation](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Character-Generation)
 * [character Advancement](
@@ -75,16 +81,16 @@ System Design Description
 * [reactions](
 * [spell casting](
 
-# advanced game mechanics
+## advanced game mechanics
 * [create hooks](
 * [create effects](
 
-# Compendium
+## Compendium
 - [Manuals](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-manual)
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-tours)
 - [Macros](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-compendium-macros)
 
-# supported Modules
+## supported Modules
 * [Pop Out](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Pop-out)
 * [Splatter](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Splatter)
 * [Automated Animations](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Automated-Animations)
