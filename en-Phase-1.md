@@ -49,6 +49,7 @@ Cover old system functionality
 - [X] "languageSupport": "Language Support - show different languages",
 - [ ] "ThreadItems": "Thread Items - create threads with some minor options for bonuses.",
 - [ ] "HealingPotions": "Healing Potions",
+- [ ] "flameWeapon&nightsEdge": "add extra dice to damage",
 - [x] "karma": "Karma usage and Resource tracking",
 - [x] "Devotions": "Devotions usage and Resource tracking",
 - [ ] "LPTracking": "LP Tracking - only skills, talenst and devotions",
