@@ -1,20 +1,24 @@
 Cover old system functionality
 
-| Done? | Feature in the old system| covered with # | taking care off  |
+:construction: = is currently worked on
+:heavy_check_mark: = is done
+:hourglass_not_done: = is waiting for something (please mention what)
+
+| Done? | Feature in the old system| covered with # | taking care off / Comment |
 |---|---------|---|---|
-| :heavy_check_mark: | **Actions**|
-|  | use Earthdawn Specific Rolls | [Setting - step tables](https://github.com/patrickmohrmann/earthdawn4eV2/issues/397) |  |
-|  | rolls - Roll actions, optional against DN with or without Karma/Devotion | [create Roll Prompt](https://github.com/patrickmohrmann/earthdawn4eV2/issues/236)  |  |
-|  | attributes - Roll Atttributes | [Attribute Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/230) |  |
-|  | talents - roll talents | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
-|  | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
-|  | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
+|  | **Actions**|
+| :heavy_check_mark: | use Earthdawn Specific Rolls | [Setting - step tables](https://github.com/patrickmohrmann/earthdawn4eV2/issues/397) |  |
+| :heavy_check_mark: | rolls - Roll actions, optional against DN with or without Karma/Devotion | [create Roll Prompt](https://github.com/patrickmohrmann/earthdawn4eV2/issues/236)  |  |
+| :heavy_check_mark: | attributes - Roll Atttributes | [Attribute Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/230) |  |
+| :heavy_check_mark: | talents - roll talents | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
+| :heavy_check_mark: | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
+| :heavy_check_mark: | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 |  | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  |  |
 |  | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage |  |  |
 |  | spells - attune, weave and cast spells, with extra threads |  |  |
 |  | powers - as attacks |  |  |
-|  | items - roll items with arbitrary step |  |  |
-|  | recovery - recovery |  |  |
+| :heavy_check_mark: | items - roll items with arbitrary step |  |  |
+| :heavy_check_mark: | recovery - recovery |  |  |
 |  | damage - damage, causing wounds and damage |  |  |
 |  | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  |  |
 |  | rollInitiative - rollInitiative |  |  |
@@ -36,24 +40,27 @@ Cover old system functionality
 |  | spellknacks - spellknacks - usable item |  |  |
 |  | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  |  |
 |  | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  |  |
+|  | **Actor Types** |  |  |
 |  | PC - PC - mostly calculation |  |  |
 |  | NPC - NPC - all manual overwrite |  |  |
 |  | creature - creature - all manual overwrite |  |  |
+|  | **Foundry Functions** |  |  |
 |  | activeEffects - Active Effects |  |  |
 |  | combatEncounter - Combat Encounter |  |  |
-|  | languageSupport - Language Support - show different languages |  |  |
+|  | **Other issues** |  |  |
+| :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
 |  | ThreadItems - Thread Items - create threads with some minor options for bonuses. |  |  |
 |  | HealingPotions - Healing Potions |  |  |
-|  | karma - Karma usage and Resource tracking |  |  |
-|  | Devotions - Devotions usage and Resource tracking |  |  |
+| :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
+| :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
 |  | LPTracking - LP Tracking - only skills, talenst and devotions |  |  |
-|  | characterGeneration - Character Generation - only attributes |  |  |
-|  | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
-|  | KnockdownTest - Knockdown Test |  |  |
-|  | JumpUp - Jump Up |  |  |
+| :heavy_check_mark: | characterGeneration - Character Generation - only attributes |  |  |
+| :heavy_check_mark: | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
+| :heavy_check_mark: | KnockdownTest - Knockdown Test |  |  |
+| :heavy_check_mark: | JumpUp - Jump Up |  |  |
 |  | halfMagic - Half Magic |  |  |
-|  | encumbrance - Encumbrance |  |  |
-|  | CombatCOnditions - Combat Conditions - aggressive, defensive, harried, and knockedDown |  |  |
+| :heavy_check_mark: | encumbrance - Encumbrance |  |  |
+|  | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown |  |  |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
 |  | globalBonuses - Global Bonuses |  |  |
 |  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal |  |  |
