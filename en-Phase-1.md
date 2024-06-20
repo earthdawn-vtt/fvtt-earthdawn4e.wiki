@@ -48,7 +48,7 @@ Cover old system functionality
 |  | NPC - NPC - all manual overwrite |  |  |
 |  | creature - creature - all manual overwrite |  |  |
 |  | **Foundry Functions** |  |  |
-|  | activeEffects - Active Effects |  |  |
+|  | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
 |  | combatEncounter - Combat Encounter |  |  |
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
@@ -56,7 +56,7 @@ Cover old system functionality
 |  | HealingPotions - Healing Potions |  |  |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
-| :construction: | LPTracking - LP Tracking - only skills, talenst and devotions |  | Patrick |
+| :construction: | LPTracking - LP Tracking - only skills, talenst and devotions | [LP Tracking](https://github.com/patrickmohrmann/earthdawn4eV2/issues/426) | Patrick |
 | :heavy_check_mark: | characterGeneration - Character Generation - only attributes |  |  |
 | :heavy_check_mark: | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
 | :heavy_check_mark: | KnockdownTest - Knockdown Test |  |  |
