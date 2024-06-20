@@ -14,8 +14,8 @@ Cover old system functionality
 | :heavy_check_mark: | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :heavy_check_mark: | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 |  | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  |  |
-|  | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage |  |  |
-|  | spells - attune, weave and cast spells, with extra threads |  |  |
+| :construction: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage |  | Patrick |
+| :construction: | spells - attune, weave and cast spells, with extra threads |  | Chris |
 |  | powers - as attacks |  |  |
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
 | :heavy_check_mark: | recovery - recovery |  |  |
@@ -24,16 +24,16 @@ Cover old system functionality
 |  | rollInitiative - rollInitiative |  |  |
 |  | armor - armor - adds to characteristics |  |  |
 |  | shield - armor - adds to characteristics |  |  |
-|  | weapon - weapon - usable item |  |  |
-|  | equipment - equipment |  |  |
-|  | talent - talent - usable item |  |  |
-|  | skill - skill - usable item |  |  |
-|  | devotion - devotion - usable item |  |  |
-|  | spell - spell - usable item |  |  |
+| :heavy_check_mark: | weapon - weapon - usable item |  |  |
+| :heavy_check_mark: | equipment - equipment |  |  |
+| :heavy_check_mark: | talent - talent - usable item |  |  |
+| :heavy_check_mark: | skill - skill - usable item |  |  |
+| :heavy_check_mark: | devotion - devotion - usable item |  |  |
+| :construction: | spell - spell - usable item |  | Chris |
 |  | power - power - usable item |  |  |
 |  | Attacks - attacks - usable item |  |  |
 |  | Maneuver - maneuver |  |  |
-|  | matrix - matrix - usable item |  |  |
+| :construction: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item |  |  |
 |  | reputations - reputations |  |  |
 |  | knacks - knacks - usable item |  |  |
@@ -41,7 +41,7 @@ Cover old system functionality
 |  | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  |  |
 |  | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  |  |
 |  | **Actor Types** |  |  |
-|  | PC - PC - mostly calculation |  |  |
+| :construction: | PC - PC - mostly calculation |  |  |
 |  | NPC - NPC - all manual overwrite |  |  |
 |  | creature - creature - all manual overwrite |  |  |
 |  | **Foundry Functions** |  |  |
@@ -53,7 +53,7 @@ Cover old system functionality
 |  | HealingPotions - Healing Potions |  |  |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
-|  | LPTracking - LP Tracking - only skills, talenst and devotions |  |  |
+| :construction: | LPTracking - LP Tracking - only skills, talenst and devotions |  | Patrick |
 | :heavy_check_mark: | characterGeneration - Character Generation - only attributes |  |  |
 | :heavy_check_mark: | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
 | :heavy_check_mark: | KnockdownTest - Knockdown Test |  |  |
