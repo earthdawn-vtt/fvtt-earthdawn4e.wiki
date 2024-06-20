@@ -17,12 +17,12 @@ Cover old system functionality
 | :heavy_check_mark: | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :heavy_check_mark: | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 |  | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  |  |
-| :construction: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage |  | Patrick |
-| :construction: | spells - attune, weave and cast spells, with extra threads |  | Chris |
+| :construction: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage | [Weapon attacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/429) | Patrick |
+| :construction: | spells - attune, weave and cast spells, with extra threads | [Matrix Casting](https://github.com/patrickmohrmann/earthdawn4eV2/issues/432) | Chris |
 |  | powers - as attacks |  |  |
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
 | :heavy_check_mark: | recovery - recovery |  |  |
-|  | damage - damage, causing wounds and damage |  |  |
+|  | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) |  |
 | :hourglass_flowing_sand: | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  | EarthdawnActiveEffects |
 |  | rollInitiative - rollInitiative |  |  |
 |  | armor - armor - adds to characteristics |  |  |
@@ -37,7 +37,7 @@ Cover old system functionality
 |  | Attacks - attacks - usable item |  |  |
 |  | Maneuver - maneuver |  |  |
 | :construction: | matrix - matrix - usable item |  | Chris |
-|  | threads - threads - usable item |  |  |
+|  | threads - threads - usable item | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 |  | reputations - reputations |  |  |
 |  | knacks - knacks - usable item |  |  |
 |  | spellknacks - spellknacks - usable item |  |  |
@@ -52,7 +52,7 @@ Cover old system functionality
 |  | combatEncounter - Combat Encounter |  |  |
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
-|  | ThreadItems - Thread Items - create threads with some minor options for bonuses. |  |  |
+|  | ThreadItems - Thread Items - create threads with some minor options for bonuses. | [Thread Items](https://github.com/patrickmohrmann/earthdawn4eV2/issues/443) |  |
 |  | HealingPotions - Healing Potions |  |  |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
@@ -63,7 +63,8 @@ Cover old system functionality
 | :heavy_check_mark: | JumpUp - Jump Up |  |  |
 |  | halfMagic - Half Magic |  |  |
 | :heavy_check_mark: | encumbrance - Encumbrance |  |  |
-|  | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown |  |  |
+|  | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) |  |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
 |  | globalBonuses - Global Bonuses |  |  |
-|  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal |  |  |
+|  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
+|  | Ammo tracking |  | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
