@@ -1,8 +1,11 @@
 Cover old system functionality
 
 :construction: = is currently worked on
+
 :heavy_check_mark: = is done
+
 :hourglass_not_done: = is waiting for something (please mention what)
+
 
 | Done? | Feature in the old system| covered with # | taking care off / Comment |
 |---|---------|---|---|
@@ -20,7 +23,7 @@ Cover old system functionality
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
 | :heavy_check_mark: | recovery - recovery |  |  |
 |  | damage - damage, causing wounds and damage |  |  |
-|  | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  |  |
+| :hourglass_not_done: | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  | EarthdawnActiveEffects |
 |  | rollInitiative - rollInitiative |  |  |
 |  | armor - armor - adds to characteristics |  |  |
 |  | shield - armor - adds to characteristics |  |  |
@@ -39,7 +42,7 @@ Cover old system functionality
 |  | knacks - knacks - usable item |  |  |
 |  | spellknacks - spellknacks - usable item |  |  |
 |  | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  |  |
-|  | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  |  |
+| :hourglass_not_done: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
 | :construction: | PC - PC - mostly calculation |  |  |
 |  | NPC - NPC - all manual overwrite |  |  |
