@@ -67,4 +67,4 @@ Cover old system functionality
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
 |  | globalBonuses - Global Bonuses |  |  |
 |  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
-|  | Ammo tracking |  | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
+|  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
