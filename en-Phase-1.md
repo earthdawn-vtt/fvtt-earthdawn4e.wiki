@@ -2,7 +2,7 @@ Cover old system functionality
 
 | Done? | Feature in the old system| covered with # | taking care off  |
 |---|---------|---|---|
-|  | **Actions**|
+| :heavy_check_mark: | **Actions**|
 |  | use Earthdawn Specific Rolls | [Setting - step tables](https://github.com/patrickmohrmann/earthdawn4eV2/issues/397) |  |
 |  | rolls - Roll actions, optional against DN with or without Karma/Devotion | [create Roll Prompt](https://github.com/patrickmohrmann/earthdawn4eV2/issues/236)  |  |
 |  | attributes - Roll Atttributes | [Attribute Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/230) |  |
