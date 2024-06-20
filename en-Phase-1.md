@@ -69,6 +69,7 @@ Cover old system functionality
 
 | Feature in the old system| covered with # | taking care off  |
 |---------|---|---|
+| Actions |
 | rolls - Roll actions, optional against DN with or without Karma/Devotion |  |  |
 | attributes - Roll Atttributes |  |  |
 | talents - roll talents |  |  |
