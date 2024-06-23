@@ -65,8 +65,9 @@ Cover old system functionality
 | :hourglass_not_done: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
 | :hourglass_not_done: | globalBonuses - Global Bonuses |  | waiting for EAE |
-|  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
+| #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
 |  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
 
 
 Favorite abilities
+Overwrites #782
