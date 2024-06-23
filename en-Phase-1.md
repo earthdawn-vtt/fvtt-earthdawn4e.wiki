@@ -63,8 +63,8 @@ Cover old system functionality
 | :heavy_check_mark: | JumpUp - Jump Up |  |  |
 |  | halfMagic - Half Magic |  |  |
 | :heavy_check_mark: | encumbrance - Encumbrance |  |  |
-|  | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) |  |
+| :hourglass_not_done: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
-|  | globalBonuses - Global Bonuses |  |  |
+| :hourglass_not_done: | globalBonuses - Global Bonuses |  | waiting for EAE |
 |  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
 |  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
