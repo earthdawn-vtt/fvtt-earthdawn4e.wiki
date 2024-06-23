@@ -33,9 +33,8 @@ Cover old system functionality
 | :heavy_check_mark: | skill - skill - usable item |  |  |
 | :heavy_check_mark: | devotion - devotion - usable item |  |  |
 | :construction: | spell - spell - usable item |  | Chris |
-|  | power - power - usable item |  |  |
+|  | power/Maneuver - power - usable item |  |  |
 |  | Attacks - attacks - usable item |  |  |
-|  | Maneuver - maneuver |  |  |
 | :construction: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 |  | reputations - reputations |  |  |
