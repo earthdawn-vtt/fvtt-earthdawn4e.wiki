@@ -71,3 +71,4 @@ Cover old system functionality
 
 Favorite abilities
 Overwrites #782
+Visual effects in journal. Ed-background…
