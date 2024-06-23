@@ -76,3 +76,4 @@ Resist pain
 Fury
 Flame weapon
 Nights edge
+Damage adder
