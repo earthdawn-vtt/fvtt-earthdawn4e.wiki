@@ -1,5 +1,7 @@
 This document describes every Use case and the related user functions. In addition it contains links to the related wiki entries for the user guidance as well as information for developers to add or use functionality.
 
+# Use Cases
+
 ## Foundry Specifics
 
 ## Character Generation
@@ -32,4 +34,11 @@ The Use Case UC_LpTracking-History covers the tracking of Legend points of an ac
 
 ##### Related User Functions
 
-* UF_LpTracking_assignLp
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+
+
+
+
+# User Functions
+
+<a name="UF_LpTracking_assignLp"></a>
