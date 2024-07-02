@@ -94,3 +94,7 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 * [Pop Out](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Pop-out)
 * [Splatter](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Splatter)
 * [Automated Animations](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Automated-Animations)
+
+## Specifications
+* [Design Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Design-Specification)
+* [Functional Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Functional-Specification)
