@@ -35,18 +35,37 @@ The Use Case UC_LpTracking-History covers the tracking of Legend points of an ac
 ##### Related User Functions
 
 * [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
 
 
 
 
 # User Functions
-alskdjfaskdlf
 
-asldökjf
 
-ölakjsdf
-
-lökjasdf
 
 <a name="UF_LpTracking_assignLp"></a>
 ## UF-LpTracking_assignLp
+
+<a name="UF_LpTracking-addLpTransaction"></a>
+## UF_LpTracking-addLpTransaction
+
+<a name="UF_LpTracking-legendPointHistoryLog"></a>
+## UF_LpTracking-legendPointHistoryLog
+
+<a name="UF_LpTracking-legendPointHistorySpend"></a>
+## UF_LpTracking-legendPointHistorySpend
+
+<a name="UF_LpTracking-legendPointHistoryEarned"></a>
+## UF_LpTracking-legendPointHistoryEarned
+
+<a name="UF_LpTracking-deleteLegendPointHistoryEntries"></a>
+## UF_LpTracking-deleteLegendPointHistoryEntries
+
+<a name="UF_LpTracking-editLegendPointHistoryEntries"></a>
+## UF_LpTracking-editLegendPointHistoryEntries
