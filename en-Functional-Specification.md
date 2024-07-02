@@ -27,7 +27,7 @@ each one of the above will be described in detail in the following chapters.
 
 ### UC_LpTracking-History
 
-The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. 
+The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. Three different overviews are available in the History prompt, showing an History of all earned legend Points, another History shows all spendings of legend Points. The third overview is a combination which is not changeable.
 
 #### Diagram
 ![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/75dd61a8-f240-4992-8872-a720b67878c2)
@@ -51,6 +51,15 @@ The Use Case UC_LpTracking-History covers the tracking of Legend points of an ac
 
 <a name="UF_LpTracking_assignLp"></a>
 ## UF-LpTracking_assignLp
+
+this functionality is triggered by the chat command /lp (GM only) and will create a prompt with a field for the Legend Points, another field for a dedicated description, and the option to assign Actors of type Character. 
+
+The Actors shown in this list are:
+* all Actors which are configured to an active user (selected by default)
+* all Actors which are configured to an inactive user 
+* all Actors which are owned by a player but are not configured yet.
+
+confirming the prompt will create one TransactionData for every selected Actor (see [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction) )
 
 <a name="UF_LpTracking-addLpTransaction"></a>
 ## UF_LpTracking-addLpTransaction
