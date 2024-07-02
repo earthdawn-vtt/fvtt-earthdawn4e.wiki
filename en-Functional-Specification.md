@@ -28,6 +28,8 @@ each one of the above will be described in detail in the following chapters.
 The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. 
 
 #### Diagram
-![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/2b8994d6-756d-46ca-b819-ae1dddc8dfd5)
+![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/75dd61a8-f240-4992-8872-a720b67878c2)
 
 ##### Related User Functions
+
+* UF_LpTracking_assignLp
