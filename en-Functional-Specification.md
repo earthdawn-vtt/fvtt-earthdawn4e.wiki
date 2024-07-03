@@ -34,17 +34,24 @@ The Use Case UC_LpTracking-History covers the tracking of Legend points of an ac
 
 #### Diagram
 ```mermaid
-flowchart TD
-   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistorySpend(History Spend)
-   
-   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistoryLog(History Log)
-   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistoryEarned(History Earned)
-   UF_LpTracking-assignLp(Assign LP) --> UF_LpTracking-addLpTransaction(add Lp Transaction)
-   UF_LpTracking-addLpTransaction(add Lp Transaction) --> UC_LpTracking-History{{UC_LpTracking-History}}
-   USERINTERACTION(User interaction / Trigger) -.-> UF_LpTracking-addLpTransaction(add Lp Transaction)
-   USERINTERACTION(User interaction / Trigger) -.-> UF_LpTracking-assignLp(Assign LP)
-   UF_LpTracking-editLegendPointHistoryEarned(Edit History) --> UF_LpTracking-legendPointHistoryEarned(History Earned)
-   UF_LpTracking-deleteLegendPointHistoryEarned(Delete History) --> UF_LpTracking-legendPointHistorySpend(History Spend)
+stateDiagram-v2
+    state1: History Spend
+    state2: History Earned
+    state3: History Log
+    interaction1: Edit History
+    interaction2: Delete History
+    interaction3: assign Lp
+    interaction4: trigger Lp spending
+    [*] --> interaction4
+    [*] --> interaction3
+    state1 --> state3
+    state2 --> state3
+    interaction1 --> state2
+    interaction4 --> state2
+    interaction3 --> state1
+    interaction2 --> state1
+    state3 --> [*]
+
 ```
 
 ##### Related User Functions
