@@ -1,12 +1,6 @@
 This document describes every Use case and the related user functions. In addition it contains links to the related wiki entries for the user guidance as well as information for developers to add or use functionality.
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+
 
 # Use Cases
 
@@ -39,7 +33,19 @@ each one of the above will be described in detail in the following chapters.
 The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. Three different overviews are available in the History prompt, showing an History of all earned legend Points, another History shows all spendings of legend Points. The third overview is a combination which is not changeable.
 
 #### Diagram
-![image](https://github.com/patrickmohrmann/earthdawn4eV2/assets/76265425/75dd61a8-f240-4992-8872-a720b67878c2)
+```mermaid
+flowchart TD
+   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistorySpend(History Spend)
+   
+   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistoryLog(History Log)
+   UC_LpTracking-History{{UC_LpTracking-History}} --> UF_LpTracking-legendPointHistoryEarned(History Earned)
+   UF_LpTracking-assignLp(Assign LP) --> UF_LpTracking-addLpTransaction(add Lp Transaction)
+   UF_LpTracking-addLpTransaction(add Lp Transaction) --> UC_LpTracking-History{{UC_LpTracking-History}}
+   USERINTERACTION(User interaction / Trigger) -.-> UF_LpTracking-addLpTransaction(add Lp Transaction)
+   USERINTERACTION(User interaction / Trigger) -.-> UF_LpTracking-assignLp(Assign LP)
+   UF_LpTracking-editLegendPointHistoryEarned(Edit History) --> UF_LpTracking-legendPointHistoryEarned(History Earned)
+   UF_LpTracking-deleteLegendPointHistoryEarned(Delete History) --> UF_LpTracking-legendPointHistorySpend(History Spend)
+```
 
 ##### Related User Functions
 
