@@ -84,16 +84,29 @@ itemUuid
 <a name="UF_LpTracking-legendPointHistoryLog"></a>
 ## UF_LpTracking-legendPointHistoryLog
 
-this functionality keeps the LpTransactionData organized by date
+keeps the LpTransactionData organized by date. it is a combination of type "earnings" and "spendings"
 
 <a name="UF_LpTracking-legendPointHistorySpend"></a>
 ## UF_LpTracking-legendPointHistorySpend
 
+all LpTransactionData with the type "earnings" sorted by date.
+
 <a name="UF_LpTracking-legendPointHistoryEarned"></a>
 ## UF_LpTracking-legendPointHistoryEarned
+
+all LpTransactionData with the type "spendings" sorted by date and grouped by itemUuid (or name if no uuid is available. e.g. attributes)
 
 <a name="UF_LpTracking-deleteLegendPointHistoryEntries"></a>
 ## UF_LpTracking-deleteLegendPointHistoryEntries
 
+reverts the selected History entry (only for spendings). it is only possible to delete the last entry per itemUuid (or name if no uuid is available. e.g. attributes). the revert creates another LpTransactionData entry in [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction) which has the type "log". this entry shows the reverted data for:
+* amount
+* value.before
+* value.after
+
+description has the entry "revert"
+
 <a name="UF_LpTracking-editLegendPointHistoryEntries"></a>
 ## UF_LpTracking-editLegendPointHistoryEntries
+
+it is possible to edit legend Point history entries in earnings. Description and Amount can be edited.
