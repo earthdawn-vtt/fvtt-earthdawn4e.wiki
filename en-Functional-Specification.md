@@ -47,8 +47,8 @@ stateDiagram-v2
     state1 --> state3
     state2 --> state3
     interaction1 --> state2
-    interaction4 --> state2
-    interaction3 --> state1
+    interaction3 --> state2
+    interaction4 --> state1
     interaction2 --> state1
     state3 --> [*]
 
