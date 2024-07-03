@@ -1,5 +1,13 @@
 This document describes every Use case and the related user functions. In addition it contains links to the related wiki entries for the user guidance as well as information for developers to add or use functionality.
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 # Use Cases
 
 ## Foundry Specifics
