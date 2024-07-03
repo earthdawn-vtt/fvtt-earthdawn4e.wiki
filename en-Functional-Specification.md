@@ -64,8 +64,27 @@ confirming the prompt will create one TransactionData for every selected Actor (
 <a name="UF_LpTracking-addLpTransaction"></a>
 ## UF_LpTracking-addLpTransaction
 
+this functionality creates an entry in either actor.system.lp.earnings or actor.system.lp.spendings. In addition every entry of either paths will as well be create an entry in actor.system.lp.log. 
+
+Each entry contains the following data:
+amount
+date
+lpBefore
+lpAfter
+description
+
+spendings have a few **additional** data:
+type
+name
+value.before
+value.after
+itemUuid
+
+
 <a name="UF_LpTracking-legendPointHistoryLog"></a>
 ## UF_LpTracking-legendPointHistoryLog
+
+this functionality keeps the LpTransactionData organized by date
 
 <a name="UF_LpTracking-legendPointHistorySpend"></a>
 ## UF_LpTracking-legendPointHistorySpend
