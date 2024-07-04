@@ -18,7 +18,7 @@ This document describes every Use case and the related user functions. In additi
 
 Building your own legend covers the following use cases:
 * [UC_LpTracking-Attributes](#UC_LpTracking-Attributes)
-* [UC_LpTracking-addAbilities](#UC_LpTracking-addAbilities)
+* [UC_LpTracking-addAbility](#UC_LpTracking-addAbility)
 * [UC_LpTracking-upgradeAbilities](#UC_LpTracking-upgradeAbilities)
 * [UC_LpTracking-Knacks](#UC_LpTracking-Knacks)
 * [UC_LpTracking-Spells](#UC_LpTracking-Spells)
