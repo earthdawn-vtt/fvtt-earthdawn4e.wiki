@@ -233,13 +233,10 @@ state4 --> [*]
 
 ##### Related User Functions
 
-* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
-* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
-* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
-* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
-* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
 * [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
 
 <a name="UC_LpTracking-Knacks"></a>
