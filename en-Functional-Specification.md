@@ -132,7 +132,7 @@ increasing abilities is responsible for increasing ranks of devotions, skills an
 
 #### Diagram
 
-```mermaide
+```mermaid
 ---
 title: upgrade Ability
 ---
