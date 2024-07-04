@@ -122,7 +122,6 @@ state4 --> [*]
 * [UF_LpTracking-upgradeAttribute](#UF_lpTracking-upgradeAttribute)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
 * [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
-
 * [UF_Setting-lpTrackingAttributeMaxEnhancement](#UF_Setting-lpTrackingAttributeMaxEnhancement)
 * [UF_Setting-lpTrackingAttributes](#UF_Setting-lpTrackingAttributes)
 
@@ -309,5 +308,12 @@ it is possible to edit legend Point history entries in earnings. Description and
 <a name="UF_Setting-lpTrackingAttributeMaxEnhancement"></a>
 ### UF_Setting-lpTrackingAttributeMaxEnhancement
 
+this setting is defining the maximum increases each attribute can have. it is set to 3 by default as defined by the rules
+
 <a name="UF_Setting-lpTrackingAttributes"></a>
 ### UF_Setting-lpTrackingAttributes
+
+the options are available for this setting:
+1. Buy attribute increases at any time for legend points
+2. Buy one attribute increase per circle for legend points
+3. Buy one attribute increase per circle free 
