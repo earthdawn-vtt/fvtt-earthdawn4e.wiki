@@ -216,7 +216,6 @@ state4 --> [*]
 
 ##### Related User Functions
 
-* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
 * [UF_LpTracking-upgradeAbility](#UF_LpTracking-upgradeAbility)
 * [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
@@ -225,20 +224,70 @@ state4 --> [*]
 <a name="UC_LpTracking-Knacks"></a>
 ### UC_LpTracking-Knacks
 
+this covers the validation and cost evaluation of knacks added to the actor.
 
 #### Diagram
+
+```mermaid
+---
+title: add Knack
+---
+stateDiagram-V2
+
+    state1: _onDropItem
+    state2: validate Legend Points
+    state3: trigger Lp spendings
+    state4: add Knack
+    state5: Source Talent
+    state6: Source Talent Rank
+    state7: Source Talent Knacks
+
+    state validateLp <<choice>>
+    state sourceTalentRank <<choice>>
+    state sourceTalent <<choice>>
+    state sourceTalentKnacks <<choice>>
+
+    errorState1: not enough Lp
+    errorState2: Source talent not available
+    errorState3: Source talent Rank not high enough
+    errorState4: this talent has already to many knacks
+
+    [*] --> state1
+    state1 --> state5
+    state5 --> sourceTalent
+    sourceTalent --> errorState2: talent not avilable
+    note right of errorState2
+        ui notification
+    end note
+    sourceTalent --> state6 
+    state6 -->sourceTalentRank
+    sourceTalentRank --> errorState3: Rank not high enough
+    note right of errorState3
+        ui notification
+    end note
+    sourceTalentRank --> state7
+    state7 --> sourceTalentKnacks
+    sourceTalentKnacks --> errorState4: to many knacks
+     note right of errorState4
+        ui notification
+    end note
+    sourceTalentKnacks --> state2
+    state2 --> validateLp
+    validateLp --> errorState1: not enough LP
+    note right of errorState1
+        ui notification
+    end note
+    validateLp --> state3
+    state3 --> state4
+    state4 --> [*]
+```
 
 
 ##### Related User Functions
 
-* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
-* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
-* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
-* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
-* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-addKnack](#UF_LpTracking-addKnack)
 
 <a name="UC_LpTracking-Spells"></a>
 ### UC_LpTracking-Spells
@@ -403,3 +452,8 @@ this function adds a new ability to the actor with rank 0 by default. if this ab
 ## UF_LpTracking-upgradeAbility
 
 upgrading devotions, skills or talents as well as checking for the maximum rank
+
+<a name="UF_LpTracking-addKnack"></a>
+## UF_LpTracking-addKnack
+
+knacks can be added to the actor if the actor owns a talent with the right source and the right rank in the source talent. In addition, each talent can only house knacks equal to the rank.
