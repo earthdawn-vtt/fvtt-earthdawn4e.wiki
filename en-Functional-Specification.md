@@ -70,7 +70,53 @@ stateDiagram-v2
 
 
 #### Diagram
+```mermaid
+---
+title: upgrade Attributes
+---
+stateDiagram-V2
+state1: trigger upgrade Attribute
+state2: validate Legend points
+state3: trigger Lp spending
+state4: increase Attribute
+systemSetting1: Setting - max Attribute Enhances
+systemSetting2: Setting - Attribute Enhancement Option
 
+errorState1: no more enhances possible
+errorState2: not enough legend points
+errorState3: already enhanced an attribute this circle
+
+
+state maxEnhancement <<choice>>
+state enhancesVsCircle <<choice>>
+state attributeEnhancementOption <<choice>>
+state validateLp <<choice>>
+
+[*] --> state1
+state1 --> maxEnhancement
+systemSetting1 --> maxEnhancement
+maxEnhancement --> errorState1: max enhancement reached
+note right of errorState1
+    Ui notification
+end note
+maxEnhancement --> attributeEnhancementOption: max enhancement not reached
+systemSetting2 --> attributeEnhancementOption
+attributeEnhancementOption --> state2: Buy Attribute Points any time
+attributeEnhancementOption --> enhancesVsCircle: only 1 enhancement per circle
+enhancesVsCircle --> errorState3: already enhanced 1 attribute this circle
+note right of errorState3
+    Ui notification
+end note
+enhancesVsCircle --> state2
+state2 --> validateLp
+validateLp --> errorState2: not enough Lp
+note right of errorState2
+    Ui notification
+end note
+validateLp --> state3: enough Lp
+state3 --> state4
+state4 --> [*]
+```
 
 ##### Related User Functions
 
