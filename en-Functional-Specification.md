@@ -234,10 +234,10 @@ state4 --> [*]
 ##### Related User Functions
 
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-upgradeAbility](#UF_LpTracking-upgradeAbility)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+
 
 <a name="UC_LpTracking-Knacks"></a>
 ### UC_LpTracking-Knacks
@@ -415,6 +415,11 @@ this function creates a simple prompt for the user to check if he wants to add t
 
 this function adds a new ability to the actor with rank 0 by default. if this ability was added during an advancement process the rank will be set to 1 instead causing the [UC_LpTracking-upgradeAbility](#UC_LpTracking-upgradeAbility) process.
 
+
+<a name="UF_LpTracking-upgradeAbility"></a>
+## UF_LpTracking-upgradeAbility
+
+upgrading devotions, skills or talents as well as checking for the maximum rank
 
 
 ## System settings
