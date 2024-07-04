@@ -19,7 +19,7 @@ This document describes every Use case and the related user functions. In additi
 Building your own legend covers the following use cases:
 * [UC_LpTracking-Attributes](#UC_LpTracking-Attributes)
 * [UC_LpTracking-addAbility](#UC_LpTracking-addAbility)
-* [UC_LpTracking-upgradeAbilities](#UC_LpTracking-upgradeAbilities)
+* [UC_LpTracking-upgradeAbility](#UC_LpTracking-upgradeAbility)
 * [UC_LpTracking-Knacks](#UC_LpTracking-Knacks)
 * [UC_LpTracking-Spells](#UC_LpTracking-Spells)
 * [UC_LpTracking-Classes](#UC_LpTracking-Classes)
@@ -188,8 +188,8 @@ stateDiagram-V2
 
 
 
-<a name="UC_LpTracking-upgradeAbilities"></a>
-### UC_LpTracking-upgradeAbilities
+<a name="UC_LpTracking-upgradeAbility"></a>
+### UC_LpTracking-upgradeAbility
 
 increasing abilities is responsible for increasing ranks of devotions, skills and talents.
 
@@ -415,7 +415,7 @@ this function creates a simple prompt for the user to check if he wants to add t
 <a name="UF_LpTracking-lpValidationPrompt"></a>
 ## UF_LpTracking-addAbility
 
-this function adds a new ability to the actor with rank 0 by default. if this ability was added during an advancement process the rank will be set to 1 instead causing the [UC_LpTracking-upgradeAbilities](#UC_LpTracking-upgradeAbilities) process.
+this function adds a new ability to the actor with rank 0 by default. if this ability was added during an advancement process the rank will be set to 1 instead causing the [UC_LpTracking-upgradeAbility](#UC_LpTracking-upgradeAbility) process.
 
 
 
