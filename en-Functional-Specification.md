@@ -69,6 +69,7 @@ stateDiagram-v2
 <a name="UC_LpTracking-Attributes"></a>
 ### UC_LpTracking-Attributes
 
+this covers enhancing attribute values. 
 
 #### Diagram
 ```mermaid
