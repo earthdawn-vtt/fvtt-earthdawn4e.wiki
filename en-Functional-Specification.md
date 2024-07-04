@@ -298,6 +298,16 @@ description has the entry "revert"
 
 it is possible to edit legend Point history entries in earnings. Description and Amount can be edited.
 
+<a name="UF_LpTracking-upgradeAttribute"></a>
+## UF_LpTracking-upgradeAttribute
+
+upgrade an attribute value
+
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-lpValidationPrompt
+
+every process upgrading or adding and item or value of an actor of type character will trigger the **Validation Prompt** to enable the user to upgrade the chosen item or value and provide all necessary information about that increase. In addition it provides the option to add or increase as free.
+
 
 
 
