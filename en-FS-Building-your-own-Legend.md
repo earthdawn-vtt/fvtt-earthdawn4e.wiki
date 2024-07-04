@@ -288,6 +288,7 @@ stateDiagram-V2
 * [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
 * [UF_LpTracking-addKnack](#UF_LpTracking-addKnack)
+* [UF_LpTracking-evaluateSourceTalent](#UF_LpTracking-evaluateSourceTalent)
 
 <a name="UC_LpTracking-Spells"></a>
 ### UC_LpTracking-Spells
@@ -456,4 +457,12 @@ upgrading devotions, skills or talents as well as checking for the maximum rank
 <a name="UF_LpTracking-addKnack"></a>
 ## UF_LpTracking-addKnack
 
-knacks can be added to the actor if the actor owns a talent with the right source and the right rank in the source talent. In addition, each talent can only house knacks equal to the rank.
+add a knack to the actor beneath the source Talent
+
+<a name="UF_LpTracking-addKnack"></a>
+## UF_LpTracking-evaluateSourceTalent
+
+to add a knack to the actor, it has to be checked if:
+1. the actor owns a talent with the same source Talent id
+2. the rank of that talent has to be at least equal to the min Rank of the knack
+3. the source talent has less than its ranks in related knacks
