@@ -128,8 +128,43 @@ state4 --> [*]
 <a name="UC_LpTracking-Abilities"></a>
 ### UC_LpTracking-Abilities
 
+increasing abilities is responsible for increasing ranks of devotions, skills and talents.
 
 #### Diagram
+
+```mermaide
+---
+title: upgrade Ability
+---
+stateDiagram-V2
+
+    state1: upgrade Ability
+    state2: validate Legend Points
+    state3: trigger Lp spendings
+    state4: increase Ability
+
+    state maxRank <<choice>>
+    state validateLp <<choice>>
+
+    errorState1: max Rank reached
+    errorState2: not enough Lp
+
+[*] --> state1
+state1 --> maxRank: check ability type max
+maxRank --> errorState1
+note right of errorState1
+    ui notifictaoin
+end note
+maxRank --> state2
+state2 --> validateLp
+validateLp --> errorState2: not enough Lp
+note right of errorState2
+    ui notifictaoin
+end note
+validateLp --> state3
+state3 --> state4
+state4 --> [*]
+```
 
 
 ##### Related User Functions
