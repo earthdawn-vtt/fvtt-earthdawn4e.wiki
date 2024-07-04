@@ -119,15 +119,12 @@ state4 --> [*]
 ```
 
 ##### Related User Functions
-
-* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-upgradeAttribute](#UF_lpTracking-upgradeAttribute)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
-* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
-* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
-* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
-* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+
+* [UF_Setting-lpTrackingAttributeMaxEnhancement](#UF_Setting-lpTrackingAttributeMaxEnhancement)
+* [UF_Setting-lpTrackingAttributes](#UF_Setting-lpTrackingAttributes)
 
 <a name="UC_LpTracking-Abilities"></a>
 ### UC_LpTracking-Abilities
@@ -301,3 +298,16 @@ description has the entry "revert"
 ## UF_LpTracking-editLegendPointHistoryEntries
 
 it is possible to edit legend Point history entries in earnings. Description and Amount can be edited.
+
+
+
+
+
+
+## System settings
+
+<a name="UF_Setting-lpTrackingAttributeMaxEnhancement"></a>
+### UF_Setting-lpTrackingAttributeMaxEnhancement
+
+<a name="UF_Setting-lpTrackingAttributes"></a>
+### UF_Setting-lpTrackingAttributes
