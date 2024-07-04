@@ -18,7 +18,8 @@ This document describes every Use case and the related user functions. In additi
 
 Building your own legend covers the following use cases:
 * [UC_LpTracking-Attributes](#UC_LpTracking-Attributes)
-* [UC_LpTracking-Abilities](#UC_LpTracking-Abilities)
+* [UC_LpTracking-addAbilities](#UC_LpTracking-addAbilities)
+* [UC_LpTracking-upgradeAbilities](#UC_LpTracking-upgradeAbilities)
 * [UC_LpTracking-Knacks](#UC_LpTracking-Knacks)
 * [UC_LpTracking-Spells](#UC_LpTracking-Spells)
 * [UC_LpTracking-Classes](#UC_LpTracking-Classes)
@@ -125,8 +126,70 @@ state4 --> [*]
 * [UF_Setting-lpTrackingAttributeMaxEnhancement](#UF_Setting-lpTrackingAttributeMaxEnhancement)
 * [UF_Setting-lpTrackingAttributes](#UF_Setting-lpTrackingAttributes)
 
-<a name="UC_LpTracking-Abilities"></a>
-### UC_LpTracking-Abilities
+
+<a name="UC_LpTracking-addAbility"></a>
+### UC_LpTracking-addAbility
+
+this functionality is responsible for adding devotions, skills or talents to the actor
+
+#### Diagram
+```mermaid
+---
+title: add/upgrade Ability
+---
+stateDiagram-V2
+
+    state1: _onDropItem
+    state2: validate Legend Points
+    state3: trigger Lp spendings
+    state4: add ability
+    state5: versatility evaluation
+    state6: upgrade ability
+
+    state versatility <<choice>>
+    state versatilityEvaluation <<choice>>
+    state validateLp <<choice>>
+    state fromAdvancement <<choice>>
+
+    errorState1: not enough Lp
+    errorState2: not enough free ranks
+
+    [*] --> state1
+    state1 --> versatility
+    versatility --> state5: talent learned via versatility?
+    versatility --> state2
+    state5 --> versatilityEvaluation
+    versatilityEvaluation --> errorState2: not enough ranks
+    note right of errorState2
+        ui notification
+    end note
+    versatilityEvaluation --> state2
+    state2 --> validateLp
+    validateLp --> errorState1: not enough Lp
+    note right of errorState1
+        ui notification
+    end note
+    validateLp --> state3
+
+    state3 --> state4
+    state4 --> fromAdvancement
+    fromAdvancement --> state6: trigger upgrade Ability 
+    state6 --> [*]
+    fromAdvancement --> [*]
+```
+
+##### Related User Functions
+
+* [UF_LpTracking-versatilityCheck](#UF_LpTracking-versatilityCheck)
+* [UF_LpTracking-addAbility](#UF_LpTracking-addAbility)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [_onDropItem - Foundry Core](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
+
+
+
+<a name="UC_LpTracking-upgradeAbilities"></a>
+### UC_LpTracking-upgradeAbilities
 
 increasing abilities is responsible for increasing ranks of devotions, skills and talents.
 
@@ -343,8 +406,16 @@ upgrade an attribute value
 
 every process upgrading or adding and item or value of an actor of type character will trigger the **Validation Prompt** to enable the user to upgrade the chosen item or value and provide all necessary information about that increase. In addition it provides the option to add or increase as free.
 
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-versatilityCheck
 
+this function creates a simple prompt for the user to check if he wants to add this ability as a versatility talent or not.
+**Note** this option shall only appear if the actor has an ability with the ed-id **versatility**
 
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-addAbility
+
+this function adds a new ability to the actor with rank 0 by default. if this ability was added during an advancement process the rank will be set to 1 instead causing the [UC_LpTracking-upgradeAbilities](#UC_LpTracking-upgradeAbilities) process.
 
 
 
