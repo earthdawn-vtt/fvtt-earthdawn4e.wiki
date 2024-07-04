@@ -98,3 +98,5 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 ## Specifications
 * [Design Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Design-Specification)
 * [Functional Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Functional-Specification)
+  * [Building your own Legend](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Building-your-own-Legend)
+  * [System Settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)
