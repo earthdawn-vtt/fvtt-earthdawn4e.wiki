@@ -1,0 +1,405 @@
+
+Building your own legend covers the following use cases:
+* [UC_LpTracking-Attributes](#UC_LpTracking-Attributes)
+* [UC_LpTracking-addAbility](#UC_LpTracking-addAbility)
+* [UC_LpTracking-upgradeAbility](#UC_LpTracking-upgradeAbility)
+* [UC_LpTracking-Knacks](#UC_LpTracking-Knacks)
+* [UC_LpTracking-Spells](#UC_LpTracking-Spells)
+* [UC_LpTracking-Classes](#UC_LpTracking-Classes)
+* [UC_LpTracking-History](#UC_LpTracking-History)
+* [UC_LpTracking-Threads](#UC_LpTracking-Threads)
+
+each one of the above will be described in detail in the following chapters.
+
+<a name="UC_LpTracking-History"></a>
+### UC_LpTracking-History
+
+The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. Three different overviews are available in the History prompt, showing an History of all earned legend Points, another History shows all spendings of legend Points. The third overview is a combination which is not changeable.
+
+#### Diagram
+```mermaid
+stateDiagram-v2
+    state1: History Spend
+    state2: History Earned
+    state3: History Log
+    interaction1: Edit History
+    interaction2: Delete History
+    interaction3: assign Lp
+    interaction4: trigger Lp spending
+    [*] --> interaction4
+    [*] --> interaction3
+    state1 --> state3
+    state2 --> state3
+    interaction1 --> state2
+    interaction3 --> state2
+    interaction4 --> state1
+    interaction2 --> state1
+    state3 --> [*]
+
+```
+
+##### Related User Functions
+
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+
+
+<a name="UC_LpTracking-Attributes"></a>
+### UC_LpTracking-Attributes
+
+this covers enhancing attribute values. 
+
+#### Diagram
+```mermaid
+---
+title: upgrade Attributes
+---
+stateDiagram-V2
+state1: trigger upgrade Attribute
+state2: validate Legend points
+state3: trigger Lp spending
+state4: increase Attribute
+systemSetting1: Setting - max Attribute Enhances
+systemSetting2: Setting - Attribute Enhancement Option
+
+errorState1: no more enhances possible
+errorState2: not enough legend points
+errorState3: already enhanced an attribute this circle
+
+
+state maxEnhancement <<choice>>
+state enhancesVsCircle <<choice>>
+state attributeEnhancementOption <<choice>>
+state validateLp <<choice>>
+
+[*] --> state1
+state1 --> maxEnhancement
+systemSetting1 --> maxEnhancement
+maxEnhancement --> errorState1: max enhancement reached
+note right of errorState1
+    Ui notification
+end note
+maxEnhancement --> attributeEnhancementOption: max enhancement not reached
+systemSetting2 --> attributeEnhancementOption
+attributeEnhancementOption --> state2: Buy Attribute Points any time
+attributeEnhancementOption --> enhancesVsCircle: only 1 enhancement per circle
+enhancesVsCircle --> errorState3: already enhanced 1 attribute this circle
+note right of errorState3
+    Ui notification
+end note
+enhancesVsCircle --> state2
+state2 --> validateLp
+validateLp --> errorState2: not enough Lp
+note right of errorState2
+    Ui notification
+end note
+validateLp --> state3: enough Lp
+state3 --> state4
+state4 --> [*]
+```
+
+##### Related User Functions
+* [UF_LpTracking-upgradeAttribute](#UF_lpTracking-upgradeAttribute)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+* [UF_Setting-lpTrackingAttributeMaxEnhancement](#UF_Setting-lpTrackingAttributeMaxEnhancement)
+* [UF_Setting-lpTrackingAttributes](#UF_Setting-lpTrackingAttributes)
+
+
+<a name="UC_LpTracking-addAbility"></a>
+### UC_LpTracking-addAbility
+
+this functionality is responsible for adding devotions, skills or talents to the actor
+
+#### Diagram
+```mermaid
+---
+title: add/upgrade Ability
+---
+stateDiagram-V2
+
+    state1: _onDropItem
+    state2: validate Legend Points
+    state3: trigger Lp spendings
+    state4: add ability
+    state5: versatility evaluation
+    state6: upgrade ability
+
+    state versatility <<choice>>
+    state versatilityEvaluation <<choice>>
+    state validateLp <<choice>>
+    state fromAdvancement <<choice>>
+
+    errorState1: not enough Lp
+    errorState2: not enough free ranks
+
+    [*] --> state1
+    state1 --> versatility
+    versatility --> state5: talent learned via versatility?
+    versatility --> state2
+    state5 --> versatilityEvaluation
+    versatilityEvaluation --> errorState2: not enough ranks
+    note right of errorState2
+        ui notification
+    end note
+    versatilityEvaluation --> state2
+    state2 --> validateLp
+    validateLp --> errorState1: not enough Lp
+    note right of errorState1
+        ui notification
+    end note
+    validateLp --> state3
+
+    state3 --> state4
+    state4 --> fromAdvancement
+    fromAdvancement --> state6: trigger upgrade Ability 
+    state6 --> [*]
+    fromAdvancement --> [*]
+```
+
+##### Related User Functions
+
+* [UF_LpTracking-versatilityCheck](#UF_LpTracking-versatilityCheck)
+* [UF_LpTracking-addAbility](#UF_LpTracking-addAbility)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [_onDropItem - Foundry Core](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
+
+
+
+<a name="UC_LpTracking-upgradeAbility"></a>
+### UC_LpTracking-upgradeAbility
+
+increasing abilities is responsible for increasing ranks of devotions, skills and talents.
+
+#### Diagram
+
+```mermaid
+---
+title: upgrade Ability
+---
+stateDiagram-V2
+
+    state1: upgrade Ability
+    state2: validate Legend Points
+    state3: trigger Lp spendings
+    state4: increase Ability
+
+    state maxRank <<choice>>
+    state validateLp <<choice>>
+
+    errorState1: max Rank reached
+    errorState2: not enough Lp
+
+[*] --> state1
+state1 --> maxRank: check ability type max
+maxRank --> errorState1
+note right of errorState1
+    ui notifictaoin
+end note
+maxRank --> state2
+state2 --> validateLp
+validateLp --> errorState2: not enough Lp
+note right of errorState2
+    ui notifictaoin
+end note
+validateLp --> state3
+state3 --> state4
+state4 --> [*]
+```
+
+
+##### Related User Functions
+
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-upgradeAbility](#UF_LpTracking-upgradeAbility)
+* [UF_LpTracking-lpValidationPrompt](#UF_LpTracking-lpValidationPrompt)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+
+
+<a name="UC_LpTracking-Knacks"></a>
+### UC_LpTracking-Knacks
+
+
+#### Diagram
+
+
+##### Related User Functions
+
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+
+<a name="UC_LpTracking-Spells"></a>
+### UC_LpTracking-Spells
+
+
+#### Diagram
+
+
+##### Related User Functions
+
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+
+<a name="UC_LpTracking-Classes"></a>
+### UC_LpTracking-Classes
+
+
+#### Diagram
+
+
+##### Related User Functions
+
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+
+<a name="UC_LpTracking-Threads"></a>
+### UC_LpTracking-Threads
+
+
+#### Diagram
+
+
+##### Related User Functions
+
+* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
+* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
+* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
+* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
+* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
+* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
+* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+
+<a name="UC_<TOPIC>-<UCNAME>"></a>
+### UC_<TOPIC>-<UCNAME>
+
+
+#### Diagram
+
+
+##### Related User Functions
+
+* [UF_<TOPIC>-<UFAME>](#UF_<TOPIC>-<UFAME>)
+* [UF_<TOPIC>-<UFAME>](#UF_<TOPIC>-<UFAME>)
+* [UF_<TOPIC>-<UFAME>](#UF_<TOPIC>-<UFAME>)
+* [UF_<TOPIC>-<UFAME>](#UF_<TOPIC>-<UFAME>)
+* [UF_<TOPIC>-<UFAME>](#UF_<TOPIC>-<UFAME>)
+
+
+# User Functions
+
+<a name="UF_<TOPIC>-<UFAME>"></a>
+## UF_<TOPIC>-<UFAME>
+
+<a name="UF_LpTracking_assignLp"></a>
+## UF-LpTracking_assignLp
+
+this functionality is triggered by the chat command /lp (GM only) and will create a prompt with a field for the Legend Points, another field for a dedicated description, and the option to assign Actors of type Character. 
+
+The Actors shown in this list are:
+* all Actors which are configured to an active user (selected by default)
+* all Actors which are configured to an inactive user 
+* all Actors which are owned by a player but are not configured yet.
+
+confirming the prompt will create one TransactionData for every selected Actor (see [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction) )
+
+<a name="UF_LpTracking-addLpTransaction"></a>
+## UF_LpTracking-addLpTransaction
+
+this functionality creates an entry in either actor.system.lp.earnings or actor.system.lp.spendings. In addition every entry of either paths will as well be create an entry in actor.system.lp.log. 
+
+Each entry contains the following data:
+amount
+date
+lpBefore
+lpAfter
+description
+
+spendings have a few **additional** data:
+type
+name
+value.before
+value.after
+itemUuid
+
+
+<a name="UF_LpTracking-legendPointHistoryLog"></a>
+## UF_LpTracking-legendPointHistoryLog
+
+keeps the LpTransactionData organized by date. it is a combination of type "earnings" and "spendings"
+
+<a name="UF_LpTracking-legendPointHistorySpend"></a>
+## UF_LpTracking-legendPointHistorySpend
+
+all LpTransactionData with the type "earnings" sorted by date.
+
+<a name="UF_LpTracking-legendPointHistoryEarned"></a>
+## UF_LpTracking-legendPointHistoryEarned
+
+all LpTransactionData with the type "spendings" sorted by date and grouped by itemUuid (or name if no uuid is available. e.g. attributes)
+
+<a name="UF_LpTracking-deleteLegendPointHistoryEntries"></a>
+## UF_LpTracking-deleteLegendPointHistoryEntries
+
+reverts the selected History entry (only for spendings). it is only possible to delete the last entry per itemUuid (or name if no uuid is available. e.g. attributes). the revert creates another LpTransactionData entry in [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction) which has the type "log". this entry shows the reverted data for:
+* amount
+* value.before
+* value.after
+
+description has the entry "revert"
+
+<a name="UF_LpTracking-editLegendPointHistoryEntries"></a>
+## UF_LpTracking-editLegendPointHistoryEntries
+
+it is possible to edit legend Point history entries in earnings. Description and Amount can be edited.
+
+<a name="UF_LpTracking-upgradeAttribute"></a>
+## UF_LpTracking-upgradeAttribute
+
+upgrade an attribute value
+
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-lpValidationPrompt
+
+every process upgrading or adding and item or value of an actor of type character will trigger the **Validation Prompt** to enable the user to upgrade the chosen item or value and provide all necessary information about that increase. In addition it provides the option to add or increase as free.
+
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-versatilityCheck
+
+this function creates a simple prompt for the user to check if he wants to add this ability as a versatility talent or not.
+**Note** this option shall only appear if the actor has an ability with the ed-id **versatility**
+
+<a name="UF_LpTracking-lpValidationPrompt"></a>
+## UF_LpTracking-addAbility
+
+this function adds a new ability to the actor with rank 0 by default. if this ability was added during an advancement process the rank will be set to 1 instead causing the [UC_LpTracking-upgradeAbility](#UC_LpTracking-upgradeAbility) process.
+
+
+<a name="UF_LpTracking-upgradeAbility"></a>
+## UF_LpTracking-upgradeAbility
+
+upgrading devotions, skills or talents as well as checking for the maximum rank
