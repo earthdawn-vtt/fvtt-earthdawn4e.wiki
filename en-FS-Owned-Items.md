@@ -94,7 +94,10 @@ stateDiagram-v2
 <a name="UF_ActorEquipments-rotateItemStatus"></a>
 ## UF_ActorEquipments-rotateItemStatus
 
-this user function is responsible for stepping through the different equipment status. This function is calling [UF_ActorEquipments-updateItemStates](#UF_ActorEquipments-updateItemStates) directly
+this user function is responsible for stepping through the different equipment status. This function is calling [UF_ActorEquipments-updateItemStates](#UF_ActorEquipments-updateItemStates) directly.
+This user function changes the item status per click (left as shown in the diagram, right reverse) one step further. the first three status are available for all physical items (Armor, Equipment, Shield and Weapon) the last 4 are only available for Weapons.
+A weapon can only get status *tail* if the namegiver item of the actor has the related check active. 
+The weapon size in combination with the namegiver item values for one and two handed sizes define if a weapon can get the next status, if not, the next status is skipped.
 
 
 <a name="UF_ActorEquipments-updateItemStates"></a>
@@ -105,7 +108,7 @@ this user function checks if the next item status in line is possible for the eq
 <a name="UF_ActorEquipments-addUnequipItemUpdate"></a>
 ## UF_ActorEquipments-addUnequipItemUpdate
 
-this user function sets equipments which are not able to be hold any more back to the carried status (e.g. it is only possible to hold one two handed weapon, or on shield etc.)
+this user function sets equipments which are not able to be hold any more back to the carried status (e.g. it is only possible to hold one two handed weapon, or on shield etc.). Shields have the option to be worn together with bows. If the check is set for a shield, this shield will not be set to carried if a bow is equipped but stays in status equipped. Armor items have the option to be piecemeal armor items. If that is the case, combination of armor pieces are possible according to the rules in mystic paths.
 
 <a name="UF_ActorEquipments-XXXX"></a>
 ## UF_ActorEquipments-XXXX
