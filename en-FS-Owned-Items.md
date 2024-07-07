@@ -53,12 +53,12 @@ stateDiagram-v2
 
 #### Test Coverage 
 
-[Test item rotation of Equipments](https://github.com/patrickmohrmann/earthdawn4eV2/issues/802)
-[Test item rotation of Armor](https://github.com/patrickmohrmann/earthdawn4eV2/issues/803)
-[Test item rotation of Shields](https://github.com/patrickmohrmann/earthdawn4eV2/issues/804)
-[Test item rotation of Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/805)
-[Test automatic unequip of armor](https://github.com/patrickmohrmann/earthdawn4eV2/issues/806)
-[Test automatic unequip of Shields and Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/807)
+* [Test item rotation of Equipments](https://github.com/patrickmohrmann/earthdawn4eV2/issues/802)
+* [Test item rotation of Armor](https://github.com/patrickmohrmann/earthdawn4eV2/issues/803)
+* [Test item rotation of Shields](https://github.com/patrickmohrmann/earthdawn4eV2/issues/804)
+* [Test item rotation of Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/805)
+* [Test automatic unequip of armor](https://github.com/patrickmohrmann/earthdawn4eV2/issues/806)
+* [Test automatic unequip of Shields and Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/807)
 
 
 
