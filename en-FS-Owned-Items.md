@@ -16,6 +16,7 @@ Every physical item has an equipped status. This status can be changed by the us
 ##### Related User Functions
 * [UF_ActorEquipments-rotateItemStatus](#UF_ActorEquipments-rotateItemStatus)
 * [UF_ActorEquipments-updateItemStates](#UF_ActorEquipments-updateItemStates)
+* [UF_ActorEquipments-addUnequipItemUpdate](#UF_ActorEquipments-addUnequipItemUpdate)
 * [_onDropItem](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
 
 
@@ -61,12 +62,24 @@ Every physical item has an equipped status. This status can be changed by the us
 <a name="UF_ActorEquipments-rotateItemStatus"></a>
 ## UF_ActorEquipments-rotateItemStatus
 
+this user function is responsible for stepping through the different equipment status. This function is calling [UF_ActorEquipments-updateItemStates](#UF_ActorEquipments-updateItemStates) directly
 
 
 <a name="UF_ActorEquipments-updateItemStates"></a>
 ## UF_ActorEquipments-updateItemStates
 
+this user function checks if the next item status in line is possible for the equipment and will change the item status of that equipment. This function is calling [UF_ActorEquipments-addUnequipItemUpdate](#UF_ActorEquipments-addUnequipItemUpdate) directly
 
+<a name="UF_ActorEquipments-addUnequipItemUpdate"></a>
+## UF_ActorEquipments-addUnequipItemUpdate
+
+this user function sets equipments which are not able to be hold any more back to the carried status (e.g. it is only possible to hold one two handed weapon, or on shield etc.)
+
+<a name="UF_ActorEquipments-XXXX"></a>
+## UF_ActorEquipments-XXXX
+
+<a name="UF_ActorEquipments-XXXX"></a>
+## UF_ActorEquipments-XXXX
 
 <a name="UF_ActorEquipments-XXXX"></a>
 ## UF_ActorEquipments-XXXX
