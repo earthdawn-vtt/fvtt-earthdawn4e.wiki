@@ -40,8 +40,7 @@ stateDiagram-v2
     state9 --> state11
     state11 --> Rotate
     Rotate --> state11
-    Rotate --> state10
-    state11 --> state10 : status from Rotate + 1
+    Rotate --> state10 : status from Rotate + 1
     state10 --> state8  
     state8 --> [*]
 ```
