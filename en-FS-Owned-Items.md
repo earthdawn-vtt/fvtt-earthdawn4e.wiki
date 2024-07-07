@@ -11,7 +11,40 @@ This use case covers all armor-, equipment-, shield- and weapon-items (further r
 Every physical item has an equipped status. This status can be changed by the user in the equipment tab by right- or left-click on the status icon. 
 
 #### Diagram
+```mermaid
+stateDiagram-v2
+    state1: not carried
+    state2: carried
+    state3: equipped
+    state4: main hand
+    state5: off hand
+    state6: both hands
+    state7: tail
+    state8: unequip other items
+    state9: trigger status change
+    state10: change new status
+    state11: validate current status
+   
+    state Rotate {
+        
+        state1 --> state2
+        state2 --> state3
+        state3 --> state4
+        state4 --> state5 
+        state5 --> state6
+        state6 --> state7
+        state7 --> state1
+    }
 
+    [*] --> state9
+    state9 --> state11
+    state11 --> Rotate
+    Rotate --> state11
+    Rotate --> state10
+    state11 --> state10 : status from Rotate + 1
+    state10 --> state8  
+    state8 --> [*]
+```
 
 ##### Related User Functions
 * [UF_ActorEquipments-rotateItemStatus](#UF_ActorEquipments-rotateItemStatus)
