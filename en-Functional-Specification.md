@@ -12,7 +12,9 @@ This document describes every Use case and the related user functions. In additi
 
 ## Effect Tests
 
-## ...
+## Owned Items
+
+THis chapter covers the handling and usage of items owned by actors. [Owned Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Owned-Items)
 
 ## Building your own Legend
 
