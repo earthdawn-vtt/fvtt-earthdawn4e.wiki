@@ -47,7 +47,7 @@ stateDiagram-v2
 
 ##### Related User Functions
 * [UF_ActorEquipments-rotateItemStatus](#UF_ActorEquipments-rotateItemStatus)
-* [UF_ActorEquipments-updateItemStates](#UF_ActorEquipments-updateItemStates)
+* [UF_ActorEquipments-_updateItemStates](#UF_ActorEquipments-_updateItemStates)
 * [UF_ActorEquipments-addUnequipItemUpdate](#UF_ActorEquipments-addUnequipItemUpdate)
 * [_onDropItem](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
 
@@ -109,8 +109,8 @@ A weapon can only get status *tail* if the namegiver item of the actor has the r
 The weapon size in combination with the namegiver item values for one and two handed sizes define if a weapon can get the next status, if not, the next status is skipped.
 
 
-<a name="UF_ActorEquipments-updateItemStates"></a>
-## UF_ActorEquipments-updateItemStates
+<a name="UF_ActorEquipments-_updateItemStates"></a>
+## UF_ActorEquipments-_updateItemStates
 
 this user function checks if the next item status in line is possible for the equipment and will change the item status of that equipment. This function is calling [UF_ActorEquipments-addUnequipItemUpdate](#UF_ActorEquipments-addUnequipItemUpdate) directly
 
