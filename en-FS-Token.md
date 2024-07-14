@@ -1,14 +1,14 @@
 
-XTOPICX covers the following use cases:
-* [UC_XXXXXX](#UC_XXXXXX)
+The Chapter Token covers the following use cases:
+* [UC_Token-Resources](#UC_Token-Resources)
 
 
 each one of the above will be described in detail in the following chapters.
 
-<a name="UC_XXXXXX"></a>
-### UC_XXXXXX
+<a name="UC_Token-Resources"></a>
+### UC_Token-Resources
 
-The Use Case UC_XXXXXX covers ... .
+The Use Case UC_Token-Resources covers all token related Resources functionality.
 
 #### Diagram
 
