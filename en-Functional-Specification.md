@@ -12,9 +12,13 @@ This document describes every Use case and the related user functions. In additi
 
 ## Effect Tests
 
+## Token
+
+THis chapter covers token of actors. [Token](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Token)
+
 ## Owned Items
 
-THis chapter covers the handling and usage of items owned by actors. [Owned Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Owned-Items)
+This chapter covers the handling and usage of items owned by actors. [Owned Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Owned-Items)
 
 ## Building your own Legend
 
