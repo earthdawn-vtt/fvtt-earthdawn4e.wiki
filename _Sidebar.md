@@ -98,6 +98,7 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 ## Specifications
 * [Design Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Design-Specification)
 * [Functional Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Functional-Specification)
+  * [Token](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Token)
   * [Owned Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Owned-Items)
   * [Rolls](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Rolls)
   * [Building your own Legend](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Building-your-own-Legend)
