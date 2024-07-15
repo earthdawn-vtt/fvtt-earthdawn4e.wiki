@@ -15,11 +15,11 @@ The Use Case UC_XXXXXX covers ... .
 
 ##### Related User Functions
 
-* [UF-YYYYYY](#UF-YYYYYY)
-* [UF-YYYYYY](#UF-YYYYYY)
-* [UF-YYYYYY](#UF-YYYYYY)
-* [UF-YYYYYY](#UF-YYYYYY)
-* [UF-YYYYYY](#UF-YYYYYY)
+* [UF_YYYYYY](#UF_YYYYYY)
+* [UF_YYYYYY](#UF_YYYYYY)
+* [UF_YYYYYY](#UF_YYYYYY)
+* [UF_YYYYYY](#UF_YYYYYY)
+* [UF_YYYYYY](#UF_YYYYYY)
 
 
 # User Functions
