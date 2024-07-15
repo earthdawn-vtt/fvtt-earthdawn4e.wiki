@@ -25,6 +25,7 @@ state3: evaluate Dialog
 state4: assign Damage
 state5: wound
 state6: knock down test
+state7: assign Damage
 
 state wound <<choice>>
 state knockdown <<choice>>
@@ -39,7 +40,8 @@ wound --> [*]: no wound
 wound --> state5: damage causes wound
 state5 --> [*]: no knock down test
 state5 --> state6: knock down test is triggered
-state6 --> [*]
+state6 --> state7
+state7 --> [*]
 ```
 
 
