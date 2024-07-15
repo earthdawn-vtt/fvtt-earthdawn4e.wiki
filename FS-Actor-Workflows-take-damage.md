@@ -36,9 +36,9 @@ state1 --> state2
 state2 --> state3: fill Dialog
 state3 --> state4: evaluate Dialog input
 state4 --> wound
-wound --> [*]: no wound
+wound --> state7: no wound
 wound --> state5: damage causes wound
-state5 --> [*]: no knock down test
+state5 --> state7: no knock down test
 state5 --> state6: knock down test is triggered
 state6 --> state7
 state7 --> [*]
