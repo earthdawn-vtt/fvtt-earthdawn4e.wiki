@@ -23,19 +23,30 @@ state1: Take Damage Button
 state2: Take Damage Dialog
 state3: evaluate Dialog
 state4: assign Damage
+state5: wound
+state5: knock down test
+
+state wound <<choice>>
+state knockdown <<choice>>
+
 
 [*] --> state1
 state1 --> state2
 state2 --> state3: fill Dialog
 state3 --> state4: evaluate Dialog input
-state4 --> [*]
+state4 --> wound
+wound --> [*]: no wound
+wound --> state5: damage causes wound
+state5 --> [*]: no knock down test
+state5 --> state6: knock down test is triggered
+state6 --> [*]
 ```
 
 
 ##### Related User Functions
 
-* [UF_YYYYYY](#UF_YYYYYY)
-* [UF_YYYYYY](#UF_YYYYYY)
+* [UF_Actor-getPrompt](#UF_Actor-getPrompt)
+* [UF_Actor-takeDamage](#UF_Actor-takeDamage)
 * [UF_YYYYYY](#UF_YYYYYY)
 * [UF_YYYYYY](#UF_YYYYYY)
 * [UF_YYYYYY](#UF_YYYYYY)
@@ -45,3 +56,19 @@ state4 --> [*]
 
 <a name="UF_<TOPIC>-<UFAME>"></a>
 ## UF_<TOPIC>-<UFAME>
+
+<a name="UF_Actor-getPrompt"></a>
+## UF_Actor-getPrompt
+
+the User Function getPrompt is related to several Use Cases. It is responsible for creating a specific Dialog from the **PromptFactory** class based on the input. 
+
+<a name="UF_Actor-takeDamage"></a>
+## UF_Actor-takeDamage
+
+This User Function is responsible for assigning damage to an Actor. Several parameter decide the conditions of the damage:
+* is the damage strain damage? (this always ignores Armor)
+* is it physical or stun damage?
+* is the damage of physical or mystical nature (which armor protects)?
+* is armor ignored?
+all those above mentioned parameter define the damage value the actor takes. 
+in addition to this damage it is although possible, that the actor is taking **one** wound if the damage is equal or higher than the wound threshold of that actor.
