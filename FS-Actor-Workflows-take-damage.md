@@ -17,6 +17,19 @@ The Use Case UC_Actor-takeDamage covers the user option to take damage for an ac
 This functionality allows users to assign damage to actors they control outside of any encounter situation with related chat options.
 
 #### Diagram
+```mermaid
+stateDiagram-v2
+state1: Take Damage Button
+state2: Take Damage Dialog
+state3: evaluate Dialog
+state4: assign Damage
+
+[*] --> state1
+state1 --> state2
+state2 --> state3: fill Dialog
+state3 --> state4: evaluate Dialog input
+state4 --> [*]
+```
 
 
 ##### Related User Functions
