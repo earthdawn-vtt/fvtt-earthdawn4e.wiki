@@ -24,7 +24,7 @@ state2: Take Damage Dialog
 state3: evaluate Dialog
 state4: assign Damage
 state5: wound
-state5: knock down test
+state6: knock down test
 
 state wound <<choice>>
 state knockdown <<choice>>
