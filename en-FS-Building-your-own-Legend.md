@@ -341,7 +341,6 @@ stateDiagram-v2
     state8: increase free talents
     state9: choose Talent option
     state11: choose Devotion
-    state12: upgradable
     
     
     state enoughLp <<choice>>
