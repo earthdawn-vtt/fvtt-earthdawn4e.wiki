@@ -9,6 +9,7 @@ Building your own legend covers the following use cases:
 * [UC_LpTracking-History](#UC_LpTracking-History)
 * [UC_LpTracking-Threads](#UC_LpTracking-Threads)
 
+
 each one of the above will be described in detail in the following chapters.
 
 <a name="UC_LpTracking-History"></a>
