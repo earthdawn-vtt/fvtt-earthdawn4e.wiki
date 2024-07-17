@@ -314,6 +314,77 @@ stateDiagram-V2
 
 
 #### Diagram
+```mermaid
+
+stateDiagram-v2
+    state1: discipline
+    state2: path
+    state3: questor
+    state4: enough LP 
+    state5: system Settings
+    state6: choose Talent Option
+    state7: add Abilities and Effects
+    state8: increase free talents
+    state9: choose Talent option
+    state11: choose Devotion
+    
+    
+    state enoughLp <<choice>>
+    state classType <<choice>>
+    state talentRequirement <<choice>>
+    state knackLevel <<choice>>
+    state questor <<choice>>
+
+
+    errorState1: no more enhances possible
+    errorState2: not enough legend points
+    errorState3: not all Talents are high enough
+    errorState4: pathTalent not high enough
+    errorState5: questor Devotion not high enough
+
+    [*] --> classType
+    classType --> state1
+    classType --> state2
+    classType --> state3 
+
+    state1 --> state5: enhancemen Options
+
+    state5 --> talentRequirement
+    talentRequirement --> state4
+    talentRequirement --> errorState3
+    note right of errorState3
+        Ui notification
+    end note
+    
+    state4
+    state4 --> enoughLp
+    enoughLp --> state6
+    enoughLp --> errorState1
+    note right of errorState1
+        Ui notification
+    end note
+    state6 --> state8
+    state8 --> state7
+    state7 --> [*]
+
+
+    state2 --> knackLevel: path Talent high enough
+    knackLevel --> state9
+    knackLevel --> errorstate4
+    note right of errorstate4
+        Ui notification
+    end note
+    state9 --> state7
+  
+
+    state3 --> questor: questor Devotion high enough
+    questor --> state11
+    questor --> errorstate5
+    note right of errorstate5
+        Ui notification
+    end note
+    state11 --> state7
+```
 
 
 ##### Related User Functions
