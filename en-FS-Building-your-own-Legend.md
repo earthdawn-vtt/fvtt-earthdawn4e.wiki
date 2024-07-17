@@ -312,9 +312,9 @@ stateDiagram-V2
 <a name="UC_LpTracking-Classes"></a>
 ### UC_LpTracking-Classes
 
-This Use Case handles the increase of Class Items (Disciplines, Paths and Questors). The increase is triggered by the upgrade icon in the Character Sheet (arrow up) on the respective class item. The trigger will first decide which class item shall be enhanced and then checks if the item itself is not at the max depending on the class items ranks/circle. 
+This Use Case handles the increase of Class Items (Disciplines, Paths and Questors). The increase is triggered by the upgrade icon in the Character Sheet (arrow up) on the respective class item. The trigger will first decide which class item shall be enhanced and then checks if the item itself is not at the max Rank/Circle.
 For discipline items the system settings for Talent increases will be taken into account and the current talents of the actor will be checked against this setting. Furthermore it will be checked if the actor has enough Legend points to at least upgrade the discipline talent of the next circle. 
-If all those checks are done, a prompt appears to request the user to select the optional talent for this circle. Confirming this prompt will add all discipline- and free - talents as well as all effects and special abilities of that circle in addition to the chosen optional Talent to the actor. 
+If all those checks are done, a prompt appears to request the user to select the optional talent for this circle. The optional Talent options will be collected from the pools of the class item. Chosen Talents will not appear again in that list. Confirming this prompt will add all discipline- and free - talents as well as all effects and special abilities of that circle in addition to the chosen optional Talent to the actor. All talents will get the tier updated to the new level. In addition the field for the sourc Class and the level added to the actor will be set.  
 In addition to that, the circle of the class item will be increased by one and all free talents of this discipline will be upgraded to be on the same level.
 
 For Path items, there will be only one check, which is, to verify, if the path talent is at least as high as the new level. If this check is done, a prompt will appear requesting the user to choose the talent from the list. Confirming the prompt will add the chosen talent as well as any other ability of effect from the pools area of that rank to the actor. 
@@ -322,6 +322,11 @@ In addition the rank of the path will be increased by one.
 
 for Questor items, there will be only one check, which is, to verify, if the questor devotion is at least as high as the new level. If this check is done, a prompt will appear requesting the user to choose the devotion from the list. Confirming the prompt will add the chosen devotion as well as any other ability of effect from the pools area of that rank to the actor. 
 In addition the rank of the path will be increased by one.
+
+##### additional checks
+
+- gehören die talente zur diziplin
+- freie talente werden automatisch erhöht
 
 #### Diagram
 ```mermaid
@@ -399,7 +404,7 @@ stateDiagram-v2
 
 ##### Related User Functions (TBD)
 
-* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
+* [UF_LpTracking-upgradeDiscipline](#UF_LpTracking-upgradeDiscipline)
 * [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
 * [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
 * [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
