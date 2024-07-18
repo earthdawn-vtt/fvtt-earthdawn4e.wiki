@@ -23,6 +23,7 @@ stateDiagram-v2
     state1: History Spend
     state2: History Earned
     interaction1: Edit History
+    interaction5: Add History
     interaction2: Delete History
     interaction3: assign Lp
     interaction4: trigger Lp spending
@@ -32,6 +33,7 @@ stateDiagram-v2
     state2 --> [*]
     interaction1 --> state2
     interaction3 --> state2
+    interaction5 --> state1
     interaction4 --> state1
     interaction2 --> state1
     
