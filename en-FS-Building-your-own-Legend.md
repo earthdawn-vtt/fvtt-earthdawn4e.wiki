@@ -33,7 +33,7 @@ stateDiagram-v2
     state2 --> [*]
     interaction1 --> state2
     interaction3 --> state2
-    interaction5 --> state1
+    interaction5 --> state2
     interaction4 --> state1
     interaction2 --> state1
     
