@@ -404,13 +404,15 @@ stateDiagram-v2
 ##### Related User Functions (TBD)
 
 * [UF_LpTracking-upgradeDiscipline](#UF_LpTracking-upgradeDiscipline)
-* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
-* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
-* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
-* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
-* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+* [UF_LpTracking-upgradePath](#UF_LpTracking-upgradePath)
+* [UF_LpTracking-upgradeQuestor](#UF_LpTracking-upgradeQuestor)
+* [UF_LpTracking-addAbility](#UF_LpTracking-addAbility)
+* [UF_LpTracking-upgradeAbility](#UF_LpTracking-upgradeAbility)
+* [UF_LpTracking-checkDuplicateAbilityName](#UF_LpTracking-checkDuplicateAbilityName)
+* [UF_LpTracking-upgradeFreeTalents](#UF_LpTracking-upgradeFreeTalents)
+* [UF_Setting-lpTrackingAllTalents](#UF_Setting-lpTrackingAllTalents)
+
+
 
 <a name="UC_LpTracking-Threads"></a>
 ### UC_LpTracking-Threads
@@ -552,3 +554,31 @@ to add a knack to the actor, it has to be checked if:
 1. the actor owns a talent with the same source Talent id
 2. the rank of that talent has to be at least equal to the min Rank of the knack
 3. the source talent has less than its ranks in related knacks
+
+<a name="UF_LpTracking-upgradeDiscipline"></a>
+## UF_LpTracking-upgradeDiscipline
+
+This functionality upgrades the item if:
+1. talents are at the right level (see [UF_Setting-lpTrackingAllTalents](#UF_Setting-lpTrackingAllTalents) )
+2. enough LP are available to at least increase the discipline Talent to rank 1
+
+
+<a name="UF_LpTracking-upgradePath"></a>
+## UF_LpTracking-upgradePath
+
+add a knack to the actor beneath the source Talent
+
+<a name="UF_LpTracking-upgradeQuestor"></a>
+## UF_LpTracking-upgradeQuestor
+
+add a knack to the actor beneath the source Talent
+
+<a name="UF_LpTracking-checkDuplicateAbilityName"></a>
+## UF_LpTracking-checkDuplicateAbilityName
+
+add a knack to the actor beneath the source Talent
+
+<a name="UF_LpTracking-upgradeFreeTalents"></a>
+## UF_LpTracking-upgradeFreeTalents
+
+add a knack to the actor beneath the source Talent
