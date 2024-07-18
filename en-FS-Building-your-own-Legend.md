@@ -294,20 +294,48 @@ stateDiagram-V2
 <a name="UC_LpTracking-Spells"></a>
 ### UC_LpTracking-Spells
 
+This use case covers the learning of new spells functionality. If a spell item is dropped to an actor of type character, a prompt will open to chose one of the grimoire items of the character (see [Grimoire Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/FS-Grimoire-Items) ). the Prompt provides information about the current and required legend points. The Prompt can be confirmed with a free button (not using any LP) or the confirm button (only possible if enough LP are available) or the interaction can be cancelled.
 
 #### Diagram
+```mermaid
+stateDiagram-v2
+    state1: drop a Spell to the actor
+    state2: trigger patterncraft test
+    stateEnd: add spell to Grimoire
+
+    state patterncraftTest <<choice>>
+    state enoughLp <<choice>>
+
+    errorState1: patterncraft test not successful
+    errorState2: not enough Lp
+    
+    [*] --> state1
+    state1 --> enoughLp
+    enoughLp --> state2
+    enoughLp --> errorState2: not enough LP
+    note right of errorState2
+        ui notification
+    end note
+    state2 --> patterncraftTest: success or not
+    patterncraftTest --> errorState1: not enough LP
+    note right of errorState1
+        ui notification
+    end note
+    patterncraftTest --> stateEnd
+    stateEnd --> [*]
+```
 
 
 ##### Related User Functions
 
-* [UF-LpTracking_assignLp](#UF-LpTracking_assignLp)
-* [UF_LpTracking-addLpTransaction](#UF_LpTracking-addLpTransaction)
-* [UF_LpTracking-legendPointHistoryLog](#UF_LpTracking-legendPointHistoryLog)
-* [UF_LpTracking-legendPointHistorySpend](#UF_LpTracking-legendPointHistorySpend)
-* [UF_LpTracking-legendPointHistoryEarned](#UF_LpTracking-legendPointHistoryEarned)
-* [UF_LpTracking-deleteLegendPointHistoryEntries](#UF_LpTracking-deleteLegendPointHistoryEntries)
-* [UF_LpTracking-editLegendPointHistoryEntries](#UF_LpTracking-editLegendPointHistoryEntries)
-* [UF_LpTracking-XXXXXX](#UF_LpTracking-XXXXXX)
+
+* [UF_LpTracking-validateDropItem](#UF_LpTracking-validateDropItem)
+* [UF_LpTracking-showLpOptionsPrompt](#UF_LpTracking-showLpOptionsPrompt)
+* [UF_LpTracking-ed4eDropItem](#UF_LpTracking-ed4eDropItem)
+* [updateSource - Foundry Core](https://foundryvtt.com/api/classes/foundry.abstract.Document.html#updateSource)
+* [_onDropItem - Foundry Core](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
+* [_preCreate - Foundry Core](https://foundryvtt.com/api/classes/foundry.abstract.TypeDataModel.html#_preCreate)
+
 
 <a name="UC_LpTracking-Classes"></a>
 ### UC_LpTracking-Classes
