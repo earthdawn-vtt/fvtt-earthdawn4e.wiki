@@ -54,7 +54,7 @@ stateDiagram-v2
 <a name="UC_LpTracking-Attributes"></a>
 ### UC_LpTracking-Attributes
 
-this covers enhancing attribute values. 
+this covers enhancing attribute values. First the system setting for maximum Attribute enhancements and the setting for the type of Attribute enhancement options will be checked and evaluated if the attribute is able to be enhanced. A validation prompt will appear and show the relevant information (based on the setting). On confirmation the Attribute will be enhanced and the Legendpoints will be booked.
 
 #### Diagram
 ```mermaid
@@ -116,7 +116,13 @@ state4 --> [*]
 <a name="UC_LpTracking-addAbility"></a>
 ### UC_LpTracking-addAbility
 
-this functionality is responsible for adding devotions, skills or talents to the actor
+this functionality is responsible for adding devotions, skills or talents to the actor. All Items will be added to the actor with Rank 0, so there is no Legend points required. An entry will be created nonetheless with Legend points amount = 0, for consistency purpose. 
+
+Skills and devotions will be added to the actor without a prompt or required interaction.
+
+Talents on the other hand create a prompt which requests the user to chose which talent category the talent shall be added to (discipline, optional, free, other) and which Tier this talent shall get (novice, journeyman, warden or master).
+
+if the actor has a talent with the ed-id "versatility" a check will be done, to see if the number of talents with the talent category of "versatility" is lower than the rank of the sum of all talents with the ed-id "versatility". In that case another option will be available in the prompt allowing the user to learn the new talent as a versatility talent (for those talents there is no novice option for the tier selection)
 
 #### Diagram
 ```mermaid
