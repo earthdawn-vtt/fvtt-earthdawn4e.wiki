@@ -313,8 +313,9 @@ stateDiagram-V2
 ### UC_LpTracking-Classes
 
 This Use Case handles the increase of Class Items (Disciplines, Paths and Questors). The increase is triggered by the upgrade icon in the Character Sheet (arrow up) on the respective class item. The trigger will first decide which class item shall be enhanced and then checks if the item itself is not at the max Rank/Circle.
-For discipline items the system settings for Talent increases will be taken into account and the current talents of the actor will be checked against this setting. Furthermore it will be checked if the actor has enough Legend points to at least upgrade the discipline talent of the next circle. 
-If all those checks are done, a prompt appears to request the user to select the optional talent for this circle. The optional Talent options will be collected from the pools of the class item. Chosen Talents will not appear again in that list. Confirming this prompt will add all discipline- and free - talents as well as all effects and special abilities of that circle in addition to the chosen optional Talent to the actor. All talents will get the tier updated to the new level. In addition the field for the sourc Class and the level added to the actor will be set.  
+
+For discipline items the system settings for Talent increases will be taken into account and the current talents of the actor - linked to the discipline - will be checked against this setting. Furthermore it will be checked if the actor has enough Legend points to at least upgrade the discipline talent of the next circle. 
+If all those checks are done, a prompt appears to request the user to select the optional talent for this circle. The optional Talent options will be collected from the pools of the class item. Chosen Talents will not appear again in that list. Confirming this prompt will add all discipline- and free - talents as well as all effects and special abilities of that circle in addition to the chosen optional Talent to the actor. All talents will get the tier updated to the new level. In addition the field for the source Class and the level added to the actor will be set.  
 In addition to that, the circle of the class item will be increased by one and all free talents of this discipline will be upgraded to be on the same level.
 
 For Path items, there will be only one check, which is, to verify, if the path talent is at least as high as the new level. If this check is done, a prompt will appear requesting the user to choose the talent from the list. Confirming the prompt will add the chosen talent as well as any other ability of effect from the pools area of that rank to the actor. 
@@ -322,11 +323,6 @@ In addition the rank of the path will be increased by one.
 
 for Questor items, there will be only one check, which is, to verify, if the questor devotion is at least as high as the new level. If this check is done, a prompt will appear requesting the user to choose the devotion from the list. Confirming the prompt will add the chosen devotion as well as any other ability of effect from the pools area of that rank to the actor. 
 In addition the rank of the path will be increased by one.
-
-##### additional checks
-
-- gehören die talente zur diziplin
-- freie talente werden automatisch erhöht
 
 #### Diagram
 ```mermaid
@@ -350,7 +346,7 @@ stateDiagram-v2
     state questor <<choice>>
 
 
-    errorState1: no more enhances possible
+
     errorState2: not enough legend points
     errorState3: not all Talents are high enough
     errorState4: pathTalent not high enough
@@ -373,8 +369,8 @@ stateDiagram-v2
     state4
     state4 --> enoughLp
     enoughLp --> state6
-    enoughLp --> errorState1
-    note right of errorState1
+    enoughLp --> errorState2
+    note right of errorState2
         Ui notification
     end note
     state6 --> state8
@@ -384,8 +380,8 @@ stateDiagram-v2
 
     state2 --> knackLevel: path Talent high enough
     knackLevel --> state9
-    knackLevel --> errorstate4
-    note right of errorstate4
+    knackLevel --> errorState4
+    note right of errorState4
         Ui notification
     end note
     state9 --> state7
@@ -393,8 +389,8 @@ stateDiagram-v2
 
     state3 --> questor: questor Devotion high enough
     questor --> state11
-    questor --> errorstate5
-    note right of errorstate5
+    questor --> errorState5
+    note right of errorState5
         Ui notification
     end note
     state11 --> state7
