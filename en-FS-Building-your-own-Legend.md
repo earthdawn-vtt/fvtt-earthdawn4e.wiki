@@ -558,7 +558,7 @@ to add a knack to the actor, it has to be checked if:
 <a name="UF_LpTracking-upgradeDiscipline"></a>
 ## UF_LpTracking-upgradeDiscipline
 
-This functionality upgrades the item if:
+This functionality upgrades the discipline items if:
 1. talents are at the right level (see [UF_Setting-lpTrackingAllTalents](#UF_Setting-lpTrackingAllTalents) )
 2. enough LP are available to at least increase the discipline Talent to rank 1
 
@@ -566,19 +566,20 @@ This functionality upgrades the item if:
 <a name="UF_LpTracking-upgradePath"></a>
 ## UF_LpTracking-upgradePath
 
-add a knack to the actor beneath the source Talent
+This functionality upgrades the paths items if the linked path Talent rank is at least one level higher then the current path level.
+
 
 <a name="UF_LpTracking-upgradeQuestor"></a>
 ## UF_LpTracking-upgradeQuestor
 
-add a knack to the actor beneath the source Talent
+This functionality upgrades the questors items if the linked questor devotion rank is at least one level higher then the current questor level.
 
 <a name="UF_LpTracking-checkDuplicateAbilityName"></a>
 ## UF_LpTracking-checkDuplicateAbilityName
 
-add a knack to the actor beneath the source Talent
+the choices to the user of the optional Talents or devotions available at each level of a class item shall filter out already chosen abilities (no matter the parent discipline, path or questor item).
 
 <a name="UF_LpTracking-upgradeFreeTalents"></a>
 ## UF_LpTracking-upgradeFreeTalents
 
-add a knack to the actor beneath the source Talent
+free talents shall always be on the same level as the discipline level. this functionality upgrades those items.
