@@ -99,6 +99,7 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 * [Design Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Design-Specification)
 * [Functional Specification](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Functional-Specification)
     * [default Chapter](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/FS-default-Chapter)
+  * [Grimoire Items](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/FS-Grimoire-Items)
   * [Token](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-FS-Token)
   * [Actor Worflows - recovery](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/FS-Actor-Workflows-recovery)
   * [Actor Worflows - jump up](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/FS-Actor-Workflows-jump-Up)
