@@ -183,7 +183,7 @@ stateDiagram-V2
 <a name="UC_LpTracking-upgradeAbility"></a>
 ### UC_LpTracking-upgradeAbility
 
-increasing abilities is responsible for increasing ranks of devotions, skills and talents.
+This use case is responsible for upgrading devotions, skills and talents. all abilities have an upgrade button (arrow up) on the list view which will start the upgrade process, by checking if the ability has not yet reached the maximum level (devotions 12, skills 10 and talents 15). A prompt will appear after this check with information about the required and current legend points. A Button "spend Lp" will upgrade the ability by spending the required Legend Points if they are available, otherwise it will not increase the ability. The Free button will enhance the ability without spending any legend points. An LpTransactionData will be created in either case.
 
 #### Diagram
 
@@ -232,7 +232,11 @@ state4 --> [*]
 <a name="UC_LpTracking-Knacks"></a>
 ### UC_LpTracking-Knacks
 
-this covers the validation and cost evaluation of knacks added to the actor.
+Adding Knacks to the actor is done by dropping a knack item to the Actor. Several checks will start:
+1: is the talentIdentifier matching one talent with the same identifier of the actor?
+2: is the rank of the previously found talent at least as high as the minimum required rank of the knack?
+3: is the number of knacks with the same talentIdentifier lower than the parent talents rank?
+if all those checks are done, a validation prompt opens showing the user the required and current legend points and provide him with the option to spend LP, add the knack for free or cancel the operation. Both confirmation will create an LpTransactionData.
 
 #### Diagram
 
