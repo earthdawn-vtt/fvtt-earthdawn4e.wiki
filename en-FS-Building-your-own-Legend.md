@@ -15,30 +15,26 @@ each one of the above will be described in detail in the following chapters.
 <a name="UC_LpTracking-History"></a>
 ### UC_LpTracking-History
 
-The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. Three different overviews are available in the History prompt, showing an History of all earned legend Points, another History shows all spendings of legend Points. The third overview is a combination which is not changeable.
-
-Deleted spend entries will restore the spend legend points and set the item to the respective level. 
-Deleted spend entries will be added to the history log in addition to a LpTransactionData for the reverted values (negative LP amount and negative level etc.)
+The Use Case UC_LpTracking-History covers the tracking of Legend points of an actor, every add, edit or deletion will be tracked. Two different overviews are available in the History prompt, showing an History of all earned legend Points and another History shows all spendings of legend Points. Each of the tabs have a check to show deletions as well. if this is checked, the deleted history entries will be shown.
 
 #### Diagram
 ```mermaid
 stateDiagram-v2
     state1: History Spend
     state2: History Earned
-    state3: History Log
     interaction1: Edit History
     interaction2: Delete History
     interaction3: assign Lp
     interaction4: trigger Lp spending
     [*] --> interaction4
     [*] --> interaction3
-    state1 --> state3
-    state2 --> state3
+    state1 --> [*]
+    state2 --> [*]
     interaction1 --> state2
     interaction3 --> state2
     interaction4 --> state1
     interaction2 --> state1
-    state3 --> [*]
+    
 
 ```
 
