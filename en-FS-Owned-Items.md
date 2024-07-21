@@ -29,7 +29,7 @@ state1 --> [*]
 
 #### Test Coverage 
 
-* [Test item rotation of Equipments](https://github.com/patrickmohrmann/earthdawn4eV2/issues/802)
+* TODO @patrick
 
 
 <a name="UC_ActorEquipments-itemStatus"></a>
