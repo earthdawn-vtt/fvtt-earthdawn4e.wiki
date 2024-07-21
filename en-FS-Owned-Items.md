@@ -2,12 +2,40 @@ Owned Items cover the following use cases:
 
 * [UC_ActorEquipments-itemStatus](#UC_ActorEquipments)
 * [UC_ActorEquipments-encumbrance](#UC_ActorEquipments-encumbrance)
+* [UC_ActorItems-ed4eDropItem](#UC_ActorItems-ed4eDropItem)
+
+<a name="UC_ActorItems-DropItem"></a>
+### UC_ActorItems-DropItem
+
+This use case covers all items which are dropped onto an actor document (Sheet). The [Foundry Core Function _preCreate](https://foundryvtt.com/api/classes/foundry.abstract.Document.html#_preCreate) is responsible for triggering this use case or not. Based on the Actor type several items are able to be dropped to an actor sheet and some aren't. If an item type is not foreseen for the target actor type, a warning message appears, informing the user. If, on the other hand, the item can be added to the target actor type, two functions might be triggered.
+1. validateDropItem
+2. _showOptionsPrompt
+
+ValidateDropItem is responsible for validation of Legendpoints.
+_showOptionsPrompt is required for additional user interaction when the item is added to the actor (choosing a talent category, or tier etc.)
+
+#### Diagram
+```mermaid
+stateDiagram-V2
+state1: WIP
+[*] --> state1
+state1 --> [*]
+```
+
+##### Related User Functions
+* [UF_ActorItems-ed4eDropItem](#UF_ActorItems-ed4eDropItem)
+* [UF_ActorItems-ValidateDropItem ](#UF_ActorItems-ValidateDropItem )
+* [UF_ActorItems-showOptionsPrompt](#UF_ActorItems-showOptionsPrompt)
+
+#### Test Coverage 
+
+* [Test item rotation of Equipments](https://github.com/patrickmohrmann/earthdawn4eV2/issues/802)
 
 
 <a name="UC_ActorEquipments-itemStatus"></a>
 ### UC_ActorEquipments-itemStatus
 
-This use case covers all armor-, equipment-, shield- and weapon-items (further referenced as physical items). Items can be dragged & dropped from the world and/or compendium onto any actor using the foundry core function [_onDropItem](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem). Physical items can be hold by almost any actor type (except Groups).
+This use case covers all armor-, equipment-, shield- and weapon-items (further referenced as physical items). Items can be dragged & dropped from the world and/or compendium. Physical items can be hold by almost any actor type (except Groups).
 Every physical item has an equipped status. This status can be changed by the user in the equipment tab by right- or left-click on the status icon. 
 
 #### Diagram
@@ -49,7 +77,6 @@ stateDiagram-v2
 * [UF_ActorEquipments-rotateItemStatus](#UF_ActorEquipments-rotateItemStatus)
 * [UF_ActorEquipments-_updateItemStates](#UF_ActorEquipments-_updateItemStates)
 * [UF_ActorEquipments-addUnequipItemUpdate](#UF_ActorEquipments-addUnequipItemUpdate)
-* [_onDropItem](https://foundryvtt.com/api/classes/client.ActorSheet.html#_onDropItem)
 
 #### Test Coverage 
 
@@ -59,7 +86,6 @@ stateDiagram-v2
 * [Test item rotation of Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/805)
 * [Test automatic unequip of armor](https://github.com/patrickmohrmann/earthdawn4eV2/issues/806)
 * [Test automatic unequip of Shields and Weapons](https://github.com/patrickmohrmann/earthdawn4eV2/issues/807)
-
 
 
 <a name="UC_ActorEquipments-XXXXX"></a>
@@ -119,11 +145,28 @@ this user function checks if the next item status in line is possible for the eq
 
 this user function sets equipments which are not able to be hold any more back to the carried status (e.g. it is only possible to hold one two handed weapon, or on shield etc.). Shields have the option to be worn together with bows. If the check is set for a shield, this shield will not be set to carried if a bow is equipped but stays in status equipped. Armor items have the option to be piecemeal armor items. If that is the case, combination of armor pieces are possible according to the rules in mystic paths.
 
-<a name="UF_ActorEquipments-XXXX"></a>
-## UF_ActorEquipments-XXXX
+<a name="UF_ActorItems-ed4eDropItem"></a>
+## UF_ActorItems-ed4eDropItem
+
+this user function is responsible for differentiating which items can be added to a specific actor type, and which can not. In addition if necessary this function calls [UF_ActorItems-ValidateDropItem ](#UF_ActorItems-ValidateDropItem ) for validations and [UF_ActorItems-showOptionsPrompt](#UF_ActorItems-showOptionsPrompt) if user interactions are required.
+
+<a name="UF_ActorItems-ValidateDropItem"></a>
+## UF_ActorItems-ValidateDropItem
+
+this user function is called if an item dropped to an actor is relevant for Legend Point Tracking or not. In addition it checks if the dropped Item is actually being able to be dropped to the actor, of if prerequisites might not yet be fulfilled (see knacks). 
+
+<a name="UF_ActorItems-showOptionsPrompt"></a>
+## UF_ActorItems-showOptionsPrompt
+
+this user function is responsible to create a prompt for the user when he wants to add or upgrade any relevant item. based on the situation, the prompt has a different set of options and information to guide the user.
 
 <a name="UF_ActorEquipments-XXXX"></a>
 ## UF_ActorEquipments-XXXX
 
 <a name="UF_ActorEquipments-XXXX"></a>
 ## UF_ActorEquipments-XXXX
+
+<a name="UF_ActorEquipments-XXXX"></a>
+## UF_ActorEquipments-XXXX
+
+
