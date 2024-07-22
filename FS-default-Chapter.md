@@ -21,6 +21,12 @@ The Use Case UC_XXXXXX covers ... .
 * [UF_YYYYYY](#UF_YYYYYY)
 * [UF_YYYYYY](#UF_YYYYYY)
 
+##### Test Coverage
+
+* [LINK-Name](Link ISSUE)
+* [LINK-Name](Link ISSUE)
+
+
 
 # User Functions
 
