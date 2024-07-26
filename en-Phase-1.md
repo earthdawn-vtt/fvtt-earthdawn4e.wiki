@@ -24,7 +24,7 @@ Cover old system functionality
 | :heavy_check_mark: | recovery - recovery |  |  |
 |  | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) |  |
 | :hourglass_flowing_sand: | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  | EarthdawnActiveEffects |
-|  | rollInitiative - rollInitiative including option to use abilities|  | [Workflow Encounter - Initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |
+|  | rollInitiative - rollInitiative including option to use abilities| [Workflow Encounter - Initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
 | :heavy_check_mark: | armor - armor - adds to characteristics |  |  |
 | :heavy_check_mark: | shield - armor - adds to characteristics |  |  |
 | :heavy_check_mark: | weapon - weapon - usable item |  |  |
@@ -60,10 +60,10 @@ Cover old system functionality
 | :heavy_check_mark: | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
 | :heavy_check_mark: | KnockdownTest - Knockdown Test |  |  |
 | :heavy_check_mark: | JumpUp - Jump Up |  |  |
-|  | halfMagic - Half Magic |  | [Halfmagic](https://github.com/patrickmohrmann/earthdawn4eV2/issues/617) |
+|  | halfMagic - Half Magic | [Halfmagic](https://github.com/patrickmohrmann/earthdawn4eV2/issues/617) |  |
 | :heavy_check_mark: | encumbrance - Encumbrance |  |  |
 | :hourglass_flowing_sand: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
-|  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |
+|  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 | :hourglass_flowing_sand: | globalBonuses - Global Bonuses |  | waiting for EAE |
 | #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
 |  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
