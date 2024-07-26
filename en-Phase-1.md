@@ -4,7 +4,7 @@ Cover old system functionality
 
 :heavy_check_mark: = is done
 
-:hourglass_not_done: = is waiting for something (please mention what)
+:hourglass_flowing_sand: = is waiting for something (please mention what)
 
 
 | Done? | Feature in the old system| covered with # | taking care off / Comment |
@@ -62,9 +62,9 @@ Cover old system functionality
 | :heavy_check_mark: | JumpUp - Jump Up |  |  |
 |  | halfMagic - Half Magic |  |  |
 | :heavy_check_mark: | encumbrance - Encumbrance |  |  |
-| :hourglass_not_done: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
+| :hourglass_flowing_sand: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks |  |  |
-| :hourglass_not_done: | globalBonuses - Global Bonuses |  | waiting for EAE |
+| :hourglass_flowing_sand: | globalBonuses - Global Bonuses |  | waiting for EAE |
 | #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
 |  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) |  |
 
