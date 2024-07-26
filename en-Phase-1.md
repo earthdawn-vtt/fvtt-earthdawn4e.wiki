@@ -25,8 +25,8 @@ Cover old system functionality
 |  | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) |  |
 | :hourglass_flowing_sand: | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  | EarthdawnActiveEffects |
 |  | rollInitiative - rollInitiative including option to use abilities|  |  |
-|  | armor - armor - adds to characteristics |  |  |
-|  | shield - armor - adds to characteristics |  |  |
+| :heavy_check_mark: | armor - armor - adds to characteristics |  |  |
+| :heavy_check_mark: | shield - armor - adds to characteristics |  |  |
 | :heavy_check_mark: | weapon - weapon - usable item |  |  |
 | :heavy_check_mark: | equipment - equipment |  |  |
 | :heavy_check_mark: | talent - talent - usable item |  |  |
