@@ -38,8 +38,8 @@ Cover old system functionality
 | :construction: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 |  | reputations - reputations |  |  |
-|  | knacks - knacks - usable item |  |  |
-|  | spellknacks - spellknacks - usable item |  |  |
+|  | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
+|  | spellknacks - spellknacks - usable item | [Spellknacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/446) |  |
 | :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 1.2 Creatures |
 | :construction: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
