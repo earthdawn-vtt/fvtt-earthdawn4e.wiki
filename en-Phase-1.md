@@ -16,10 +16,10 @@ Cover old system functionality
 | :heavy_check_mark: | talents - roll talents | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :heavy_check_mark: | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :heavy_check_mark: | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
-| :hourglass_flowing_sand: | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  | Version 1.1 NPCs |
+| :hourglass_flowing_sand: | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  | Version 0.1 NPCs |
 | :construction: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage | [Weapon attacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/429) | Patrick |
 | :construction: | spells - attune, weave and cast spells, with extra threads | [Matrix Casting](https://github.com/patrickmohrmann/earthdawn4eV2/issues/432) | Chris |
-| :hourglass_flowing_sand: | powers - as attacks |  | Version 1.1 NPCs |
+| :hourglass_flowing_sand: | powers - as attacks |  | Version 0.1 NPCs |
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
 | :heavy_check_mark: | recovery - recovery |  |  |
 |  | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) |  |
@@ -33,19 +33,19 @@ Cover old system functionality
 | :heavy_check_mark: | skill - skill - usable item |  |  |
 | :heavy_check_mark: | devotion - devotion - usable item |  |  |
 | :construction: | spell - spell - usable item |  | Chris |
-| :hourglass_flowing_sand: | power/Maneuver - power - usable item |  | Version 1.1 NPCs |
-| :hourglass_flowing_sand: | Attacks - attacks - usable item |  | Version 1.1 NPCs |
+| :hourglass_flowing_sand: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
+| :hourglass_flowing_sand: | Attacks - attacks - usable item |  | Version 0.1 NPCs |
 | :construction: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
-|  | reputations - reputations |  |  |
+| :hourglass_flowing_sand: | reputations - reputations |  | Version 1.2 Groups |
 |  | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
 |  | spellknacks - spellknacks - usable item | [Spellknacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/446) |  |
-| :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 1.2 Creatures |
+| :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 0.2 Creatures |
 | :construction: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
 | :construction: | PC - PC - mostly calculation |  |  |
-| :hourglass_flowing_sand: | NPC - NPC - all manual overwrite |  | Version 1.1 NPCs |
-| :hourglass_flowing_sand: | creature - creature - all manual overwrite |  | Version 1.2 Creatures |
+| :hourglass_flowing_sand: | NPC - NPC - all manual overwrite |  | Version 0.1 NPCs |
+| :hourglass_flowing_sand: | creature - creature - all manual overwrite |  | Version 0.2 Creatures |
 |  | **Foundry Functions** |  |  |
 |  | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
 |  | combatEncounter - Combat Encounter |  |  |
