@@ -48,7 +48,7 @@ Cover old system functionality
 | :hourglass_flowing_sand: | creature - creature - all manual overwrite |  | Version 0.2 Creatures |
 |  | **Foundry Functions** |  |  |
 |  | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
-|  | combatEncounter - Combat Encounter |  |  |
+|  | combatEncounter - Combat Encounter - GM Prompt | [Workflow Encounter - initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
 |  | ThreadItems - Thread Items - create threads with some minor options for bonuses. | [Thread Items](https://github.com/patrickmohrmann/earthdawn4eV2/issues/443) |  |
