@@ -41,7 +41,7 @@ Cover old system functionality
 |  | knacks - knacks - usable item |  |  |
 |  | spellknacks - spellknacks - usable item |  |  |
 |  | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  |  |
-| :hourglass_flowing_sand: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
+| :construction: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
 | :construction: | PC - PC - mostly calculation |  |  |
 |  | NPC - NPC - all manual overwrite |  |  |
