@@ -1,6 +1,9 @@
-this Phase shall be the last, it is the Feature Complete Phase.
+This page shows an overview of the progress with the goal to cover everything. The list is based on the Release books, starting with the Players Guide, followed by GM Guide, Companion, Mystic Paths, Questors, Deeper Secrets, ...
 
-# Game Concept
+# Players Guide
+
+## Game Concept
+
 - [ ] Steps And Action Dice
 - [ ] Bonus Dice
 - [ ] Bonuses and Penalties
@@ -23,3 +26,139 @@ this Phase shall be the last, it is the Feature Complete Phase.
 - [ ] Taint and Corruption
 - [ ] Traces of Taint
 - [ ] Passions and Questors
+
+## Namegiver Races
+- [ ] Dwarfs
+- [ ] Elves
+- [ ] Humans
+- [ ] Obsidimen
+- [ ] Orks
+- [ ] Trolls
+- [ ] T’skrang
+- [ ] Windlings
+
+## Character Generation
+- [ ] Building a Hero
+- [ ] Sample Character
+
+## Disciplines
+- [ ] Personal Visions
+- [ ] Initiation Into a Discipline
+- [ ] Training for Circle Advancement
+- [ ] Half-Magic
+- [ ] Racial Restrictions
+- [ ] Discipline Descriptions
+- [ ] Air Sailor
+- [ ] Archer
+- [ ] Beastmaster
+- [ ] Cavalryman
+- [ ] Elementalist
+- [ ] Illusionist
+- [ ] Nethermancer
+- [ ] Scout
+- [ ] Sky Raider
+- [ ] Swordmaster
+- [ ] Thief
+- [ ] Troubadour
+- [ ] Warrior
+- [ ] Weaponsmith
+- [ ] Wizard
+
+## Talents
+- [ ] Using Talents
+- [ ] Game Terms
+- [ ] Talent Descriptions
+
+
+## Skills
+- [ ] Using Skills
+- [ ] Artisan Skills
+- [ ] General Skills
+- [ ] Knowledge Skills
+- [ ] Language Skills
+- [ ] Skill Descriptions
+
+
+## Working of Magic
+- [ ] The Cycle of Magic
+- [ ] Astral Space
+- [ ] Astral Sensing
+- [ ] Magic In Our World
+- [ ] Thread Magic
+- [ ] Weaving Threads to Magic Items
+- [ ] Weaving Threads to Pattern Items
+- [ ] Group True Patterns
+- [ ] Blood Magic
+
+## Spell Magic
+- [ ] About Spellcasting
+- [ ] Spell Threads
+- [ ] Learning Spells
+- [ ] Grimoires
+- [ ] Casting Spells
+- [ ] Spellcasting Sequence
+- [ ] Spellcasting Methods
+- [ ] Casting From A Spell matrix
+- [ ] Casting Raw Magic
+- [ ] Casting from a Grimoire
+- [ ] Dispelling Magic
+- [ ] Illusions
+- [ ] Spell Details
+- [ ] Elementalist Spells
+- [ ] Illusionist Spells
+- [ ] Nethermancer Spells
+- [ ] Wizard Spells
+
+## Summoning
+- [ ] On Spirits
+- [ ] Summoning
+- [ ] Limits on Summoning
+- [ ] Contest of Wills
+- [ ] Named Spirits
+- [ ] Banishing
+- [ ] Dangers of Summoning
+
+## Combat
+- [ ] Combat Summary
+- [ ] Actions
+- [ ] Resolving Attacks
+- [ ] Recovering from Injury
+- [ ] Combat Options
+- [ ] Situation Modifers
+- [ ] Types Of Combat
+
+## Goods and Services
+- [ ] Item Characteristics
+- [ ] Encumbrance
+- [ ] Currency
+- [ ] Weapons
+- [ ] Armor and Shields
+- [ ] Magical Equipment
+- [ ] Adventuring Equipment
+- [ ] Services
+- [ ] Mounts
+- [ ] Clothing
+
+
+## Building your Own Legend
+- [ ] Earning Legend Points
+- [ ] Spending Legend Points
+- [ ] Advancing Discipline Circles
+- [ ] Legendary Status
+- [ ] Adventuring Groups
+
+
+## Passions
+- [ ] The Nature of Passions
+- [ ] The Passions In Conflict
+- [ ] Worship of the Passions
+- [ ] Questors
+- [ ] Passion Descriptions
+
+## Barsaive
+- [ ] Climate
+- [ ] Population
+- [ ] Government
+- [ ] Kingdom of Throal
+- [ ] Other Cities and Powers
+- [ ] Untamed Places
