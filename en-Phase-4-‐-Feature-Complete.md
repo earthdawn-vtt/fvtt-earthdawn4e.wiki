@@ -5,12 +5,12 @@ This page shows an overview of the progress with the goal to cover everything. T
 ## Game Concept
 
 - [ ] Steps And Action Dice (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
-- [ ] Bonus Dice
-- [ ] Bonuses and Penalties
-- [ ] Test Results
-- [ ] Success Levels
-- [ ] Effect Tests
-- [ ] The Rule of One
+- [ ] Bonus Dice (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
+- [ ] Bonuses and Penalties (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
+- [ ] Test Results (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
+- [ ] Success Levels (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
+- [ ] Effect Tests (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
+- [ ] The Rule of One (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
 - [ ] Time
 - [ ] Distances and Weights
 - [ ] Adepts and Disciplines
