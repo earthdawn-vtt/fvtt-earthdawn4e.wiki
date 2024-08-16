@@ -11,8 +11,8 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [x] Success Levels (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
 - [x] Effect Tests (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
 - [x] The Rule of One (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
-- [ ] Time
-- [ ] Distances and Weights
+- [x] Time (this has no functional impact and is only a matter of Narration)
+- [x] Distances and Weights (both topics are handled in other chapters, *combat* and *goods and services* )
 - [ ] Adepts and Disciplines
 - [ ] Character Sheet
 - [ ] Karma
