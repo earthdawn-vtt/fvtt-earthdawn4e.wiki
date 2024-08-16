@@ -4,7 +4,7 @@ This page shows an overview of the progress with the goal to cover everything. T
 
 ## Game Concept
 
-- [ ] Steps And Action Dice
+- [ ] Steps And Action Dice (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
 - [ ] Bonus Dice
 - [ ] Bonuses and Penalties
 - [ ] Test Results
