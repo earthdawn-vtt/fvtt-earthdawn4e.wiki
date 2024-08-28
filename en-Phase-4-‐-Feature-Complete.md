@@ -13,8 +13,8 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [x] The Rule of One (see [Steps, Dice and Successes](https://github.com/patrickmohrmann/earthdawn4eV2/issues/910) )
 - [x] Time (this has no functional impact and is only a matter of Narration)
 - [x] Distances and Weights (both topics are handled in other chapters, *combat* and *goods and services* )
-- [ ] Adepts and Disciplines
-- [ ] Character Sheet
+- [x] Adepts and Disciplines (See chapter Disciplines)
+- [ ] Character Sheet (see [Actor Types and Sheets]()
 - [ ] Karma
 - [ ] Magic
 - [ ] Names
@@ -126,10 +126,12 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [ ] Combat Options
 - [ ] Situation Modifers
 - [ ] Types Of Combat
+- [ ] Distances
 
 ## Goods and Services
 - [ ] Item Characteristics
-- [ ] Encumbrance
+- [ ] Encumbrance 
+- [ ] Weights
 - [ ] Currency
 - [ ] Weapons
 - [ ] Armor and Shields
