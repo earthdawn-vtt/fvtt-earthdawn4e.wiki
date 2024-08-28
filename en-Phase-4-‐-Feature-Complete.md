@@ -14,7 +14,7 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [x] Time (this has no functional impact and is only a matter of Narration)
 - [x] Distances and Weights (both topics are handled in other chapters, *combat* and *goods and services* )
 - [x] Adepts and Disciplines (See chapter Disciplines)
-- [ ] Character Sheet (see [Actor Types and Sheets]()
+- [ ] Character Sheet (see [Actor Types and Sheets](https://github.com/patrickmohrmann/earthdawn4eV2/issues/948)
 - [ ] Karma
 - [ ] Magic
 - [ ] Names
