@@ -7,7 +7,7 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 - [Phase 1](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-1)
 - [Phase 2](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-2)
 - [Phase 3](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-3)
-- [Phase 4 - feature complete](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-4)
+- [Phase 4 - feature complete](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Phase-4-%E2%80%90-Feature-Complete)
 
 # System Design Description
 
