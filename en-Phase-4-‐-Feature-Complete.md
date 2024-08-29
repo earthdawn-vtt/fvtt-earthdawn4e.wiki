@@ -15,17 +15,17 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [x] Distances and Weights (both topics are handled in other chapters, *combat* and *goods and services* )
 - [x] Adepts and Disciplines (See chapter Disciplines)
 - [ ] Character Sheet (see [Actor Types and Sheets](https://github.com/patrickmohrmann/earthdawn4eV2/issues/948)
-- [ ] Karma
-- [ ] Magic
-- [ ] Names
-- [ ] Patterns
-- [ ] Blood Magic
-- [ ] Legends
-- [ ] The Planes
-- [ ] The Horrors
-- [ ] Taint and Corruption
-- [ ] Traces of Taint
-- [ ] Passions and Questors
+- [x] Karma (see [ED-Rolls](https://github.com/patrickmohrmann/earthdawn4eV2/issues/912)
+- [x] Magic (see chapter Working of Magic, Spell Magic, and summoning)
+- [x] Names (this has no functional impact and is only a matter of Narration)
+- [x] Patterns (see chapter Working of Magic)
+- [x] Blood Magic (see chapter Working of Magic, and Goods and Services)
+- [x] Legends (see chapter building your own legend)
+- [ ] The Planes (this has no functional impact and is only a matter of Narration)
+- [ ] The Horrors (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
+- [ ] Taint and Corruption (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
+- [ ] Traces of Taint (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
+- [ ] Passions and Questors (see [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/issues/762) )
 
 ## Namegiver Races
 - [ ] Dwarfs
