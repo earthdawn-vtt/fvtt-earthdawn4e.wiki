@@ -25,7 +25,7 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [ ] The Horrors (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
 - [ ] Taint and Corruption (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
 - [ ] Traces of Taint (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
-- [ ] Passions and Questors (see [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/issues/762) )
+- [ ] Passions and Questors (see [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/issues/406) )
 
 ## Namegiver Races
 - [ ] Dwarfs
