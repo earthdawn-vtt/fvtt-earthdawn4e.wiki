@@ -43,12 +43,12 @@ This page shows an overview of the progress with the goal to cover everything. T
 
 ## Disciplines
 - [ ] Discipline items (Part of the Module + (see [Disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/issues/405) & [Advancement](https://github.com/patrickmohrmann/earthdawn4eV2/issues/765) )
-- [ ] Personal Visions (flavor)
-- [ ] Initiation Into a Discipline (flavor)
-- [ ] Training for Circle Advancement (flavor)
+- [x] Personal Visions (flavor)
+- [x] Initiation Into a Discipline (flavor)
+- [x] Training for Circle Advancement (flavor)
 - [ ] Half-Magic (see [Half Magic](https://github.com/patrickmohrmann/earthdawn4eV2/issues/427) )
-- [ ] Racial Restrictions (no rules)
-- [ ] Discipline Descriptions (flavor as Journal)
+- [x] Racial Restrictions (no rules)
+- [x] Discipline Descriptions (flavor as Journal)
 - [ ] Air Sailor Special Abilities:
 - [ ] Archer Special Abilities:
 - [ ] Beastmaster Special Abilities:
@@ -66,7 +66,7 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [ ] Wizard Special Abilities:
 
 ## Talents
-- [ ] Using Talents (see [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) )
+- [x] Using Talents (see [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) )
     - [ ] Replacement Effects
     - [ ] Talents and Concentration
     - [ ] Talents and Karma
