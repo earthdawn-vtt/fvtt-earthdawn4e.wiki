@@ -42,32 +42,43 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [X] Sample Character ( part of the PG Module)
 
 ## Disciplines
-- [ ] Personal Visions
-- [ ] Initiation Into a Discipline
-- [ ] Training for Circle Advancement
-- [ ] Half-Magic
-- [ ] Racial Restrictions
-- [ ] Discipline Descriptions
-- [ ] Air Sailor
-- [ ] Archer
-- [ ] Beastmaster
-- [ ] Cavalryman
-- [ ] Elementalist
-- [ ] Illusionist
-- [ ] Nethermancer
-- [ ] Scout
-- [ ] Sky Raider
-- [ ] Swordmaster
-- [ ] Thief
-- [ ] Troubadour
-- [ ] Warrior
-- [ ] Weaponsmith
-- [ ] Wizard
+- [ ] Discipline items (Part of the Module + (see [Disciplines](https://github.com/patrickmohrmann/earthdawn4eV2/issues/405) & [Advancement](https://github.com/patrickmohrmann/earthdawn4eV2/issues/765) )
+- [ ] Personal Visions (flavor)
+- [ ] Initiation Into a Discipline (flavor)
+- [ ] Training for Circle Advancement (flavor)
+- [ ] Half-Magic (see [Half Magic](https://github.com/patrickmohrmann/earthdawn4eV2/issues/427) )
+- [ ] Racial Restrictions (no rules)
+- [ ] Discipline Descriptions (flavor as Journal)
+- [ ] Air Sailor Special Abilities:
+- [ ] Archer Special Abilities:
+- [ ] Beastmaster Special Abilities:
+- [ ] Cavalryman Special Abilities:
+- [ ] Elementalist Special Abilities:
+- [ ] Illusionist Special Abilities:
+- [ ] Nethermancer Special Abilities:
+- [ ] Scout Special Abilities:
+- [ ] Sky Raider Special Abilities:
+- [ ] Swordmaster Special Abilities:
+- [ ] Thief Special Abilities:
+- [ ] Troubadour Special Abilities:
+- [ ] Warrior Special Abilities:
+- [ ] Weaponsmith Special Abilities:
+- [ ] Wizard Special Abilities:
 
 ## Talents
-- [ ] Using Talents
+- [ ] Using Talents (see [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) )
+    - [ ] Replacement Effects
+    - [ ] Talents and Concentration
+    - [ ] Talents and Karma
+    - [ ] Dispelling Talents
+    - [ ] Talent Duration
+    - [ ] Talent Range
 - [ ] Game Terms
-- [ ] Talent Descriptions
+    - [ ] Step
+    - [ ] Action
+    - [ ] Strain
+    - [ ] fixed difficulty option
+- [ ] Talent Descriptions (Flavor and all above)
 
 
 ## Skills
