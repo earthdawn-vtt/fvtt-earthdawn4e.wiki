@@ -28,14 +28,14 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [ ] Passions and Questors (see [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/issues/406) )
 
 ## Namegiver Races
-- [ ] Dwarfs
-- [ ] Elves
-- [ ] Humans
-- [ ] Obsidimen
-- [ ] Orks
-- [ ] Trolls
-- [ ] T’skrang
-- [ ] Windlings
+- [ ] Dwarfs: Heat Sight (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) ) and Strong Back (see [Strength bonus to carrying Capacity](https://github.com/patrickmohrmann/earthdawn4eV2/issues/978) )
+- [ ] Elves: Night vision (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
+- [ ] Humans (versatility part of LP tracking)
+- [ ] Obsidimen: Increased Wound Threshold (EAE) and Natural Armor: (EAE) + (see [Living Armor only](https://github.com/patrickmohrmann/earthdawn4eV2/issues/979) )
+- [ ] Orks:  Gahad ( special ability),  Night vision (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
+- [ ] Trolls: Heat Sight (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
+- [ ] T’skrang: Tail attack (see [Tail Attack](https://github.com/patrickmohrmann/earthdawn4eV2/issues/625) )
+- [ ] Windlings: Flying (foundry default Z-axe); Astral sight (as Talent); Increased Physical Defense (EAE)
 
 ## Character Generation
 - [ ] Building a Hero
