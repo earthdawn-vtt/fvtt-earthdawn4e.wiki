@@ -21,7 +21,7 @@ This page shows an overview of the progress with the goal to cover everything. T
 - [x] Patterns (see chapter Working of Magic)
 - [x] Blood Magic (see chapter Working of Magic, and Goods and Services)
 - [x] Legends (see chapter building your own legend)
-- [ ] The Planes (this has no functional impact and is only a matter of Narration)
+- [ ] The Planes (this has no functional impact and is only a matter of Narration) or there are features (see old magic book for plains)
 - [ ] The Horrors (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
 - [ ] Taint and Corruption (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
 - [ ] Traces of Taint (see [Actor Type Horror](https://github.com/patrickmohrmann/earthdawn4eV2/issues/772) )
@@ -30,16 +30,16 @@ This page shows an overview of the progress with the goal to cover everything. T
 ## Namegiver Races
 - [ ] Dwarfs: Heat Sight (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) ) and Strong Back (see [Strength bonus to carrying Capacity](https://github.com/patrickmohrmann/earthdawn4eV2/issues/978) )
 - [ ] Elves: Night vision (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
-- [ ] Humans (versatility part of LP tracking)
+- [x] Humans (versatility part of LP tracking)
 - [ ] Obsidimen: Increased Wound Threshold (EAE) and Natural Armor: (EAE) + (see [Living Armor only](https://github.com/patrickmohrmann/earthdawn4eV2/issues/979) )
 - [ ] Orks:  Gahad ( special ability),  Night vision (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
 - [ ] Trolls: Heat Sight (see [Earthdawn Vision](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976) )
-- [ ] T’skrang: Tail attack (see [Tail Attack](https://github.com/patrickmohrmann/earthdawn4eV2/issues/625) )
+- [x] T’skrang: Tail attack (see [Tail Attack](https://github.com/patrickmohrmann/earthdawn4eV2/issues/625) )
 - [ ] Windlings: Flying (foundry default Z-axe); Astral sight (as Talent); Increased Physical Defense (EAE)
 
 ## Character Generation
-- [ ] Building a Hero
-- [ ] Sample Character
+- [ ] Building a Hero (see [Character Generation] (https://github.com/patrickmohrmann/earthdawn4eV2/issues/411) )
+- [X] Sample Character ( part of the PG Module)
 
 ## Disciplines
 - [ ] Personal Visions
