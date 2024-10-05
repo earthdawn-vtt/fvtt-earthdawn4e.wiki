@@ -111,9 +111,15 @@ middle-click (change the item status to owned)
 
 ### Armor
 
+Every Actor can wear one piece of armor at any given time. Wearing Armor affects initiative, physical armor and mystical armor.
+
 #### Piecemeal Armor
 
+usually only one set of armor can be worn at any given time. This does not count for piecemeal armor. For a piecemeal armor there there is a setting in the details tab showing **piecemeal armor** and if this is checked, another field appears for the piecemeal armor size (which can range from one to three). any Actor can carry only one piece of piecemeal armor of the same size, and no more than a total of the added size of 5
+
 #### Living Armor
+
+Namegiver with the **living armor only** option checked will not be able to equip armor without the option **living** (this check is a system setting)
 
 ### Equipment
 
@@ -123,12 +129,24 @@ middle-click (change the item status to owned)
 
 ### Shields
 
+Every Actor can wear one shield at any given time. Wearing Shield affects initiative, physical defense and mystical defense.
+
 #### Shields and Bows
+
+some shields can be carried together with bows, even though bows are considered a to be two handed. an option in the details tab **bow usage** enables this feature
 
 #### Living Shields
 
+Namegiver with the **living armor only** option checked will not be able to equip shields without the option **living** (this check is a system setting)
+
 ### Weapons
+
+Every Actor can carry only one weapon at the time in his main hand (this includes two handed weapons), one in this off hand and maybe another one attached to his tail. Off hand weapons cannot be carried together with a two handed weapon of course.
 
 #### Tail Weapons
 
+Tail weapons are restricted to weapons of size 1 or 2. In addition to the size, this option is only available for Actors with a namegiver with the **tail attack** option checked.
+
 #### Bows and Crossbows
+
+Bows and crossbows always count as two handed weapons, therefore they are handled like a two handed weapon regardless of their size.
