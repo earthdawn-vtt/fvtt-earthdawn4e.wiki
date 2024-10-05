@@ -11,6 +11,10 @@ check out how this lang stuff works by cloning the wiki locally of https://githu
 
 # System Design Description
 
+## Release Notes
+
+- [V1.0.0](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Release-Notes-V1.0.0)
+
 ## settings
 - [System Settings](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-System-Settings)
 - [Tours](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/en-Tours)
