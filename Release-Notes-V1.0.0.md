@@ -18,6 +18,7 @@ arbitrary tests can be rolled using three options:
 ### General Roll information
 
 all rolls will generate success and extra success information if a difficulty is set for the roll. If a difficulty is set, the chat will also indicate success or failure by coloring the background of the roll result in green or red. The **Rule of One** is although supported and will show it in the chat message.
+In addition all dice in Earthdawn will explode.
 
 ### Modifications
 
