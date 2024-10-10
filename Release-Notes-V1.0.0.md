@@ -64,6 +64,18 @@ All actors share the same sheet set up. The image on the top left, next to Chara
 
 ## Characters (Player Actors)
 
+### Actor Sheet Tabs
+
+#### Information:
+
+##### Editor:
+
+The Editor is meant to note down any information or the actor.
+
+##### Languages:
+
+the Information tab has the option to choose languages which are known to speak and/or to write and read. The number of languages able to select is **not** restricted by any system functionality
+
 ### Token settings
 
 Character token have the following settings per default:
