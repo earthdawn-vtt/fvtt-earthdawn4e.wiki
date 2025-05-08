@@ -1,1 +1,0 @@
-Feature complete state handles every functionality mentioned below, grouped in topics based on the 
