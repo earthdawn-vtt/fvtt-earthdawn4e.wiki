@@ -33,29 +33,28 @@ Cover old system functionality
 | :heavy_check_mark: | skill - skill - usable item |  |  |
 | :heavy_check_mark: | devotion - devotion - usable item |  |  |
 | :construction: | spell - spell - usable item |  | Chris |
-| :hourglass_flowing_sand: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
-| :hourglass_flowing_sand: | Attacks - attacks - usable item |  | Version 0.1 NPCs |
-| :construction: | matrix - matrix - usable item |  | Chris |
+| :heavy_check_mark: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
+| :heavy_check_mark: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item |  |  |
 | :hourglass_flowing_sand: | reputations - reputations |  | Version 1.2 Groups potential to move to the next version |
 | :heavy_check_mark: | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
 |  | spellknacks - spellknacks - usable item | [Spellknacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/446) |  |
 | :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 0.2 Creatures potential to move to the next version |
-| :construction: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
+| :heavy_check_mark: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
-| :construction: | PC - PC - mostly calculation |  |  |
-| :hourglass_flowing_sand: | NPC - NPC - all manual overwrite |  | Version 0.1 NPCs |
-| :hourglass_flowing_sand: | creature - creature - all manual overwrite |  | Version 0.2 Creatures |
+| :heavy_check_mark: | PC - PC - mostly calculation |  |  |
+| :heavy_check_mark: | NPC - NPC - all manual overwrite |  | Version 0.1 NPCs |
+| :heavy_check_mark: | creature - creature - all manual overwrite |  | Version 0.2 Creatures |
 |  | **Foundry Functions** |  |  |
-|  | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
-|  | combatEncounter - Combat Encounter - GM Prompt | [Workflow Encounter - initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
+| :heavy_check_mark: ?ist das schon genug? | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
+| :heavy_check_mark: | combatEncounter - Combat Encounter - GM Prompt | [Workflow Encounter - initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
 |  | ThreadItems - Thread Items - create threads with some minor options for bonuses. | [Thread Items](https://github.com/patrickmohrmann/earthdawn4eV2/issues/443) |  |
 |  | HealingPotions - Healing Potions | [Healing Aids](https://github.com/patrickmohrmann/earthdawn4eV2/issues/615)  |  |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
-| :construction: | LPTracking - LP Tracking - only skills, talenst and devotions | [LP Tracking](https://github.com/patrickmohrmann/earthdawn4eV2/issues/426) | Patrick |
+| :heavy_check_mark: | LPTracking - LP Tracking - only skills, talenst and devotions | [LP Tracking](https://github.com/patrickmohrmann/earthdawn4eV2/issues/426) | Patrick |
 | :heavy_check_mark: | characterGeneration - Character Generation - only attributes |  |  |
 | :heavy_check_mark: | characteristicCalculations - Characteristic Calculations + manual overwrite |  |  |
 | :heavy_check_mark: | KnockdownTest - Knockdown Test |  |  |
