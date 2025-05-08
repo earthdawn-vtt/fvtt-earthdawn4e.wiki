@@ -1,3 +1,0 @@
-Physical items have the option (in the details tab) to **Tailor to Namegiver**. This option will automatically recalculate the item weight based on the weight modifier of the namegiver item (in the details tab). This function allows a small or big Namegiver to calculate the weight. This button can only be clicked once by a player. A GM can remove a check to enable this opition again. 
-
-once the button is pressed. the weight will be multiplied with the value of the namegiver. the calculated weight overwrites the current weight and the factor is noted in the details tab. In addition, the Item name will be added with the name of the namegiver in brackets.
