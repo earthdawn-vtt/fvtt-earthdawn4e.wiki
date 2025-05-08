@@ -17,7 +17,7 @@ Cover old system functionality
 | :heavy_check_mark: | skills - roll skills | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :heavy_check_mark: | devotions - roll devotions | [Ability Roll](https://github.com/patrickmohrmann/earthdawn4eV2/issues/232) |  |
 | :hourglass_flowing_sand: | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  | Version 0.1 NPCs |
-| :construction: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage | [Weapon attacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/429) | Patrick |
+| :heavy_check_mark: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage | [Weapon attacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/429) |  |
 | :construction: | spells - attune, weave and cast spells, with extra threads | [Matrix Casting](https://github.com/patrickmohrmann/earthdawn4eV2/issues/432) | Chris |
 | :hourglass_flowing_sand: | powers - as attacks |  | Version 0.1 NPCs |
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
