@@ -19,12 +19,12 @@ Cover old system functionality
 | :hourglass_flowing_sand: | attacks - trigger attacks for creatures and trigger damage roll and assign damage |  | Version 0.1 NPCs |
 | :heavy_check_mark: | weaponAttacks - trigger weaponAttacks and trigger damage roll and assign damage | [Weapon attacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/429) |  |
 | :construction: | spells - attune, weave and cast spells, with extra threads | [Matrix Casting](https://github.com/patrickmohrmann/earthdawn4eV2/issues/432) | Chris |
-| :hourglass_flowing_sand: | powers - as attacks |  | Version 0.1 NPCs |
+| :heavy_check_mark: | powers - as attacks |  | Version 0.1 NPCs |
 | :heavy_check_mark: | items - roll items with arbitrary step |  |  |
 | :heavy_check_mark: | recovery - recovery |  |  |
-|  | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) |  |
+| :construction: | damage - damage, causing wounds and damage | [Roll/Assign Damage](https://github.com/patrickmohrmann/earthdawn4eV2/issues/434) | Patrick & Chris |
 | :hourglass_flowing_sand: | EffectsAsignment - effects assign active effects after effect/Damagage/attack/Ability rolls |  | EarthdawnActiveEffects |
-|  | rollInitiative - rollInitiative including option to use abilities| [Workflow Encounter - Initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
+| :heavy_check_mark: | rollInitiative - rollInitiative including option to use abilities| Workflow Encounter - Initiative|  |
 | :heavy_check_mark: | armor - armor - adds to characteristics |  |  |
 | :heavy_check_mark: | shield - armor - adds to characteristics |  |  |
 | :heavy_check_mark: | weapon - weapon - usable item |  |  |
@@ -36,11 +36,11 @@ Cover old system functionality
 | :hourglass_flowing_sand: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
 | :hourglass_flowing_sand: | Attacks - attacks - usable item |  | Version 0.1 NPCs |
 | :construction: | matrix - matrix - usable item |  | Chris |
-|  | threads - threads - usable item | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
-| :hourglass_flowing_sand: | reputations - reputations |  | Version 1.2 Groups |
-|  | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
+|  | threads - threads - usable item |  |  |
+| :hourglass_flowing_sand: | reputations - reputations |  | Version 1.2 Groups potential to move to the next version |
+| :heavy_check_mark: | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
 |  | spellknacks - spellknacks - usable item | [Spellknacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/446) |  |
-| :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 0.2 Creatures |
+| :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 0.2 Creatures potential to move to the next version |
 | :construction: | discipline - discipline, path and questors, with some minor options for bonuses, the rest is only an Editor function |  | LP Tracking |
 |  | **Actor Types** |  |  |
 | :construction: | PC - PC - mostly calculation |  |  |
