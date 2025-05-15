@@ -7,4 +7,18 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * Kompendium
 * Mystische Pfade
 * Questoren
-* 
+
+* Barsaive Box
+* Elfennationen
+* Travar - Stadt der Händler
+* Legenden von Earthdawn 1
+* Kaers
+
+* Tanz mit der Schlange
+* Legenden von Barsaive 1: Haven
+* Geißel des Himmels
+* Nebel über dem Blutwald
+
+# System
+...
+
