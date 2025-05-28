@@ -2,7 +2,7 @@
 
 Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auftreten, dann bitte einen der folgenden links auswählen und in das entsprechenden Repository wechseln. (Die Links zu den [englischen](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Wiki) Modulen sind hier zu finden)
 
-* Spielerhandbuch
+* [Spielerhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielerhandbuch)
 * Spielleiterhandbuch
 * Kompendium
 * Mystische Pfade
