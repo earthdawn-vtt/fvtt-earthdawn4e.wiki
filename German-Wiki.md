@@ -4,7 +4,7 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 
 * [Spielerhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielerhandbuch)
 * [Spielleiterhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielleiterhandbuch)
-* Kompendium
+* [Kompendium](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kompendium)
 * Mystische Pfade
 * Questoren
 
