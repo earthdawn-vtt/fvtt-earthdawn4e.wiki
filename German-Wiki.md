@@ -9,7 +9,7 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * [Questoren](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questoren)
 
 * [Barsaive Kampagnen Box](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Barsaive-Kampagnen-Box)
-* Elfennationen
+* [Elfennationen](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Elfennationen)
 * Travar - Stadt der Händler
 * Legenden von Earthdawn 1
 * Kaers
