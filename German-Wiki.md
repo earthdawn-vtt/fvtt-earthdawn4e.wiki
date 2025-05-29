@@ -6,7 +6,7 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * [Spielleiterhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielleiterhandbuch)
 * [Kompendium](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kompendium)
 * [Mystische Pfade](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Mystische-Pfade)
-* Questoren
+* [Questoren](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questoren)
 
 * Barsaive Box
 * Elfennationen
