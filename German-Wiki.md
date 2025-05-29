@@ -8,7 +8,7 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * [Mystische Pfade](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Mystische-Pfade)
 * [Questoren](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questoren)
 
-* Barsaive Box
+* [Barsaive Kampagnen Box](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Barsaive-Kampagnen-Box)
 * Elfennationen
 * Travar - Stadt der Händler
 * Legenden von Earthdawn 1
