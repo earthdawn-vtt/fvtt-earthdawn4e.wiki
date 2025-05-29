@@ -1,4 +1,4 @@
-Das Spielleiterhandbuch ist das erste deutsche Basis Modul, herausgegeben und erhältlich bei [Ulisses Spiele F-shop](https://www.f-shop.de/virtual-tabletops/earthdawn-vtt/).
+Das Spielleiterhandbuch ist ein Module für Earthdawn basierend auf dem gleichnamigen Buch, herausgegeben und erhältlich bei [Ulisses Spiele F-shop](https://www.f-shop.de/virtual-tabletops/earthdawn-vtt/).
 
 Das Module enthält:
 * Eine Playlist mit dem Earthdawn Soundtrack
