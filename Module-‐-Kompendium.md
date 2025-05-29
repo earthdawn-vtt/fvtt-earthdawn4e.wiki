@@ -1,4 +1,4 @@
-Das Kompendium ist das erste deutsche Basis Modul, herausgegeben und erhältlich bei [Ulisses Spiele F-shop](https://www.f-shop.de/virtual-tabletops/earthdawn-vtt/).
+Das Kompendium ist ein Module für Earthdawn basierend auf dem gleichnamigen Buch, herausgegeben und erhältlich bei [Ulisses Spiele F-shop](https://www.f-shop.de/virtual-tabletops/earthdawn-vtt/).
 
 Das Module enthält:
 * Der gesamte Textinhalt des Kompendiums als Journal
