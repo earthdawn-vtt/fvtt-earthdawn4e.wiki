@@ -1,6 +1,6 @@
 [Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki)
 - Module
-  - [German Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Wiki)
+  - [German Modules](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Modules)
     - [Spielerhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielerhandbuch)
     - [Spielleiterhandbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Spielleiterhandbuch)
     - [Kompendium](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kompendium)
