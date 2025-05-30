@@ -11,8 +11,8 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * [Barsaive Kampagnen Box](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Barsaive-Kampagnen-Box)
 * [Elfennationen](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Elfennationen)
 * [Travar - Stadt der Händler](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Travar-Stadt-der-H%C3%A4ndler)
-* Legenden von Earthdawn 1
-* Kaers
+* [Legenden von Earthdawn 1](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legenden-von-Earthdawn-1)
+* [Kaers](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kaers)
 
 * Tanz mit der Schlange
 * Legenden von Barsaive 1: Haven
