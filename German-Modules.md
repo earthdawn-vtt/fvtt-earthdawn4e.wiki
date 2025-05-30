@@ -19,6 +19,3 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * Geißel des Himmels
 * Nebel über dem Blutwald
 
-# System
-...
-
