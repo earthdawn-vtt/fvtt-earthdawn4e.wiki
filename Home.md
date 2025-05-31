@@ -4,7 +4,7 @@ Wellcome to the Earthdawn System for Foundry VTT, please use one of the followin
 
 [German Handbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Handbuch)
 
-[English Modules](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Wiki)
+[English Modules](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Modules)
 
 Polish Wiki (todo)
 
