@@ -15,7 +15,7 @@ Wenn Fragen, Anregungen oder Probleme mit einem der deutschen Premiummodule auft
 * [Kaers](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kaers)
 
 * [Tanz mit der Schlange](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Tanz-mit-der-Schlange)
-* Legenden von Barsaive 1: Haven
+* [Legenden von Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legenden-von-Barsaive-1:-Haven)
 * Geißel des Himmels
 * Nebel über dem Blutwald
 
