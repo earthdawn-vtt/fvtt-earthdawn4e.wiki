@@ -17,7 +17,7 @@
   - [English Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Modules)
     - [Players Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Players-Guide)
     - [Gamemasters Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Game-Masters-Guide)
-    - [Companion](
+    - [Companion](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Companion)
     - [Mystic Paths](
     - [Questors](
     - [Deeper Secret](
