@@ -13,6 +13,7 @@
     - [Kaers](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kaers)
     - [Tanz mit der Schlange](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Tanz-mit-der-Schlange)
     - [Legenden von Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legenden-von-Barsaive-1:-Haven)
+    - [Geißel des Himmels](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Gei%C3%9Fel-des-Himmels)
   - [English Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Wiki)
 - Manuals
   - [German Handbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Handbuch)
