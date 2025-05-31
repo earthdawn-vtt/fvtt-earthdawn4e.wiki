@@ -1,7 +1,7 @@
 If you have questions, suggestions, or issues with any of the English premium modules, please select one of the following links and navigate to the corresponding repository.
 
 * [Players Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Players-Guide)
-* [Gamemasters Guide](
+* [Gamemasters Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Game-Masters-Guide)
 * [Companion](
 * [Mystic Paths](
 * [Questors](
