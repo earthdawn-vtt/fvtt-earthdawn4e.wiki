@@ -14,6 +14,17 @@
     - [Tanz mit der Schlange](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Tanz-mit-der-Schlange)
     - [Legenden von Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legenden-von-Barsaive-1:-Haven)
     - [Geißel des Himmels](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Gei%C3%9Fel-des-Himmels)
-  - [English Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Wiki)
+  - [English Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Modules)
+    - [Players Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Players-Guide)
+    - [Gamemasters Guide](
+    - [Companion](
+    - [Mystic Paths](
+    - [Questors](
+    - [Deeper Secret](
+    - [Travar - The Merchant City](
+    - [Iopos - Lair of Deceit](
+    - [Vasgothia](
+    - [Legends of Barsaive 1: Haven](
+    - [Empty Thrones](
 - Manuals
   - [German Handbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Handbuch)
