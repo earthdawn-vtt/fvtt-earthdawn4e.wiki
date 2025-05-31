@@ -16,7 +16,7 @@
     - [Geißel des Himmels](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Gei%C3%9Fel-des-Himmels)
   - [English Wiki](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/English-Modules)
     - [Players Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Players-Guide)
-    - [Gamemasters Guide](
+    - [Gamemasters Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Game-Masters-Guide)
     - [Companion](
     - [Mystic Paths](
     - [Questors](
