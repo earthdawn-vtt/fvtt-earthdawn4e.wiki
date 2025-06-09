@@ -22,7 +22,7 @@
     - [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questors)
     - [Deeper Secret](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Deeper-Secrets)
     - [Travar - The Merchant City](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Travar-%E2%80%90-City-of-Merchants)
-    - [Iopos - Lair of Deceit](
+    - [Iopos - Lair of Deceit](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Iopos,-Lair-of-Deceit)
     - [Vasgothia](
     - [Legends of Barsaive 1: Haven](
     - [Empty Thrones](
