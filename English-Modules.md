@@ -4,7 +4,7 @@ If you have questions, suggestions, or issues with any of the English premium mo
 * [Gamemasters Guide](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Game-Masters-Guide)
 * [Companion](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Companion)
 * [Mystic Paths](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Mystic-Paths)
-* [Questors](
+* [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questors)
 * [Deeper Secret](
 
 * [Travar - The Merchant City](
