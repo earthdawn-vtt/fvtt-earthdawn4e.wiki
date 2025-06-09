@@ -20,7 +20,7 @@
     - [Companion](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Companion)
     - [Mystic Paths](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Mystic-Paths)
     - [Questors](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Questors)
-    - [Deeper Secret](
+    - [Deeper Secret](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Deeper-Secrets)
     - [Travar - The Merchant City](
     - [Iopos - Lair of Deceit](
     - [Vasgothia](
