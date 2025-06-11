@@ -12,4 +12,4 @@ If you have questions, suggestions, or issues with any of the English premium mo
 * [Vasgothia](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Vasgothia)
 
 * [Legends of Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legends-of-Barsaive-1:-Haven)
-* [Empty Thrones](
+* [Empty Thrones](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Empty-Thrones)
