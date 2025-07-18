@@ -1,3 +1,0 @@
-# Benutzerhandbuch - Spielleiter
-
-# Benutzerhandbuch - Spieler
