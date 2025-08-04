@@ -46,7 +46,7 @@ Cover old system functionality
 | :heavy_check_mark: | NPC - NPC - all manual overwrite |  | Version 0.1 NPCs |
 | :heavy_check_mark: | creature - creature - all manual overwrite |  | Version 0.2 Creatures |
 |  | **Foundry Functions** |  |  |
-| :heavy_check_mark: ?ist das schon genug? | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
+| :heavy_check_mark: | activeEffects - Active Effects | [EAE](https://github.com/patrickmohrmann/earthdawn4eV2/issues/408) |  |
 | :heavy_check_mark: | combatEncounter - Combat Encounter - GM Prompt | [Workflow Encounter - initiative](https://github.com/patrickmohrmann/earthdawn4eV2/issues/437) |  |
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
