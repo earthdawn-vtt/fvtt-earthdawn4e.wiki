@@ -51,7 +51,7 @@ Cover old system functionality
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
 |  | ThreadItems - Thread Items - create threads with some minor options for bonuses. | [Thread Items](https://github.com/patrickmohrmann/earthdawn4eV2/issues/443) |  |
-|  | HealingPotions - Healing Potions | [Healing Aids](https://github.com/patrickmohrmann/earthdawn4eV2/issues/615)  |  |
+| :hourglass_flowing_sand: | HealingPotions - Healing Potions | [Healing Aids](https://github.com/patrickmohrmann/earthdawn4eV2/issues/615)  | move to the next version |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
 | :heavy_check_mark: | LPTracking - LP Tracking - only skills, talenst and devotions | [LP Tracking](https://github.com/patrickmohrmann/earthdawn4eV2/issues/426) | Patrick |
