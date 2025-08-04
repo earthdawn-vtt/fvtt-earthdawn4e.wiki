@@ -64,7 +64,7 @@ Cover old system functionality
 | :hourglass_flowing_sand: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 | :hourglass_flowing_sand: | globalBonuses - Global Bonuses |  | waiting for EAE |
-| #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) |  |
+| #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) | move to the next version |
 |  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) | move to the next version |
 
 
