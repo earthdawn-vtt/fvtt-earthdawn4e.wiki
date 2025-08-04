@@ -36,7 +36,7 @@ Cover old system functionality
 | :heavy_check_mark: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
 | :heavy_check_mark: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item |  |  |
-| :hourglass_flowing_sand: | reputations - reputations |  | Version 1.2 Groups potential to move to the next version |
+| ✔️  | reputations - reputations |  | Version 1.2 Groups potential to move to the next version |
 | :heavy_check_mark: | knacks - knacks - usable item | [knacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/755) |  |
 |  | spellknacks - spellknacks - usable item | [Spellknacks](https://github.com/patrickmohrmann/earthdawn4eV2/issues/446) |  |
 | :hourglass_flowing_sand: | mask - mask - ...SUPER AWESOME FEATURE... only for creatures |  | Version 0.2 Creatures potential to move to the next version |
