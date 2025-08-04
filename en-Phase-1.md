@@ -51,7 +51,7 @@ Cover old system functionality
 |  | **Other issues** |  |  |
 | :heavy_check_mark: | languageSupport - Language Support - show different languages |  |  |
 |  | ThreadItems - Thread Items - create threads with some minor options for bonuses. | [Thread Items](https://github.com/patrickmohrmann/earthdawn4eV2/issues/443) |  |
-| :hourglass_flowing_sand: | HealingPotions - Healing Potions | [Healing Aids](https://github.com/patrickmohrmann/earthdawn4eV2/issues/615)  | move to the next version |
+|✔️  | HealingPotions - Healing Potions | [Healing Aids](https://github.com/patrickmohrmann/earthdawn4eV2/issues/615)  | move to the next version |
 | :heavy_check_mark: | karma - Karma usage and Resource tracking |  |  |
 | :heavy_check_mark: | Devotions - Devotions usage and Resource tracking |  |  |
 | :heavy_check_mark: | LPTracking - LP Tracking - only skills, talenst and devotions | [LP Tracking](https://github.com/patrickmohrmann/earthdawn4eV2/issues/426) | Patrick |
@@ -64,8 +64,8 @@ Cover old system functionality
 | :hourglass_flowing_sand: | CombatConditions - Combat Conditions - aggressive, defensive, harried, and knockedDown | [Conditions](https://github.com/patrickmohrmann/earthdawn4eV2/issues/580) | waiting for EAE |
 |  | permanentThreads - Permanent Threads - with some minor options for bonuses, AND the option to provide bonus to ranks | [Permanent Threads](https://github.com/patrickmohrmann/earthdawn4eV2/issues/441) |  |
 | :hourglass_flowing_sand: | globalBonuses - Global Bonuses |  | waiting for EAE |
-| #782  | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) | move to the next version |
-|  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) | move to the next version |
+| ✔️   | triggerAbilityRollFromJounral - Trigger Ability Roll From Journal | [request roll from Journal](https://github.com/patrickmohrmann/earthdawn4eV2/issues/628) | move to the next version |
+| ✔️  | Ammo tracking | [reduce amount of...](https://github.com/patrickmohrmann/earthdawn4eV2/issues/210) | move to the next version |
 
 
 Favorite abilities
