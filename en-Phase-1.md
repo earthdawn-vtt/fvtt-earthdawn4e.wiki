@@ -32,7 +32,7 @@ Cover old system functionality
 | :heavy_check_mark: | talent - talent - usable item |  |  |
 | :heavy_check_mark: | skill - skill - usable item |  |  |
 | :heavy_check_mark: | devotion - devotion - usable item |  |  |
-| :construction: | spell - spell - usable item |  | Chris |
+| :heavy_check_mark: | spell - spell - usable item |  | |
 | :heavy_check_mark: | power/Maneuver - power - usable item |  | Version 0.1 NPCs |
 | :heavy_check_mark: | matrix - matrix - usable item |  | Chris |
 |  | threads - threads - usable item |  |  |
