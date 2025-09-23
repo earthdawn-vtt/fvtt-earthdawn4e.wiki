@@ -154,20 +154,7 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Temper Flesh
 * Tenacious Weave
 * Thought Link
-* Thread Weaving ()
-* Thread Weaving (Arrow Weaving)
-* Thread Weaving (Beast Weaving)
-* Thread Weaving (Elementalism)
-* Thread Weaving (Illusionism)
-* Thread Weaving (Nethermancy)
-* Thread Weaving (Rider Weaving)
-* Thread Weaving (Scout Weaving)
-* Thread Weaving (Sky Weaving)
-* Thread Weaving (Story Weaving)
-* Thread Weaving (Thief Weaving)
-* Thread Weaving (Thread Smithing)
-* Thread Weaving (War Weaving)
-* Thread Weaving (Weapon Weaving)
+* Thread Weaving () - all types
 * Throwing Weapons
 * Tiger Spring
 * Tracking
