@@ -44,10 +44,10 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Air Sailing ✅ 
 * Air Speaking ✅ [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
 * Animal Bond ❗ (GM Guide Link missing) specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
-* Animal Companion Durability specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544) 
+* Animal Companion Durability || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544) 
 * Animal Possession ✅ [#2545](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2545)
 * Animal Talk ❗ (GM Guide Link missing) ✅
-* Animal Training  specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
+* Animal Training || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
 * Anticipate Blow [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585)
 * Arcane Mutterings
 * Armor Mount
