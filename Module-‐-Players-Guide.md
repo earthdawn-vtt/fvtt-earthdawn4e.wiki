@@ -55,9 +55,10 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Astral Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
 * Avoid Blow [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
 * Awareness ❗ (GM Guide Link missing) ✅
-* Bank Shot
-* Banish
-* Battle Shout
+* Banish ✅ [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Bank Shot [#2550](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2550)
+* Battle Bellow ✅ [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551)
+* Battle Shout ✅ [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551)
 * Borrow Sense
 * Call Animal Companion
 * Call Missile
