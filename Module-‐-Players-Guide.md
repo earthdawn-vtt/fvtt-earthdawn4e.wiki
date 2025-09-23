@@ -51,9 +51,10 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Anticipate Blow [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585)
 * Arcane Mutterings [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
 * Armor Mount [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547)
-* Astral Interference
+* Astral Interference [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2548](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2548)
 * Astral Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
-* Avoid Blow
+* Avoid Blow [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Awareness ❗ (GM Guide Link missing) ✅
 * Bank Shot
 * Banish
 * Battle Shout
