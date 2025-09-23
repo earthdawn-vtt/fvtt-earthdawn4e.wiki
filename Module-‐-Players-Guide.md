@@ -11,3 +11,26 @@ This module contains:
 * All Spells of the Players Guide
 
 Current version is V13.0.0
+
+## Changes with V13.1.0
+
+The module now supports the new system ed4e. The old system will not get any further support.
+
+## Namegiver
+
+* all boni are created as effects and will be calculated on the owning Actor
+* Other abilities or talents will b added to the owning actor (Gahad, Flight, Astralsight, Versatility and Semi-Aquatic)
+* Weapon min- and max size for one- and two handed weapons
+* Movementrates
+* Weight modifier
+* Living armor limitation for Obsidimen
+* Tail attack for T'skrang
+
+### open topics
+
+* Gahad workflow [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
+* swim workflow [#2538](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2538)
+* flight workflow [#2537](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2537)
+* Night sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
+* Heat Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
+* Versatility ranks do not enable the adding of new talents [#1949](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1949)
