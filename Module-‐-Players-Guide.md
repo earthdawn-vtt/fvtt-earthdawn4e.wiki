@@ -26,7 +26,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Living armor limitation for Obsidimen
 * Tail attack for T'skrang
 
-### open topics
+### Open namegiver Topics
 
 * Gahad workflow [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
 * swim workflow [#2538](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2538)
@@ -34,3 +34,148 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Night sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
 * Heat Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
 * Versatility ranks do not enable the adding of new talents [#1949](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1949)
+
+## Talents
+
+* Acrobatic Defense [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Air Dance
+* Air Sailing
+* Air Speaking
+* Animal Bond
+* Animal Companion Durability
+* Animal Possession
+* Animal Talk
+* Animal Training
+* Anticipate Blow
+* Arcane Mutterings
+* Armor Mount
+* Astral Interference
+* Astral Sight
+* Avoid Blow
+* Bank Shot
+* Banish
+* Battle Shout
+* Borrow Sense
+* Call Animal Companion
+* Call Missile
+* Charge
+* Claw Frenzy
+* Claw Shape
+* Climbing
+* Cobra Strike
+* Cold Purify
+* Command Nightflyer
+* Conversation
+* Craftsman (arms and armor)
+* Creature Analysis
+* Crushing Blow
+* Danger Sense
+* Dead Fall
+* Disarm
+* Disguise Self
+* Distract
+* Dominate Beast
+* Double-Charge
+* Elemental Hold
+* Elemental Tongues
+* Emotion Song
+* Empathic Sense
+* Engaging Banter
+* Enhance Animal Companion
+* Enhanced Matrix
+* Entertainer
+* Evidence Analysis
+* False Sight
+* Fearsome Charge
+* Fire Heal
+* First Impression
+* Flame Arrow
+* Forge Armor
+* Forge Weapon
+* Frighten
+* Great Leap
+* Haggle
+* Heartening Laugh
+* Hold Thread
+* Hypnotize
+* Impressive Display
+* Inspire Others
+* Iron Constitution
+* Item History
+* Lasting Impression
+* Leadership
+* Life Check
+* Lifesight
+* Lion Heart
+* Melee Weapons
+* Mimic Voice
+* Missile Weapons
+* Momentum Attack
+* Mount Attack
+* Mystic Aim
+* Mystic Pursuit
+* Navigation
+* Picking Pockets
+* Power Mask
+* Read and Write Language
+* Research
+* Resist Taunt
+* Riposte
+* Safe Path
+* Second Attack
+* Second Shot
+* Second Weapon
+* Shield Bash
+* Slough Blame
+* Speak Language
+* Spellcasting
+* Spirit Hold
+* Spirit Mount
+* Spirit Talk
+* Sprint
+* Standard Matrix
+* Steely Stare
+* Steel Thought
+* Stealthy Stride
+* Stopping Aim
+* Summon (Ally Spirits)
+* Suppress Curse
+* Sure Mount
+* Swift Kick
+* Tactics
+* Taunt
+* Temper Flesh
+* Tenacious Weave
+* Thought Link
+* Thread Weaving ()
+* Thread Weaving (Arrow Weaving)
+* Thread Weaving (Beast Weaving)
+* Thread Weaving (Elementalism)
+* Thread Weaving (Illusionism)
+* Thread Weaving (Nethermancy)
+* Thread Weaving (Rider Weaving)
+* Thread Weaving (Scout Weaving)
+* Thread Weaving (Sky Weaving)
+* Thread Weaving (Story Weaving)
+* Thread Weaving (Thief Weaving)
+* Thread Weaving (Thread Smithing)
+* Thread Weaving (War Weaving)
+* Thread Weaving (Weapon Weaving)
+* Throwing Weapons
+* Tiger Spring
+* Tracking
+* Trick Riding
+* True Shot
+* True Sight
+* Unarmed Combat
+* Waterfall Slam
+* Wheeling Attack
+* Wheeling Defense
+* Willforce
+* Wilderness Survival
+* Wind Catcher
+* Winning Smile
+* Wood Skin
+* Wound Balance
+
+### Open Talent Topics
