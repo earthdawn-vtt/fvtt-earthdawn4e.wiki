@@ -40,26 +40,29 @@ The module now supports the new system ed4e. The old system will not get any fur
 In general all Talents are created and ready to use, links behind the talent point to open topics
 
 * Acrobatic Defense [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
-* Air Dance ✅ (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541)
+* Air Dance  (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541)
 * Air Sailing ✅ 
-* Air Speaking ✅ [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
-* Animal Bond ❗ (GM Guide Link missing) specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
+* Air Speaking  [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
+* Animal Bond ❗ (GM Guide Link missing)  specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
 * Animal Companion Durability || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544) 
-* Animal Possession ✅ [#2545](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2545)
+* Animal Possession  [#2545](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2545)
 * Animal Talk ❗ (GM Guide Link missing) ✅
-* Animal Training || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
-* Anticipate Blow [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585), [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
-* Arcane Mutterings [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
-* Armor Mount [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547)
+* Animal Training  || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
+* Anticipate Blow  [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585), [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Arcane Mutterings  [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
+* Armor Mount  [#1868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1868), [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547)
 * Astral Interference [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2548](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2548)
-* Astral Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
-* Avoid Blow [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Astral Sight   [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
+* Avoid Blow  [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
 * Awareness ❗ (GM Guide Link missing) ✅
-* Banish ✅ [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
-* Bank Shot [#2550](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2550)
-* Battle Bellow ✅ [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551)
-* Battle Shout ✅ [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551)
-* Borrow Sense
+* Banish  [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Bank Shot   [#2550](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2550)
+* Battle Bellow  [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Battle Shout [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2552](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#58](https://github.com/patrickmohrmann/earthdawn4eV2/issues/58)
+* Blade Juggle [#2553](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2553)
+* Blood Share [#2554](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2554)
+* Book memory [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Borrow Sense ❗ (GM Guide Link missing) [#2555](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2555)
 * Call Animal Companion
 * Call Missile
 * Charge
