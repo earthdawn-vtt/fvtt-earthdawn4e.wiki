@@ -21,7 +21,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Andere Fähigkeiten oder Talente werden dem Akteur hinzugefügt bei der erstellung. (Gahad, Flugfähigkeit, Astralsicht, Vielseitigkeit, Semi-Aquatisch)
 * Waffengrößen für Ein- und Zweihändige Waffen 
 * Bewegungsraten
-* Gewichtsmodifiktor
+* Gewichtsmodifiktor 
 * Lebende Rüstung limitierung für Obsidianer
 * Schwanzangriffs möglichkeit für T'Skrang
 
