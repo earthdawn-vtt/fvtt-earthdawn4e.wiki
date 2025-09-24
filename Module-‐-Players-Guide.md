@@ -43,7 +43,7 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Air Dance  (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541)
 * Air Sailing ✅ 
 * Air Speaking  [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
-* Animal Bond ❗ (GM Guide Link missing)  specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544)
+* Animal Bond ❗ (GM Guide Link missing)  specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Animal Companion Durability || specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544) 
 * Animal Possession  [#2545](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2545)
 * Animal Talk ❗ (GM Guide Link missing) ✅
@@ -73,17 +73,21 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Cold Purify [#2559](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2559)
 * Command Nightflyer ✅ 
 * Conceal Object [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
-* Conversation [#2561](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2561)
+* Conversation [#2561](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2561), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Craftsman (arms and armor) [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
 * Creature Analysis [#2562](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2562)
 * Crushing Blow [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
-* Danger Sense
-* Dead Fall
-* Disarm
-* Disguise Self
-* Distract
-* Dominate Beast
-* Double-Charge
+* Danger Sense [#2563](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2563)
+* Dead Fall [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
+* Diplomacy [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Disarm [#2566](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2566)
+* Disarm trap ❗ (GM Guide Link missing) more features togezher with trap actors
+* Disguise Self [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
+* Dispel Magic [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2567](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2567)
+* Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
+* Dominate Beast [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
+* Double-Charge [#2570](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2570)
+* Down Strike [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
 * Elemental Hold
 * Elemental Tongues
 * Emotion Song
