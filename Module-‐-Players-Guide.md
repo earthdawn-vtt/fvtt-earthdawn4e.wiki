@@ -65,17 +65,18 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Borrow Sense ❗ (GM Guide Link missing) [#2555](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2555)
 * Call Animal Companion [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542)
 * Call Missile [#211](https://github.com/patrickmohrmann/earthdawn4eV2/issues/211), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
-* Charge
-* Claw Frenzy
-* Claw Shape
-* Climbing
-* Cobra Strike
-* Cold Purify
-* Command Nightflyer
-* Conversation
-* Craftsman (arms and armor)
-* Creature Analysis
-* Crushing Blow
+* Charge [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Claw Frenzy [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Claw Shape [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Climbing ✅ [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Cobra Strike [#2558](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2558)
+* Cold Purify [#2559](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2559)
+* Command Nightflyer ✅ 
+* Conceal Object [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
+* Conversation [#2561](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2561)
+* Craftsman (arms and armor) [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
+* Creature Analysis [#2562](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2562)
+* Crushing Blow [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
 * Danger Sense
 * Dead Fall
 * Disarm
