@@ -88,16 +88,17 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Dominate Beast [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Double-Charge [#2570](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2570)
 * Down Strike [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
-* Earth Skin [#2571](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2571)
-* Elemental Hold
-* Elemental Tongues
-* Emotion Song
-* Empathic Sense
-* Engaging Banter
-* Enhance Animal Companion
-* Enhanced Matrix
-* Entertainer
-* Evidence Analysis
+* Earth Skin [#2571](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2571), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Elemental Hold [#1842](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1842), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Elemental Tongues [#747](https://github.com/patrickmohrmann/earthdawn4eV2/issues/747)
+* Emotion Song [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542)
+* Empathic Sense [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572), [#2446](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2446)
+* Engaging Banter [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572)
+* Enhance Animal Companion [#2577](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2577)
+* Enhanced Matrix ✅ 
+* Entertainer ✅ 
+* Etiquette [#2565])(ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Evidence Analysis ✅ 
 * False Sight
 * Fearsome Charge
 * Fire Heal
