@@ -88,6 +88,7 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Dominate Beast [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Double-Charge [#2570](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2570)
 * Down Strike [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Earth Skin [#2571](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2571)
 * Elemental Hold
 * Elemental Tongues
 * Emotion Song
