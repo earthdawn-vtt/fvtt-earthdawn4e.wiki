@@ -99,7 +99,7 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Entertainer ✅ 
 * Etiquette [#2565])(ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Evidence Analysis ✅ 
-* False Sight [#2569])(ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2579](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2579)
+* False Sight [#2569](ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2579](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2579)
 * Fast Hand [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Fearsome [#1878](Charge https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
 * Fire Heal [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
