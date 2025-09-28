@@ -103,13 +103,12 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Fast Hand [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Fearsome [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
 * Fire Heal [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
-* Fire Blood  WIP #2583
-
-* First Impression
-* Flame Arrow
-* Forge Armor
-* Forge Weapon
-* Frighten
+* Fire Blood  WIP [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* First Impression ❗ (GM Guide Link missing) [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Flame Arrow [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Forge Armor [#2604](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2604)
+* Forge Weapon [#2603](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2603)
+* Frighten [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * Great Leap
 * Haggle
 * Heartening Laugh
