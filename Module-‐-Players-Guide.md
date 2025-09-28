@@ -97,7 +97,7 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Enhance Animal Companion [#2577](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2577)
 * Enhanced Matrix ✅ 
 * Entertainer ✅ 
-* Etiquette [#2565](ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Etiquette [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Evidence Analysis ✅ 
 * False Sight [#2569](ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2579](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2579)
 * Fast Hand [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
