@@ -109,15 +109,17 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Forge Armor [#2604](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2604)
 * Forge Weapon [#2603](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2603)
 * Frighten [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
-* Great Leap
-* Haggle
-* Heartening Laugh
-* Hold Thread
-* Hypnotize
-* Impressive Display
-* Inspire Others
-* Iron Constitution
-* Item History
+* Gliding Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2610](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2610)
+* Graceful Exit [#2611](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2611)
+* Great Leap [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2610](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2610)
+* Haggle [#2612](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2612)
+* Heartening Laugh [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
+* Hold Thread [#2613](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2613)
+* Hypnotize [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Impressive Display [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2614](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2614)
+* Inspire Others [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
+* Iron Constitution [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2616](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2616)
+* Item History #1170](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1170), [#1176](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1176), [#1177](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1177)
 * Lasting Impression
 * Leadership
 * Life Check
