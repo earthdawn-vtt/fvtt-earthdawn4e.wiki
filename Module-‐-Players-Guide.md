@@ -144,19 +144,21 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Research [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Resist Taunt ❗ (GM Guide Link missing)
 * Riposte [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
-* Safe Path
-* Second Attack
-* Second Shot
-* Second Weapon
-* Shield Bash
-* Slough Blame
-* Speak Language
-* Spellcasting
-* Spirit Hold
-* Spirit Mount
-* Spirit Talk
-* Sprint
-* Standard Matrix
+* Safe Path ✅ 
+* Second Attack ✅ 
+* Second Shot ❌ 
+* Second Weapon ✅ 
+* Shield Bash ❌ [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Slough Blame ✅ 
+* Speak Language [#747](https://github.com/patrickmohrmann/earthdawn4eV2/issues/747)
+* Spellcasting ✅ 
+* Spirit Hold [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1851](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1851), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
+* Spirit Mount ❗ (GM Guide needs to be activated for adding the mount)
+* Spirit Talk ✅ 
+* Spot Armor Flaw [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2626](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2626), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Sprint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
+* Standard Matrix ✅ 
+* stealthy Stride 
 * Steely Stare
 * Steel Thought
 * Stealthy Stride
