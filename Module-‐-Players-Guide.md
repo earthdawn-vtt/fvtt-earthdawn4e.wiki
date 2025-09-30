@@ -128,20 +128,22 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Lock picking [#2619](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2619)
 * Long Shot [#2620](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2620)
 * Maneuver [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
-* Melee Weapons
-* Mimic Voice
-* Missile Weapons
-* Momentum Attack
-* Mount Attack
-* Mystic Aim
-* Mystic Pursuit
-* Navigation
-* Picking Pockets
-* Power Mask
-* Read and Write Language
-* Research
-* Resist Taunt
-* Riposte
+* Melee Weapons ✅ 
+* Mimic Voice [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
+* Missile Weapons ✅ 
+* Momentum Attack ✅ 
+* Mount Attack [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
+* Mystic Aim [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Mystic Pursuit ✅ 
+* Navigation [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Orbiting Spy [#2622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2622)
+* Patterncraft [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Picking Pockets [#2621](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2621)
+* Power Mask [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
+* Read and Write Language [#747](https://github.com/patrickmohrmann/earthdawn4eV2/issues/747)
+* Research [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Resist Taunt ❗ (GM Guide Link missing)
+* Riposte [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
 * Safe Path
 * Second Attack
 * Second Shot
