@@ -40,7 +40,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 In general all Talents are created and ready to use, links behind the talent point to open topics
 
 * Acrobatic Defense [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
-* Air Dance  (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541)
+* Air Dance  (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541), [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
 * Air Sailing ✅ 
 * Air Speaking  [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
 * Animal Bond ❗ (GM Guide Link missing)  specific Companion and mounts features are not supported at the moment [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
@@ -131,12 +131,12 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Melee Weapons ✅ 
 * Mimic Voice [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Missile Weapons ✅ 
-* Momentum Attack ✅ 
+* Momentum Attack ✅ [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
 * Mount Attack [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
 * Mystic Aim [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
 * Mystic Pursuit ✅ 
 * Navigation [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
-* Orbiting Spy [#2622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2622)
+* Orbiting Spy [#2622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2622), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Patterncraft [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Picking Pockets [#2621](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2621)
 * Power Mask [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
@@ -158,27 +158,28 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Spot Armor Flaw [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2626](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2626), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
 * Sprint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
 * Standard Matrix ✅ 
-* stealthy Stride 
-* Steely Stare
-* Steel Thought
-* Stealthy Stride
-* Stopping Aim
-* Summon (Ally Spirits)
-* Suppress Curse
-* Sure Mount
-* Swift Kick
-* Tactics
-* Taunt
-* Temper Flesh
-* Tenacious Weave
-* Thought Link
-* Thread Weaving () - all types
-* Throwing Weapons
-* Tiger Spring
-* Tracking
-* Trick Riding
-* True Shot
-* True Sight
+* stealthy Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
+* Steely Stare [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Steel Thought [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Stopping Aim [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
+* Summon (Ally Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Summon (Elemental Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Suppress Curse [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
+* Sure Mount ✅ 
+* Surprise Strike [#2633](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2633), [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Swift Kick ✅ [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
+* Tactics [#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635)
+* Taunt [#1871](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1871), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
+* Temper Flesh [#2636](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2636), [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Tenacious Weave [#2637](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2637)
+* Thought Link ✅ 
+* Thread Weaving () ✅ - all types
+* Throwing Weapons ✅ 
+* Tiger Spring ✅
+* Tracking ✅
+* Trick Riding ✅ 
+* True Shot [#2638](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2638)
+* True Sight [#2639](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2639)
 * Unarmed Combat
 * Waterfall Slam
 * Wheeling Attack
