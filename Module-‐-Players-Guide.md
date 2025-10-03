@@ -37,7 +37,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 
 ## Talents
 
-In general all Talents are created and ready to use, links behind the talent point to open topics
+In general all Talents are created and ready to use. If there is a link associated to a talent, this means there are still some features in the backlog to improve the usability. 
 
 * Acrobatic Defense [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
 * Air Dance  (will show up in the encounter prompt for each actor having it) [#2541](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2541), [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
@@ -192,4 +192,4 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Wood Skin [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
 * Wound Balance ✅ 
 
-### Open Talent Topics
+## Skills
