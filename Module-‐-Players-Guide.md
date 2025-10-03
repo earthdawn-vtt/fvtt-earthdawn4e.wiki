@@ -204,4 +204,5 @@ skills which are also talents will not be listed here
 * Bribery [#1194](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1194)
 * All Crafting [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
 * Disguise [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
+
 **weiter bei Emotion Song**
