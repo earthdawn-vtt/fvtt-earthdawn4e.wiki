@@ -193,3 +193,15 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wound Balance ✅ 
 
 ## Skills
+
+skills which are also talents will not be listed here
+
+* Acting [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760)
+* Alchemy [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
+* Animal Handling ✅ 
+* all Artisan skills ❗ (GM Guide needed for Making an Impression reference)
+* Artist ✅ 
+* Bribery [#1194](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1194)
+* All Crafting [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
+* Disguise [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
+**weiter bei Emotion Song**
