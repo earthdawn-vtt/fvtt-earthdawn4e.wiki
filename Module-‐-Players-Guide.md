@@ -180,15 +180,16 @@ In general all Talents are created and ready to use, links behind the talent poi
 * Trick Riding ✅ 
 * True Shot [#2638](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2638)
 * True Sight [#2639](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2639)
-* Unarmed Combat
-* Waterfall Slam
-* Wheeling Attack
-* Wheeling Defense
-* Willforce
-* Wilderness Survival
-* Wind Catcher
-* Winning Smile
-* Wood Skin
-* Wound Balance
+* Unarmed Combat ✅ 
+* Versatility ✅ 
+* Waterfall Slam [#2641](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2641)
+* Wheeling Attack ✅ 
+* Wheeling Defense [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760), [#2544](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2544), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Willforce ✅ 
+* Wilderness Survival [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Wind Catcher ❗ (GM Guide needed for falling damage reference)
+* Winning Smile [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576),[#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Wood Skin [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Wound Balance ✅ 
 
 ### Open Talent Topics
