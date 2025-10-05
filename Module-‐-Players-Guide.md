@@ -65,9 +65,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Borrow Sense ❗ (GM Guide Link missing) [#2555](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2555)
 * Call Animal Companion [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542)
 * Call Missile [#211](https://github.com/patrickmohrmann/earthdawn4eV2/issues/211), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
-* Charge [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Charge ✅ (is there more to charge?)
 * Claw Frenzy [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
-* Claw Shape [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Claw Shape  ✅ 
 * Climbing ✅ [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Cobra Strike [#2558](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2558)
 * Cold Purify [#2559](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2559)
@@ -76,7 +76,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Conversation [#2561](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2561), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Craftsman (arms and armor) [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
 * Creature Analysis [#2562](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2562)
-* Crushing Blow [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Crushing Blow ✅ 
 * Danger Sense [#2563](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2563)
 * Dead Fall [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Diplomacy [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
@@ -87,7 +87,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
 * Dominate Beast [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Double-Charge [#2570](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2570)
-* Down Strike [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Down Strike  ✅ 
 * Earth Skin [#2571](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2571), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 * Elemental Hold [#1842](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1842), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * Elemental Tongues [#747](https://github.com/patrickmohrmann/earthdawn4eV2/issues/747)
@@ -105,7 +105,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Fire Heal [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
 * Fire Blood  [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
 * First Impression ❗ (GM Guide Link missing) [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
-* Flame Arrow [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Flame Arrow ❌ 
 * Forge Armor [#2604](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2604)
 * Forge Weapon [#2603](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2603)
 * Frighten [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
@@ -148,7 +148,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Second Attack ✅ 
 * Second Shot ❌ 
 * Second Weapon ✅ 
-* Shield Bash ❌ [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Shield Bash [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Slough Blame ✅ 
 * Speak Language [#747](https://github.com/patrickmohrmann/earthdawn4eV2/issues/747)
 * Spellcasting ✅ 
@@ -166,7 +166,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Summon (Elemental Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Suppress Curse [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Sure Mount ✅ 
-* Surprise Strike [#2633](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2633), [#2479](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2479)
+* Surprise Strike [#2633](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2633)
 * Swift Kick ✅ [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
 * Tactics [#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635)
 * Taunt [#1871](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1871), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
