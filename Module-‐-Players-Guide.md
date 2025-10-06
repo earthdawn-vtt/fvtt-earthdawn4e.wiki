@@ -210,5 +210,10 @@ skills which are also talents will not be listed here
 * Map making [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Physician [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981), [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
 * Pilot Boat ✅ 
+* Sailing ✅ 
+* Seduction ✅ 
+* Streetwise ✅ 
+* Swimming ❗ (GM Guide needed for Drowning and Suffocation reference), [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
-**weiter bei Read/Write Language**
+## Spells
+
