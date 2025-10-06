@@ -218,3 +218,5 @@ skills which are also talents will not be listed here
 ## Spells
 
 ### Elementalism Spells
+
+* Air Armor [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547), [#2653](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2653), [#2654](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2654)
