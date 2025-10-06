@@ -217,3 +217,4 @@ skills which are also talents will not be listed here
 
 ## Spells
 
+### Elementalism Spells
