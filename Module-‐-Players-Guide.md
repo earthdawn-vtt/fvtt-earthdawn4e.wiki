@@ -215,6 +215,14 @@ skills which are also talents will not be listed here
 * Streetwise ✅ 
 * Swimming ❗ (GM Guide needed for Drowning and Suffocation reference), [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
+## Goods
+
+only Goods which require some more attention, are listed here, the rest is considered to be working as intended
+
+* Alchemist's Kit [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
+* Alchemist's Shop [#1137](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1137)
+* Chain --> create issue: enhance item description to create chat message to roll Atttribute test (break the chains) 
+
 ## Spells
 
 ### Elementalism Spells
