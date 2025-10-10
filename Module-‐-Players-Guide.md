@@ -57,7 +57,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Awareness ❗ (GM Guide Link missing) ✅,
 * Banish  [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Bank Shot   [#2550](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2550)
-* Battle Bellow  [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Battle Bellow  [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2667](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2667)
 * Battle Shout [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2552](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#58](https://github.com/patrickmohrmann/earthdawn4eV2/issues/58)
 * Blade Juggle [#2553](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2553)
 * Blood Share [#2554](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2554), [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
