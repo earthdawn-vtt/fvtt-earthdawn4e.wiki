@@ -69,7 +69,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Claw Frenzy [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
 * Claw Shape  ✅ 
 * Climbing ✅ [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
-* Cobra Strike [#2558](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2558)
+* Cobra Strike [#2558](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2558), [#2668](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2668)
 * Cold Purify [#2559](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2559)
 * Command Nightflyer ✅ 
 * Conceal Object [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
