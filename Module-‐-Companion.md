@@ -45,14 +45,14 @@ In general all Talents are created and ready to use. If there is a link associat
 * Contest of Wills [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Critical Hit [#2682](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2682)
 * Cutting Words [#2683](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2683)
-* Defensive Posture
-* Disarming Smile
-* Dream Thief
-* Eagle Eye
-* Echolocation
-* Effect Pattern
-* Eidetic Memory
-* Elemental Mastery
+* Defensive Posture [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Disarming Smile [#2684](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2684)
+* Dream Thief [#2685](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2685)
+* Eagle Eye [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Echolocation [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Effect Pattern [#2686](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2686)
+* Eidetic Memory [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Elemental Mastery [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Elemental Walk
 * Enthralling Visions
 * Escape Plan
