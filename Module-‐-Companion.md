@@ -28,23 +28,23 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral Domain [#2670](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2670)
 * Astral Pocket [#706](https://github.com/patrickmohrmann/earthdawn4eV2/issues/706), [#2671](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2671)
 * Aura Armor [#2672](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2672), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
-* Bardic Voice ❗ GM guide attitude [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576)
-* Beguiling Blade [#2673](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2673)
+* Bardic Voice ❗ GM guide attitude [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Beguiling Blade [#2673](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2673), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Blind Fire ✅ 
 * Blood Insight ✅ (mostly roleplaying)
 * Blood of Death's Sea [#2598](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2598)
-* Bloodhound Form [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
+* Bloodhound Form [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Burning Vigor [#2674](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2674)
-* Casting Pattern
-* Chameleon
-* Champion Challenge
-* Chilling Strike
-* Concise Casting
-* Concentrated Assault
-* Confront Horror
-* Contest of Wills
-* Critical Hit
-* Cutting Words
+* Casting Pattern [#2675](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2675),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Chameleon [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Champion Challenge [#2676](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2676)
+* Chilling Strike [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Concentrated Assault [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Concise Casting [#2680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2680)
+* Confront Horror [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
+* Contest of Wills [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Critical Hit [#2682](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2682)
+* Cutting Words [#2683](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2683)
 * Defensive Posture
 * Disarming Smile
 * Dream Thief
