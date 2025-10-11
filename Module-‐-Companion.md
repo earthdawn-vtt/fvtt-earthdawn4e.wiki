@@ -36,7 +36,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Bloodhound Form [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Burning Vigor [#2674](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2674)
 * Casting Pattern [#2675](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2675),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
-* Chameleon [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Chameleon [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Champion Challenge [#2676](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2676)
 * Chilling Strike [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Concentrated Assault [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
@@ -53,18 +53,18 @@ In general all Talents are created and ready to use. If there is a link associat
 * Effect Pattern [#2686](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2686)
 * Eidetic Memory [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 * Elemental Mastery [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
-* Elemental Walk
-* Enthralling Visions
-* Escape Plan
-* Ethereal Weapon
-* Fluid Movement
-* Forge Flesh
-* Glyph of Attunement
-* Glyph of Reversal
-* Glyph of Shielding
-* Glyph of Unweaving
-* Goring Attack
-* Howl
+* Elemental Walk [#2687](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2687)
+* Enthralling Visions [#2688](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2688)
+* Escape Plan [#2689](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2689)
+* Ethereal Weapon [#2690](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2690)
+* Fluid Movement [#2691](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2691)
+* Forge Flesh ✅ 
+* Glyph of Attunement [#2692](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2692)
+* Glyph of Reversal [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
+* Glyph of Shielding [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Glyph of Unweaving [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Goring Attack [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Howl ✅ 
 * Impossible Hide
 * Infuse Memory
 * Influence Missile
