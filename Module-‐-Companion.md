@@ -65,19 +65,19 @@ In general all Talents are created and ready to use. If there is a link associat
 * Glyph of Unweaving [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Goring Attack [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Howl ✅ 
-* Impossible Hide
-* Infuse Memory
-* Influence Missile
-* Lion Spirit
-* Living Weapon
-* Matrix Sight
-* Memory Probe
-* Missile Lock
-* Multi-Charge
-* Multi-Shot
-* Multi-Strike
-* Nethersoul
-* Netherwalk
+* Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Influence Missile [#2695](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2695)
+* Infuse Memory [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2696](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2696)
+* Lion Spirit [#2697](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2697)
+* Living Weapon [#2698](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2698)
+* Matrix Sight [#2699](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2699)
+* Memory Probe ✅ 
+* Missile Lock [#2700](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2700)
+* Multi-Charge [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Multi-Shot [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Multi-Strike [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Nethersoul [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572)
+* Netherwalk [#2702](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2702)
 * Perfect Focus
 * Plant Talk
 * Rally
