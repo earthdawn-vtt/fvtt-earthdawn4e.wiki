@@ -78,12 +78,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Multi-Strike [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
 * Nethersoul [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572)
 * Netherwalk [#2702](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2702)
-* Perfect Focus
-* Plant Talk
-* Rally
-* Range Pattern
-* Relentless Recovery
-* Resist Pain
+* Perfect Focus [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2703](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2703)
+* Plant Talk❗GM guide attitude
+* Rally [#2705](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2705)
+* Range Pattern [#2706](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2706)
+* Relentless Recovery [#2707](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2707)
+* Resist Pain [#2708](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2708)
 * Safe Thought
 * Second Chance
 * Shared Matrix
