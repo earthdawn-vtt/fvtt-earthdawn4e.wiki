@@ -146,7 +146,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Riposte [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
 * Safe Path ✅ 
 * Second Attack ✅ 
-* Second Shot ❌ 
+* Second Shot ❌ [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
 * Second Weapon ✅ 
 * Shield Bash [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Slough Blame ✅ 
