@@ -84,12 +84,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Range Pattern [#2706](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2706)
 * Relentless Recovery [#2707](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2707)
 * Resist Pain [#2708](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2708)
-* Safe Thought
-* Second Chance
-* Shared Matrix
-* Shock Treatment
-* Snapshot
-* Snatch Talent
+* Safe Thought [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Second Chance [#2709](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2709)
+* Shared Matrix ✅ 
+* Shock Treatment ✅ 
+* Snapshot [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
+* Snatch Talent [#2710](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2710)
 * Song of Battle
 * Song of Deflection
 * Soul Aegis
