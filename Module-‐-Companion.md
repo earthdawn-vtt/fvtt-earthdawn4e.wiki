@@ -90,24 +90,25 @@ In general all Talents are created and ready to use. If there is a link associat
 * Shock Treatment ✅ 
 * Snapshot [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
 * Snatch Talent [#2710](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2710)
-* Song of Battle
-* Song of Deflection
-* Soul Aegis
-* Spirit Strike
-* Spliced Weave
-* Stone Skin
-* Storm Shield
-* Summoning Circle
-* Thunderous Resolve
-* Thunderstruck
-* Truth Through Lies
-* Undermine
-* Unflinching Fortitude
-* Venom
-* Vicious Wound
-* Vine Armor
-* Vital Strike
-* Vital Ward
-* Witty Repartee
-* World Pulse
+* Song of Battle [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Song of Deflection [#2711](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2711)
+* Soul Aegis [#2712](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2712)
+* Spirit Strike [#2713](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2713), [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
+* Spliced Weave [#2714](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2714)
+* Stone Skin [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679),[#2715](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2715)
+* Storm Shield [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Summoning Circle [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Thunderous Resolve [#2716](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2716)
+* Thunderstruck [#2717](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2717)
+* Truth Through Lies ✅ 
+* Undermine ✅ 
+* Unflinching Fortitude [#2718](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2718)
+* Venom [#1999](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1999) ❗GM guide poison
+* Vicious Wound [#2719](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2719), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Vine Armor [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Vital Strike [#2720](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2720), [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Vital Ward [#2721](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2721), [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Weapon Breaker [#2722](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2722)
+* Witty Repartee [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
+* World Pulse [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
