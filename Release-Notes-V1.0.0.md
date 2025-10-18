@@ -71,26 +71,69 @@ ability workflows cover a lot of ground. based on the selected rolltype in the d
 - recovery (any healing abilities) --> already supported???
 
 ## attack workflow
+items with the attack roll type will trigger the attack workflow. The roll is made against the targets DN (defined in the items details tab), a chat message provides options for Reactions and damage workflows as follow ups.
 
 ## attunement workflow
+- attune the spells to a matrix or a grimoire
+- attunement with enough time
+- attunement on the fly (included in the combat tracking)
 
 ## casting workflow
+- grimoire casting (includes the casting benefits for own or penalties for other grimoires)
+- matrix casting (include a **not yet ready** extra thread option)
+- raw casting (includes warping damage, horror mark etc.)
+- might lead to chat options to assign effects or other workflows like roll damage or roll effect.
 
 ## LP Tracking workflow
+- track all Legend point interaction in a History
+- learnable items (like knacks and spells) have dedicated one-time-fee options
+- increasable items (like attributes, abilities, threads etc.) have dedicated upgrade options in the edit mode
+- vocations items (discipline, path and questor) have dedicated upgrade processes even though they are not requiring LP itself.
+- legend point total and current are tracked 
+- automatic status calculation.
 
 ## Quick in-/decrease options
+- most characteristics and some other options on the actor sheet have a +/- option
+- each click will either increase or decrease the value 
+- all changes are saved in one Earthdawn Active Effect (EAE)
 
 ## Item status
+each item has a status option:
+- owned (not carried so its not calculated for carrying capacity)
+- carried
+- equipped (armor & Shields) --> and equipments ???
+- one hand (weapon)
+- two hands (weapon)
+- off hand (weapon)
+- tail (weapon)
+left, right or middle click will change the status of each item.
+some workflows rely on a specific status or trigger even requests to equip certain items.
 
 ## tailored to namegiver
+all physical items can be tailored to the namegiver. Some might be small and have a multiplier of 0.2 like windlings or other are super big like trolls or Obsidimen and have something like 1.75. The option is available on each owned item on an actor with a namegiver. if triggered, the name changes (add the namegiver name to it) and the weight is adjusted.
 
 ## Damage workflow
+everything around damage.
+- subdual damage
+- lethal damage
+- warping damage
+- ignore of armor
+
 
 ## Knockdown workflow
+currently only triggered automatically by damage but a neat button is available to roll it manually
 
 ## Jump up workflow
+a button is available to trigger the jump up combat option
 
 ## Recovery workflow
+the recovery workflow enable actors recover
+- full night rest
+- recover stun damage
+- recover damage
+
+## karma ritual
+refreshes all karma points.
 
 # Items
 
