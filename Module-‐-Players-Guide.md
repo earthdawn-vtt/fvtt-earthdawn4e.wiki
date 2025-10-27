@@ -296,7 +296,11 @@ only Goods which require some more attention, are listed here, the rest is consi
 * Windling  Spear (Throwing) [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
 
 ## Spells
+all spells have some issues in common which are not done yet:
+* [#2823](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2823)
+* [#2832](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2832)
+* [#2840](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2840)
 
 ### Elementalism Spells
 
-* Air Armor [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547), [#2653](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2653), [#2654](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2654)
+* Air Armor ✅ 
