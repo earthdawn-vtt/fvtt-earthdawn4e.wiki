@@ -300,6 +300,7 @@ all spells have some issues in common which are not done yet:
 * [#2823](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2823)
 * [#2832](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2832)
 * [#2840](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2840)
+* [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 
 ### Elementalism Spells
 
