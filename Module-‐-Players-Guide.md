@@ -300,8 +300,98 @@ all spells have some issues in common which are not done yet:
 * [#2823](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2823)
 * [#2832](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2832)
 * [#2840](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2840)
-* [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 
 ### Elementalism Spells
 
+#### Circle 1
 * Air Armor ✅ 
+* Crunch Climb [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2825](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2825)
+* Earth Dart [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Flame Weapon [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867)
+* Heat Food [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Purify Earth [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Purify Water [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Resist Air [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2869](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2869), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Resist Earth [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2869](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2869), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Resist Fire [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2869](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2869), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Resist Water [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2869](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2869), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Resist Wood [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2869](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2869), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Shelter ✅ 
+* Snuff [#2873](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2873), [#2876](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2876)
+* Waterproof ✅ (rest is roleplaying)
+
+#### Circle 2
+* Air Mattress ✅ 
+* Finger of Wind ✅ 
+* Icy Surface [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
+* Mantle of the Woodland Hunter
+* Shield Willow
+* Slow Weapon
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+*
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+*
