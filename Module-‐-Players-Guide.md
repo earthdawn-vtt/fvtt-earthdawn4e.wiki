@@ -306,7 +306,7 @@ all spells have some issues in common which are not done yet:
 #### Circle 1
 * Air Armor ✅ 
 * Crunch Climb [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2825](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2825)
-* Earth Dart [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Earth Dart [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868)
 * Flame Weapon [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867)
 * Heat Food [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
 * Purify Earth [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
@@ -324,15 +324,19 @@ all spells have some issues in common which are not done yet:
 * Air Mattress ✅ 
 * Finger of Wind ✅ 
 * Icy Surface [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
-* Mantle of the Woodland Hunter
-* Shield Willow
-* Slow Weapon
-* 
-* 
-* 
-* 
-* 
-* 
+* Mantle of the Woodland Hunter [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2897](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2897)
+* Shield Willow [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
+* Slow Weapon [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#2900](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2900)
+
+#### Circle 3
+* Ice Mace and Chain [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868)
+* Lightning Bolt [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868), [#2904](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2904)
+* Mantle of the Reflecting Pool [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2905](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2905)
+* Plant Feast ✅ 
+* Thrive ✅ 
+* Winds of Deflection [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2906](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2906)
+
+#### Circle 4
 * 
 * 
 * 
