@@ -337,16 +337,18 @@ all spells have some issues in common which are not done yet:
 * Winds of Deflection [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2906](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2906)
 
 #### Circle 4
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Air Blast [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Blizzard Sphere [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
+* Air Spear [#2907](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2907)
+* Earth Spear [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Fire Spear [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867)
+* Water Spear ✅ 
+* Wood Spear ✅ 
+* Grove Renewal [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* Lightning Step [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
+* Uneven Ground [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
+
+#### Circle 5
 * 
 * 
 * 
