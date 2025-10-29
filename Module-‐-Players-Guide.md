@@ -365,18 +365,22 @@ all spells have some issues in common which are not done yet:
 * Tossing Earth [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2918](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2918)
 
 #### Circle 7
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-*
+* Cloud Summon
+* Death Rain
+* Earth Surfing
+* Mantle of the Blood Elf
+* Thunderclap
+* Whirlwind
+
+#### Circle 8
+* Crushing Hand of Earth
+* Earth Wall
+* Ironskin
+* Mantle of the Lightning Vanguard
+* Venomous Fury
+*Vital Springs
+
+### Illusionist Spells
 * 
 * 
 * 
