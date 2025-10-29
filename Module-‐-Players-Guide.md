@@ -349,18 +349,22 @@ all spells have some issues in common which are not done yet:
 * Uneven Ground [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
 
 #### Circle 5
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Earth Staff [#2908](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2908)
+* Fireball [#2909](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2909), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760)
+* Heat Armor [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* Nutritious Earth [#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449)
+* Ride the Lightning [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2910](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2910)
+* Shattering Stone [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+
+#### Circle 6
+* Drastic Temperature [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2911](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2911), [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
+* Fireweave [#2913](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2913)
+* Mantle of the Fire Marauder
+* Metal Wings
+* Stone Rain
+* Tossing Earth
+
+#### Circle 7
 * 
 * 
 * 
