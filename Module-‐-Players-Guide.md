@@ -359,10 +359,10 @@ all spells have some issues in common which are not done yet:
 #### Circle 6
 * Drastic Temperature [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2911](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2911), [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
 * Fireweave [#2913](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2913)
-* Mantle of the Fire Marauder
-* Metal Wings
-* Stone Rain
-* Tossing Earth
+* Mantle of the Fire Marauder [#2913](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2913), [#2917](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2917)
+* Metal Wings [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Stone Rain [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
+* Tossing Earth [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2918](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2918)
 
 #### Circle 7
 * 
