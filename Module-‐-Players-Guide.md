@@ -366,19 +366,19 @@ all spells have some issues in common which are not done yet:
 
 #### Circle 7
 * Cloud Summon [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
-* Death Rain
-* Earth Surfing
-* Mantle of the Blood Elf
-* Thunderclap
-* Whirlwind
+* Death Rain [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [2923](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2923)
+* Earth Surfing ✅ 
+* Mantle of the Blood Elf [#2924](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2924),[#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449)
+* Thunderclap ✅ 
+* Whirlwind [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2925](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2925)
 
 #### Circle 8
-* Crushing Hand of Earth
-* Earth Wall
-* Ironskin
-* Mantle of the Lightning Vanguard
-* Venomous Fury
-*Vital Springs
+* Crushing Hand of Earth [#2926](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2926)
+* Earth Wall [#2927](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2927)
+* Ironskin [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
+* Mantle of the Lightning Vanguard [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2928](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2928)
+* Venomous Fury [#2929](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2929)
+* Vital Springs [#2930](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2930)
 
 ### Illusionist Spells
 * 
