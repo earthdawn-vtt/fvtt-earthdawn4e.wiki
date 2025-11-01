@@ -399,7 +399,7 @@ all spells have some issues in common which are not done yet:
 * Unseen Voices ✅ 
 
 #### Circle 2
-* 
+* Blindness [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * 
 * 
 * 
