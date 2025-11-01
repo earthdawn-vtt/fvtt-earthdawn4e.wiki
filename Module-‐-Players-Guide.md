@@ -303,6 +303,8 @@ all spells have some issues in common which are not done yet:
 
 ### Elementalism Spells
 
+--> all elementalist spells have to be checked for extra thread and extra success of Effect if it has to be Active effect instead.
+
 #### Circle 1
 * Air Armor ✅ 
 * Crunch Climb [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2825](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2825)
@@ -381,20 +383,22 @@ all spells have some issues in common which are not done yet:
 * Vital Springs [#2930](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2930)
 
 ### Illusionist Spells
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+
+#### Circle 1
+* Assuring Touch [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
+* Best Face [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271),[#2938](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2938)
+* Cloak [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961), [#2942](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2942)
+* Disaster ✅ 
+* Encrypt [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880)
+* Ephemeral Bolt [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
+* Fun With Doors [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880)
+* Monstrous Mantle ✅ 
+* Send Message ✅ 
+* True Ephemeral Bolt [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Trust [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Unseen Voices ✅ 
+
+#### Circle 2
 * 
 * 
 * 
