@@ -384,7 +384,7 @@ all spells have some issues in common which are not done yet:
 
 ### Illusionist Spells
 
-I need to find a good option to acquire sensing tests
+regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2970) and [#2971](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2971)
 
 #### Circle 1
 * Assuring Touch [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
@@ -405,13 +405,175 @@ I need to find a good option to acquire sensing tests
 * Displace image [#2968](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2968)
 * Innocent Activity ✅ 
 * Mind Fog ✅ 
-* Phantom Flame -- missing EAE and link to ongoing damage effects
+* Phantom Flame [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* See the unseen [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578)
+
+#### Circle 3
+* And Then I woke up ✅ 
+* Blinding Glare [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Fog of Jeer [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Nobody Here [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
+* Phantom Warrior [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972)
+
+#### Circle 4
+* Clarion Call [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Great Weapon [#2668](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2668)
+* Notice Not ✅ 
+* Phantom Lightning [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868), [#2904](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2904)
+* Stop Right There [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Suffocation [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Unmask [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
+
+#### Circle 5
 * 
+*
 * 
+*
 * 
-* 
-* 
+*
 * 
 * 
 * 
 *
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+*
+* 
+* 
