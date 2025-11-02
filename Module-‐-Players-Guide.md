@@ -425,31 +425,41 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Unmask [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
 
 #### Circle 5
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
+* Bond of Silence ✅ roleplaying
+* Eye of Truth [#2971](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2971)
+* Illusion ✅ 
+* Phantom Fireball [#2909](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2909), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760)
+* Presto! ✅ 
+* Switch ✅ 
+
+#### Circle 6
+* Astral Shadow ❗ update with horror mark power from GM compendium   ---> unclear effect
+* Chosen Path ✅ 
+* Flying Carpet [#2973](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2973)
+* Illusory Missiles [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Memory Scribe [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449)
+* True Missiles [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* True Switch ✅ 
+
+#### Circle 7
+* Dancing Dragon
+* Silent Stampede 
+* Stampede
+* Twisted Tongues
+* Vertigo
+* Walk Through
+
+#### Circle 8
+* Face Lift
+* Form Exchange
+* Other Place
+* Rebel Limb
+* Shadow Spell
+* Stench
+
+### Nethermancer
+
+#### Circle 1
 *
 * 
 *
