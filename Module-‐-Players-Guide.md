@@ -384,6 +384,8 @@ all spells have some issues in common which are not done yet:
 
 ### Illusionist Spells
 
+I need to find a good option to acquire sensing tests
+
 #### Circle 1
 * Assuring Touch [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
 * Best Face [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271),[#2938](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2938)
@@ -400,10 +402,10 @@ all spells have some issues in common which are not done yet:
 
 #### Circle 2
 * Blindness [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
-* 
-* 
-* 
-* 
+* Displace image [#2968](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2968)
+* Innocent Activity ✅ 
+* Mind Fog ✅ 
+* Phantom Flame -- missing EAE and link to ongoing damage effects
 * 
 * 
 * 
