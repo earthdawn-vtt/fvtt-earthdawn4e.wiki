@@ -433,7 +433,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Switch ✅ 
 
 #### Circle 6
-* Astral Shadow ❗ update with horror mark power from GM compendium   ---> unclear effect
+* Astral Shadow ❗ update with horror mark power from GM compendium ✅ 
 * Chosen Path ✅ 
 * Flying Carpet [#2973](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2973)
 * Illusory Missiles [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
@@ -450,12 +450,12 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Walk Through ✅ [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
 
 #### Circle 8
-* Face Lift
-* Form Exchange
-* Other Place
-* Rebel Limb
-* Shadow Spell
-* Stench
+* Face Lift [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Form Exchange ✅ 
+* Other Place [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Rebel Limb [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Shadow Spell [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2982](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2982)
+* Stench [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760), [#2983](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2983)
 
 ### Nethermancer
 
