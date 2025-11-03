@@ -446,8 +446,8 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Silent Stampede [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
 * Stampede [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Twisted Tongues ✅ 
-* Vertigo
-* Walk Through
+* Vertigo ✅ 
+* Walk Through ✅ [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
 
 #### Circle 8
 * Face Lift
