@@ -445,7 +445,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Dancing Dragon [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625),[#2977](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2977)
 * Silent Stampede [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
 * Stampede [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
-* Twisted Tongues
+* Twisted Tongues ✅ 
 * Vertigo
 * Walk Through
 
