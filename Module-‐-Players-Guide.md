@@ -301,6 +301,8 @@ all spells have some issues in common which are not done yet:
 * [#2832](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2832)
 * [#2840](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2840)
 
+check all effect durations and add @extras if the extrasuccesses extend the duration.
+
 ### Elementalism Spells
 
 2881 is done - redo spells with the link
@@ -463,7 +465,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 
 #### Circle 1
 * Astral Spear ✅ 
-* Bone Circle [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Bone Circle [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * Dark Messenger [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
 * Ethereal Darkness [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Experience Death [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880), [#2984](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2984)
@@ -475,49 +477,66 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Spirit Grip ✅ 
 
 #### Circle 2
-* Aspect of the Fog Ghost
-* Chilling Circle
-* Death's Head
-* Night's Edge
-* Shadow's Whisper
-* Shield Mist
-* Summon Fog Ghost
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
+* Aspect of the Fog Ghost [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Chilling Circle [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Death's Head [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Night's Edge [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867)
+* Shadow's Whisper ✅ 
+* Shield Mist [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Summon Fog Ghost [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2986](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2986), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+
+#### Circle 3
+* Arrow of Night [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
+* Aspect of the Bone Spirit [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
+* Aspect of the Cowardly Skulk [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578) [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
+* Fog of Fear
+* Grave Message
+* Pain
+* Summon Bone Spirit
+
+#### Circle 4
+* Aspect of the Menacing Tyrant
+* Dark Spy
+* Evil Eye
+* Last Chance
+* Nightflyer's Cloak
+* Viewpoint
+
+#### Circle 5
+* Aspect of the Cruel Physician
+* Blind
+* Circle of Astral Protection
+* Dust to Dust
+* Reverse Withering
+* Wither Limb
+
+#### Circle 6
+* Astral Maw
+* Bone Shatter
+* Debilitating Gloom
+* Friendly Darkness
+* Recovery
+* Step Through Shadow
+
+#### Circle 7
+* Aspect of the Casual Murderer
+* Astral Beacon
+* Bone Pudding
+* Constrict Heart
+* Foul Vapors
+* Restrain Entity
+
+#### Circle 8
+* Aspect of the Astral Savant
+* Horror Call
+* Netherblade
+* Shadow Tether
+* Spirit Portal
+* Wither Away
+
+### Wizard
+
+#### Circle 1
 *
 * 
 *
