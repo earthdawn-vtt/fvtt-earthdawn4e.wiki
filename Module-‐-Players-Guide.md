@@ -303,6 +303,8 @@ all spells have some issues in common which are not done yet:
 
 ### Elementalism Spells
 
+2881 is done - redo spells with the link
+
 --> all elementalist spells have to be checked for extra thread and extra success of Effect if it has to be Active effect instead.
 
 #### Circle 1
@@ -460,24 +462,26 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 ### Nethermancer
 
 #### Circle 1
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
+* Astral Spear ✅ 
+* Bone Circle [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Dark Messenger [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Ethereal Darkness [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Experience Death [#1880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1880), [#2984](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2984)
+* Life Circle of One [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2985](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2985) 
+* Shadow Meld [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Soul Armor ✅ 
+* Soulless Eyes [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Spirit Dart ✅ 
+* Spirit Grip ✅ 
+
+#### Circle 2
+* Aspect of the Fog Ghost
+* Chilling Circle
+* Death's Head
+* Night's Edge
+* Shadow's Whisper
+* Shield Mist
+* Summon Fog Ghost
 *
 * 
 *
