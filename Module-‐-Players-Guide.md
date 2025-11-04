@@ -105,7 +105,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Fire Heal [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
 * Fire Blood  [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
 * First Impression ❗ (GM Guide Link missing) [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
-* Flame Arrow ❌ [#2650](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2650)
+* Flame Arrow ✅ 
 * Forge Armor [#2604](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2604)
 * Forge Weapon [#2603](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2603)
 * Frighten [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
@@ -489,26 +489,26 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Arrow of Night [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Aspect of the Bone Spirit [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * Aspect of the Cowardly Skulk [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578) [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
-* Fog of Fear
-* Grave Message
-* Pain
-* Summon Bone Spirit
+* Fog of Fear [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Grave Message ✅ 
+* Pain [#2987](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2987)
+* Summon Bone Spirit [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 
 #### Circle 4
-* Aspect of the Menacing Tyrant
-* Dark Spy
-* Evil Eye
-* Last Chance
-* Nightflyer's Cloak
-* Viewpoint
+* Aspect of the Menacing Tyrant [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565), [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
+* Dark Spy [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
+* Evil Eye [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574),[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Last Chance ✅ 
+* Nightflyer's Cloak [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2991](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2991)
+* Viewpoint [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
 
 #### Circle 5
-* Aspect of the Cruel Physician
-* Blind
-* Circle of Astral Protection
-* Dust to Dust
-* Reverse Withering
-* Wither Limb
+* Aspect of the Cruel Physician [#2668](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2668)
+* Blind [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Circle of Astral Protection [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Dust to Dust [#1849](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1849), [#2992](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2992)
+* Reverse Withering ✅ 
+* Wither Limb [#2993](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2993)
 
 #### Circle 6
 * Astral Maw
