@@ -530,9 +530,9 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Aspect of the Astral Savant [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Horror Call [#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Netherblade [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#3006](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3006)
-* Shadow Tether
-* Spirit Portal
-* Wither Away
+* Shadow Tether [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Spirit Portal ✅ 
+* Wither Away ✅ (its nothing to track game mechanics wise, its just evil)
 
 ### Wizard
 
