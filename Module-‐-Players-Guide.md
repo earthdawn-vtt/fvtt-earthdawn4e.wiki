@@ -519,17 +519,17 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Step Through Shadow [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 
 #### Circle 7
-* Aspect of the Casual Murderer
-* Astral Beacon
-* Bone Pudding
-* Constrict Heart
-* Foul Vapors
-* Restrain Entity
+* Aspect of the Casual Murderer [#3000](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3000)
+* Astral Beacon [#3003](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3003)
+* Bone Pudding ✅ 
+* Constrict Heart [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#2987](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2987), [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Foul Vapors [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#3004](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3004)
+* Restrain Entity --> create an effect and find an icon for it. its mostly roleplaying though.
 
 #### Circle 8
-* Aspect of the Astral Savant
-* Horror Call
-* Netherblade
+* Aspect of the Astral Savant [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Horror Call [#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Netherblade [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#3006](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3006)
 * Shadow Tether
 * Spirit Portal
 * Wither Away
