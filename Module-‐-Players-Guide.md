@@ -511,12 +511,12 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Wither Limb [#2993](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2993)
 
 #### Circle 6
-* Astral Maw
-* Bone Shatter
-* Debilitating Gloom
-* Friendly Darkness
-* Recovery
-* Step Through Shadow
+* Astral Maw [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#2998](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2998)
+* Bone Shatter [#2999](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2999)
+* Debilitating Gloom [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
+* Friendly Darkness [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2667](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2667), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Recovery ✅ 
+* Step Through Shadow [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 
 #### Circle 7
 * Aspect of the Casual Murderer
