@@ -537,17 +537,19 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 ### Wizard
 
 #### Circle 1
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
+* Astral Sense [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) ,[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Bedazzling Display of Logic [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
+* Catseyes [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
+* Divine Aura ✅ 
+* Flame Flash [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#2471](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2471)
+* Iron Hand ✅ 
+* Mage Armor ✅ 
+* Mind Dagger ✅ 
+* Quicken Pace ✅ 
+* Speed Reading [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) ,[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
+* Wall Walker [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
+
+#### Circle 2
 * 
 *
 * 
