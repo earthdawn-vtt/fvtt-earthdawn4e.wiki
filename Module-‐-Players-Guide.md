@@ -587,20 +587,20 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Loan Spell [#3013](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3013)
 * Rampage [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Razor Orb [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
-* Sleep
+* Sleep ✅ 
 
 #### Circle 7
-* Call
-* Confusing Weave
-* Dislodge Spell
-* Hypervelocity
-* Mystic Net
-* Spellstore
+* Call ✅ 
+* Confusing Weave [#3014](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3014)
+* Dislodge Spell [#3015](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3015)
+* Hypervelocity ✅ 
+* Mystic Net [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Spellstore [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981), [#3016](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3016)
 
 #### Circle 8
-* Astral Catastrophe
-* Catch Spell [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
-* Compression Bubble
-* Karma Cancel
-* Spell Cage
-* Spell Snatcher
+* Astral Catastrophe [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996)
+* Catch Spell [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#3017](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3017)
+* Compression Bubble [#3018](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3018)
+* Karma Cancel [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#3019](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3019)
+* Spell Cage [#3020](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3020)
+* Spell Snatcher [#3021](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3021)
