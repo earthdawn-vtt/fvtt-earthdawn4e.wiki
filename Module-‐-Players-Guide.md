@@ -550,65 +550,57 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Wall Walker [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
 
 #### Circle 2
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-*
-* 
-* 
+* Astral Shield ✅ 
+* Baseline Subtraction [#3008](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3008)
+* Crushing Will ✅ 
+* Dodge Boost [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
+* Rope Ladder ✅ 
+* Seeking Sight ✅ 
+
+#### Circle 3
+* Astral Targeting [#2883](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2883), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Aura Strike ✅ 
+* Combat Fury ✅ 
+* Identify Magic ✅ 
+* Levitate ✅ 
+* Wizard Mark ✅ 
+
+#### Circle 4
+* Ball of String
+* Binding Threads
+* Evolved Consciousness
+* Juggler's Touch
+* Lighten Load
+* Wizard's Cloak
+
+#### Circle 5
+* Flight
+* Giant Size
+* Mystic Shock
+* Sever Talent
+* Slow
+* Weapon Back
+
+#### Circle 6
+* Displace Self
+* Energy Shield
+* Loan Spell
+* Rampage
+* Razor Orb
+* Sleep
+
+#### Circle 7
+* Call
+* Confusing Weave
+* Dislodge Spell
+* Hypervelocity
+* Mystic Net
+* Spellstore
+
+#### Circle 8
+* Astral Catastrophe
+* Catch Spell
+* Compression Bubble
+* Karma Cancel
+* Spell Cage
+* Spell Snatcher
