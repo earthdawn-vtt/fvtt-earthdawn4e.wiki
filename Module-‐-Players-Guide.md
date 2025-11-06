@@ -566,20 +566,20 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Wizard Mark ✅ 
 
 #### Circle 4
-* Ball of String
-* Binding Threads
-* Evolved Consciousness
-* Juggler's Touch
-* Lighten Load
-* Wizard's Cloak
+* Ball of String ✅ 
+* Binding Threads [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Evolved Consciousness [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
+* Juggler's Touch [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880),
+* Lighten Load ✅ 
+* Wizard's Cloak [#3009](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3009)
 
 #### Circle 5
-* Flight
-* Giant Size
-* Mystic Shock
-* Sever Talent
-* Slow
-* Weapon Back
+* Flight [#3010](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3010)
+* Giant Size [#2883](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2883)
+* Mystic Shock ✅ 
+* Sever Talent [#3011](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3011)
+* Slow [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
+* Weapon Back [#3012](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3012)
 
 #### Circle 6
 * Displace Self
