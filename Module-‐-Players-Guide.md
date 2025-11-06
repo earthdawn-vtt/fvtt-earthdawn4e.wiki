@@ -582,11 +582,11 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Weapon Back [#3012](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3012)
 
 #### Circle 6
-* Displace Self
-* Energy Shield
-* Loan Spell
-* Rampage
-* Razor Orb
+* Displace Self [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Energy Shield [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
+* Loan Spell [#3013](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3013)
+* Rampage [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Razor Orb [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Sleep
 
 #### Circle 7
@@ -599,7 +599,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 
 #### Circle 8
 * Astral Catastrophe
-* Catch Spell
+* Catch Spell [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 * Compression Bubble
 * Karma Cancel
 * Spell Cage
