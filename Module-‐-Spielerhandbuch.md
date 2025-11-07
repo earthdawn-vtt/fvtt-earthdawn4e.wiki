@@ -39,12 +39,12 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 #### Offene Punkte
 
-* Ablenken
-* Abrichten
-* Abwehrkreis
-* Akrobatische Verteidigung
-* Andere Inspiriren
-* Arkanes Gefasel
+* Ablenken ✔️ (missing features see english module)
+* Abrichten ✔️ (missing features see english module)
+* Abwehrkreis ✔️ (missing features see english module)
+* Akrobatische Verteidigung ✔️ (missing features see english module)
+* Andere Inspirieren ✔️ (missing features see english module)
+* Arkanes Gefasel ✔️ (missing features see english module)
 * Artefaktgeschichte
 * Astrale Interferenz
 * Astralsicht
