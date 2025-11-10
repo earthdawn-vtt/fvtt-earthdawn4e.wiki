@@ -45,21 +45,22 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Akrobatische Verteidigung ✔️ (missing features see english module)
 * Andere Inspirieren ✔️ (missing features see english module)
 * Arkanes Gefasel ✔️ (missing features see english module)
-* Artefaktgeschichte
-* Astrale Interferenz
-* Astralsicht
-* Aufmerksamkeit
-* Bannmarkierung
-* Beeindrucken
-* Beweisanalyse
-* Beschwören ()
-* Beschwören (Elementargeister)
-* Beschwören (VerbündetenGeister)
-* Blutige Krallen
-* Blattschuss
-* Bleibender Eindruck
-* Brandpfeil
-* Büchergedächtnis
+* Artefaktgeschichte ❗ Spielleiterhandbuch link (missing features see english module)
+* Astrale Interferenz ✔️ (missing features see english module)
+* Astralsicht ✔️ (missing features see english module)
+* Ätherhaut ✔️ (missing features see english module)
+* Aufmerksamkeit ❗ Spielleiterhandbuch link
+* Bannmarkierung ✔️ (missing features see english module)
+* Beeindrucken ✔️ (missing features see english module)
+* Beweisanalyse ✔️ (missing features see english module)
+* Beschwören () ✔️ (missing features see english module)
+* Beschwören (Elementargeister) ✔️ (missing features see english module)
+* Beschwören (VerbündetenGeister) ✔️ (missing features see english module)
+* Blutige Krallen ✔️ (missing features see english module)
+* Blattschuss ✔️ (missing features see english module)
+* Bleibender Eindruck ✔️ (missing features see english module)
+* Brandpfeil ✔️ (missing features see english module)
+* Büchergedächtnis ✔️ (missing features see english module)
 * Diplomatie
 * Doppelter Sturmangriff
 * Eiserne Konstitution
