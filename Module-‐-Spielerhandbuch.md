@@ -61,44 +61,44 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Bleibender Eindruck ✔️ (missing features see english module)
 * Brandpfeil ✔️ (missing features see english module)
 * Büchergedächtnis ✔️ (missing features see english module)
-* Diplomatie
-* Doppelter Sturmangriff
-* Eiserne Konstitution
-* Eiserner Wille
-* Eleganter Abgang
-* Elementarbann
-* Elementarsprachen
-* Empathische Wahrnehmung
-* Entwaffnen
-* Erster Eindruck
-* Erdhaut
-* Erweiterte Matrix
-* Etikette
-* Faden Halten
-* Fadenweben ()
-* Fadenweben (Diebweben)
-* Fadenweben (Elementarismus)
-* Fadenweben (Fadenschmieden)
-* Fadenweben (Geisterbeschwörung)
-* Fadenweben (Geschichtenweben)
-* Fadenweben (Himmelsweben)
-* Fadenweben (Kriegsweben)
-* Fadenweben (Kundschafterweben)
-* Fadenweben (Luftweben)
-* Fadenweben (Magie)
-* Fadenweben (Pfeilweben)
-* Fadenweben (Reiterweben)
-* Fadenweben (Tierweben)
-* Fadenweben (Waffenweben)
-* Fallen Entschärfen
-* Feilschen
-* Feuerblut
-* Flinke Hand
-* Fluch unterdrücken
-* Forschen
-* Fremdsprachen
-* Führung
-* Furchterregender Sturmangriff
+* Diplomatie ❗ Spielleiterhandbuch link
+* Doppelter Sturmangriff ✔️ (missing features see english module)
+* Eiserne Konstitution ✔️ (missing features see english module)
+* Eiserner Wille ✔️ (missing features see english module)
+* Eleganter Abgang ✔️ (missing features see english module)
+* Elementarbann ✔️ (missing features see english module)
+* Elementarsprachen ✔️ (missing features see english module)
+* Empathische Wahrnehmung ✔️ (missing features see english module)
+* Entwaffnen ✔️ (missing features see english module)
+* Erster Eindruck ❗ Spielleiterhandbuch link
+* Erdhaut ✔️ (missing features see english module)
+* Erweiterte Matrix ✔️ (missing features see english module)
+* Etikette ✔️ (missing features see english module)
+* Faden Halten ✔️ (missing features see english module)
+* Fadenweben () ✔️ (missing features see english module)
+* Fadenweben (Diebweben) ✔️ (missing features see english module)
+* Fadenweben (Elementarismus) ✔️ (missing features see english module)
+* Fadenweben (Fadenschmieden) ✔️ (missing features see english module)
+* Fadenweben (Geisterbeschwörung) ✔️ (missing features see english module)
+* Fadenweben (Geschichtenweben) ✔️ (missing features see english module)
+* Fadenweben (Himmelsweben) ✔️ (missing features see english module)
+* Fadenweben (Kriegsweben) ✔️ (missing features see english module)
+* Fadenweben (Kundschafterweben) ✔️ (missing features see english module)
+* Fadenweben (Luftweben) ✔️ (missing features see english module)
+* Fadenweben (Magie) ✔️ (missing features see english module)
+* Fadenweben (Pfeilweben) ✔️ (missing features see english module)
+* Fadenweben (Reiterweben) ✔️ (missing features see english module)
+* Fadenweben (Tierweben) ✔️ (missing features see english module)
+* Fadenweben (Waffenweben) ✔️ (missing features see english module)
+* Fallen Entschärfen ✔️ (missing features see english module)
+* Feilschen ✔️ (missing features see english module)
+* Feuerblut ✔️ (missing features see english module)
+* Flinke Hand ✔️ (missing features see english module)
+* Fluch unterdrücken ✔️ (missing features see english module)
+* Forschen ✔️ (missing features see english module)
+* Fremdsprachen ✔️ (missing features see english module)
+* Führung ✔️ (missing features see english module)
+* Furchterregender Sturmangriff ✔️ (missing features see english module)
 * Gefahrensinn
 * Gefühlsmelodie
 * Gegenstand Verbergen
