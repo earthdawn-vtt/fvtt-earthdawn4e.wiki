@@ -210,4 +210,4 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zweiter Schuss ✔️
 * Zweitwaffe ✔️
 
-skills weiter bei hieb asuweichen
+Fertigkeiten entsprechend dem Players guide umgestezt. (ED-ID bei Knowledge skills aktuell noch skill-knowledge ohne weiter spezifiziert zu sein.)
