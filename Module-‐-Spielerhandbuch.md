@@ -209,3 +209,5 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zweiter Angriff ✔️
 * Zweiter Schuss ✔️
 * Zweitwaffe ✔️
+
+skills weiter bei hieb asuweichen
