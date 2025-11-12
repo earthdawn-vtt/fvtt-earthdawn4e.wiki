@@ -175,38 +175,37 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Stimmen Imitieren ✔️
 * Struktur Verstehen ✔️
 * Sturmangriff ✔️
-* Taktik
-* Taschendiebstahl
-* Tieranalyse
-* Tiere Bändigen
-* Tierfreundschaft
-* Tiergefährten Rufen
-* Tiergefährten Verbessern
-* Tierische Sinne
-* Tiersprache
-* Tigersprung
-* Totstellen
-* Überraschungsschlag
-* Überraschen
-* Unempfindlichkeit (Tiergefährte)
-* Unterhalten
-* Untrüglicher Blick
-* Verbannen
-* Verängstigen
-* Verspotten
-* Vielseitigkeit
-* Waffe Schmieden
-* Waffenloser Kampf
-* Wasserfallschlag
-* Weitschuss
-* Weitsprung
-* Wildnisüberleben
-* Willensstärke
-* Windkissen
-* Wispern
-* Wortgeplänkel
-* Wurfwaffen
-* Zweiter Angriff
-* Zweiter Schuss
-* Zweitwaffe
-* Ätherhaut
+* Taktik ✔️
+* Taschendiebstahl ✔️
+* Tieranalyse ✔️
+* Tiere Bändigen ✔️
+* Tierfreundschaft ❗ Spielleiterhandbuch link
+* Tiergefährten Rufen ✔️
+* Tiergefährten Verbessern ✔️
+* Tierische Sinne ❗ Spielleiterhandbuch link
+* Tiersprache ❗ Spielleiterhandbuch link
+* Tigersprung ✔️
+* Totstellen ✔️
+* Überraschungsschlag ✔️
+* Überraschen ✔️
+* Unempfindlichkeit (Tiergefährte) ✔️
+* Unterhalten ✔️
+* Untrüglicher Blick ✔️
+* Verbannen ✔️
+* Verängstigen ✔️
+* Verspotten ✔️
+* Vielseitigkeit ✔️
+* Waffe Schmieden ✔️
+* Waffenloser Kampf ✔️
+* Wasserfallschlag ✔️
+* Weitschuss ✔️
+* Weitsprung ✔️
+* Wildnisüberleben ✔️
+* Willensstärke ✔️
+* Windkissen ❗ Spielleiterhandbuch link
+* Wispern ✔️
+* Wortgeplänkel ✔️
+* Wurfwaffen ✔️
+* Zweiter Angriff ✔️
+* Zweiter Schuss ✔️
+* Zweitwaffe ✔️
