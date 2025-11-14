@@ -23,92 +23,92 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 ### Talente
 
-* Adlerauge
-* Ansporn
-* Astralangriff
-* Astrale Domäne
-* Astraltasche
-* Aurarüstung
-* Bardenstimme
-* Beherrschung der elemente
-* Beschwörungskreis
-* Blind schiessen
-* Blut des todesmeers
-* Blutiger einblick
-* Brennende Kraft
-* Dauerfeuer
-* Donnernde entschlossenheit
-* Durchbohrender angriff
-* Dämonen entgegentreten
-* Echolot
-* Eidetisches gedächtnis
-* Eisiger schlag
-* Elementarwandeln
-* Entwaffnendes lächeln
-* Fesselnde visionen
-* Fleisch schmieden
-* Fliessende bewegung
-* Fluchtplan
-* Gedanken verbergen
-* Gedächtnis durchdringen
-* Geistessonde
-* Geistwandeln
-* Gepanzerte matrix
-* Summenmatrix
-* Gespleisstes gewebe
-* Gestalt des bluthundes
-* Gift
-* Glyphe der entflechtung
-* Glyphe der neuabstimmung
-* Glyphe der spiegelung
-* Glyphe des schutzes
-* Herausforderung der besten
-* Heulen
-* Koordinierter angriff
-* Kritischer treffer
-* Lebendige waffe
-* Lied der ablenkung
-* Lied der schlachten
-* Löwenmut
-* Matrixsicht
-* Mehrfacher schlag
-* Mehrfacher sturmangriff
-* Perfekte konzentration
-* Pflanzensprache
-* Projektil beeinflussen
-* Rankenrüstung
-* Schlagfertige erwiderung
-* Schmerzen widerstehen
-* Schnappschuss
-* Schneidende worte
-* Schockbehandlung
-* Seele des jenseits
-* Seelenschutz
-* Steinhaut
-* Sturmschild
-* Talentdiebstahl
-* Tiere führen
-* Traumdieb
-* Täuschende klinge
-* Tödlicher schlag
-* Unaufhaltsame erholung
-* Unmögliches versteck
-* Untergraben
-* Unverzagte tapferkeit
-* Verteidigungshaltung
-* Vitaler schutz
-* Vom donner gerührt
-* Waffenbruch
-* Wahrheit durch lügen
-* Weltenpuls
-* WettstrengthStepeit des willens
-* Wie eine streunende katze
-* Zauberreichweite
-* Zauberstruktur
-* Zielerfassung
-* Zweite chance
-* chamäleon
-* struktur beeinflussen
-* zweiter zauber
-* Ätherwaffe
-* Üble wunde
+* Adlerauge ✔️ 
+* Ansporn ✔️ 
+* Astralangriff ✔️ 
+* Astrale Domäne ✔️ 
+* Astraltasche ✔️ 
+* Aurarüstung ✔️ 
+* Bardenstimme ✔️
+* Beherrschung der elemente ✔️
+* Beschwörungskreis ✔️
+* Blind schiessen ✔️
+* Blut des todesmeers ✔️
+* Blutiger einblick ✔️
+* Brennende Kraft ✔️
+* Dauerfeuer ✔️
+* Donnernde entschlossenheit ✔️
+* Durchbohrender angriff ✔️
+* Dämonen entgegentreten ✔️
+* Echolot ✔️
+* Eidetisches gedächtnis ✔️
+* Eisiger schlag ✔️
+* Elementarwandeln ✔️
+* Entwaffnendes lächeln ✔️
+* Fesselnde visionen ✔️
+* Fleisch schmieden ✔️
+* Fliessende bewegung ✔️
+* Fluchtplan ✔️
+* Gedanken verbergen ✔️
+* Gedächtnis durchdringen ✔️
+* Geistessonde ✔️
+* Geistwandeln ✔️
+* Gepanzerte matrix ✔️
+* Summenmatrix ✔️
+* Gespleisstes gewebe ✔️
+* Gestalt des bluthundes ✔️
+* Gift ✔️
+* Glyphe der entflechtung ✔️
+* Glyphe der neuabstimmung  ✔️
+* Glyphe der spiegelung ✔️
+* Glyphe des schutzes ✔️
+* Herausforderung der besten ✔️
+* Heulen ✔️
+* Koordinierter angriff ✔️
+* Kritischer treffer ✔️
+* Lebendige waffe ✔️
+* Lied der ablenkung ✔️
+* Lied der schlachten ✔️
+* Löwenmut ✔️
+* Matrixsicht ✔️
+* Mehrfacher schlag ✔️
+* Mehrfacher sturmangriff ✔️
+* Perfekte konzentration ✔️
+* Pflanzensprache ✔️
+* Projektil beeinflussen ✔️
+* Rankenrüstung ✔️
+* Schlagfertige erwiderung ✔️
+* Schmerzen widerstehen ✔️
+* Schnappschuss ✔️
+* Schneidende worte ✔️
+* Schockbehandlung ✔️
+* Seele des jenseits ✔️
+* Seelenschutz ✔️
+* Steinhaut ✔️
+* Sturmschild ✔️
+* Talentdiebstahl ✔️
+* Tiere führen ✔️
+* Traumdieb ✔️
+* Täuschende klinge ✔️
+* Tödlicher schlag ✔️
+* Unaufhaltsame erholung ✔️
+* Unmögliches versteck ✔️
+* Untergraben ✔️
+* Unverzagte tapferkeit ✔️
+* Verteidigungshaltung ✔️
+* Vitaler schutz ✔️
+* Vom donner gerührt ✔️
+* Waffenbruch ✔️
+* Wahrheit durch lügen ✔️
+* Weltenpuls ✔️
+* WettstrengthStepeit des willens ✔️
+* Wie eine streunende katze ✔️
+* Zauberreichweite ✔️
+* Zauberstruktur ✔️
+* Zielerfassung ✔️
+* Zweite chance ✔️
+* chamäleon ✔️
+* struktur beeinflussen ✔️
+* zweiter zauber ✔️
+* Ätherwaffe ✔️
+* Üble wunde ✔️
