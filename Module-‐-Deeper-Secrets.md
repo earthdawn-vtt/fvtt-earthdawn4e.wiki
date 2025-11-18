@@ -11,3 +11,136 @@ This module contains:
 * All new spell knacks form Deeper Secrets
 
 Current version is V13.0.0
+
+## Changes with V13.1.0
+
+The module now supports the new system ed4e. The old system will not get any further support.
+
+## Spells
+
+### Illusionist
+
+#### Circle 1
+* Bellow of the Thundras 
+* Light Show [#3083](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3083)
+* Pauper’s Purse
+* Phantom Astral Spear
+* Phantom Crow Tear [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
+* Rope Guide
+* Warning Signal [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#3082](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3082)
+
+#### Circle 2 
+* And Their Money
+* Billowing Cloak [#3084](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3084)
+* Chicanery
+* Impossible Knot
+* Phantom Liquid Arrow
+* Remove Shadow
+* Tailor
+
+#### Circle 3
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
