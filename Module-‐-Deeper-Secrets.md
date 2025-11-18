@@ -32,30 +32,35 @@ The module now supports the new system ed4e. The old system will not get any fur
 #### Circle 2 
 * And Their Money
 * Billowing Cloak [#3084](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3084)
-* Chicanery
+* Chicanery [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Impossible Knot
 * Phantom Liquid Arrow
 * Remove Shadow
 * Tailor
 
 #### Circle 3
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Conceal Tracks ✅ 
+* False Floor
+* Hidden Weapons
+* Papers Please ✅ 
+* Time Flies
+
+#### Circle 4
+* Blazing Fists of Rage
+* Drunken Stagger
+* False Enchantment ✅ 
+* Friend or Foe [#3088](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3088)
+* Puppet Show
+* Secret Door ✅ 
+
+#### Circle 5
+* Clothing Gone [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
+* Disguise Metal
+* Enter and Exit ✅
+* Flesh Eater
+* Memory Blank
+* Metal Scream
+
 * 
 * 
 * 
