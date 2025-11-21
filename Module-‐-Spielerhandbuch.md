@@ -210,4 +210,13 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zweiter Schuss ✔️
 * Zweitwaffe ✔️
 
-Fertigkeiten entsprechend dem Players guide umgestezt. (ED-ID bei Knowledge skills aktuell noch skill-knowledge ohne weiter spezifiziert zu sein.)
+Fertigkeiten entsprechend dem Players guide umgesetzt. (ED-ID bei Knowledge skills aktuell noch skill-knowledge ohne weiter spezifiziert zu sein.)
+
+## Zauber
+
+Zauber entsprechend dem Players guide umgesetzt.
+
+* Elementaristen Zauber ✔️
+* Geisterbeschwörer Zauber
+* Illusionisten Zauber
+* Magier Zauber
