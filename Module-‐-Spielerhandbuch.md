@@ -217,6 +217,9 @@ Fertigkeiten entsprechend dem Players guide umgesetzt. (ED-ID bei Knowledge skil
 Zauber entsprechend dem Players guide umgesetzt.
 
 * Elementaristen Zauber ✔️
-* Geisterbeschwörer Zauber
-* Illusionisten Zauber
-* Magier Zauber
+* Geisterbeschwörer Zauber ✔️
+* Illusionisten Zauber ✔️
+* Magier Zauber ✔️
+
+## Disziplinen und Sonderfertigkeiten ✔️
+
