@@ -112,3 +112,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Witty Repartee [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
 * World Pulse [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
+## Powers
+### Attacks
+* 
+* 
+
+### Powers
