@@ -15,3 +15,12 @@ This module contains:
 * All new thread items form Mystic Paths
 
 Current version is V13.0.0
+
+## Powers
+### Attacks
+* 
+* 
+
+### Powers
+* Aid Ally ❌  special
+* 
