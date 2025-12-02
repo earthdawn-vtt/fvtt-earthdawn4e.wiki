@@ -10,25 +10,27 @@ This module contains:
 Current version is V13.0.0
 
 ## Powers
+### Attacks
+* (attack) 
+* Bite
+* Claws
+* Trample
+* Unarmed
+* Acid Breath ❌ add Range to powers
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+### Powers
+* Acid Armor ✅ 
+* Adaptability ❌ add it to ini prompt 
+* Affinity for Nethermancers ❌ special
 * 
 * 
 * 
