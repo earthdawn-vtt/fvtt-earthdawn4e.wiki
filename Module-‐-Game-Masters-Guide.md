@@ -31,9 +31,9 @@ Current version is V13.0.0
 * Acid Armor ✅ 
 * Adaptability [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232)
 * Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
-* Aid Summoner [#3239](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3239); [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240), [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232)
-
-* 
+* Aid Summoner [#3239](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3239); [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240), [#3202](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3202)
+* Ambush [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Animate Dead [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * 
 * 
 * 
