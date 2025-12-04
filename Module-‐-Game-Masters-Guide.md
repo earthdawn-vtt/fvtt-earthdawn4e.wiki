@@ -29,11 +29,21 @@ Current version is V13.0.0
 
 ### Powers
 * Acid Armor ✅ 
-* Adaptability [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232)
+* Adaptability [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
 * Aid Summoner [#3239](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3239); [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240), [#3202](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3202)
-* Ambush [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
-* Animate Dead [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Ambush [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Animate Dead [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Aquatic ✅ 
+* Armored Scales [#3243](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3243); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Astral Camouflage [#3245](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3245); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Astral portal [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Astral Projection [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Aura of Awe [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3247](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3247)
+* Awareness (see talent)
+* Battle Shout (see talent)
+* Beast of Burdon [#3249](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3249)
+* Blinding Glare ✅ 
 * 
 * 
 * 
@@ -48,6 +58,15 @@ Current version is V13.0.0
 * 
 * 
 * 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* Enhanced Sense - Astral Sight [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
 * 
 * 
 * 
