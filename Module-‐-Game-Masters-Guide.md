@@ -16,7 +16,7 @@ Current version is V13.0.0
 * Claws
 * Trample
 * Unarmed
-* Acid Breath ❌ add Range to powers
+* Acid Breath [#3202](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3202)
 * 
 * 
 * 
@@ -29,9 +29,10 @@ Current version is V13.0.0
 
 ### Powers
 * Acid Armor ✅ 
-* Adaptability ❌ add it to ini prompt 
-* Affinity for Nethermancers ❌ special
-* 
+* Adaptability [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232)
+* Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
+* Aid Summoner [#3239](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3239); [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240), [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232)
+
 * 
 * 
 * 
