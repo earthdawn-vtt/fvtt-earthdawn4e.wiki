@@ -28,6 +28,7 @@ Current version is V13.0.0
 * 
 
 ### Powers
+* Absolute Awareness [#3255](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3255)
 * Acid Armor ✅ 
 * Adaptability [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233); [#3234](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3234); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
@@ -44,7 +45,7 @@ Current version is V13.0.0
 * Battle Shout (see talent)
 * Beast of Burdon [#3249](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3249)
 * Blinding Glare ✅ 
-* 
+* Blood Rage [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
 * 
 * 
 * 
