@@ -16,7 +16,7 @@ Current version is V13.0.0
 * Claws
 * Trample
 * Unarmed
-* Acid Breath [#3202](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3202)
+* Acid Breath [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * 
 * 
 * 
@@ -29,7 +29,7 @@ Current version is V13.0.0
 
 ### Powers
 * Acid Armor ✅ 
-* Adaptability [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Adaptability [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233); [#3234](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3234); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
 * Aid Summoner [#3239](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3239); [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240), [#3202](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3202)
 * Ambush [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
