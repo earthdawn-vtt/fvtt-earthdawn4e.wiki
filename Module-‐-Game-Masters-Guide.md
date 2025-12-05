@@ -46,9 +46,9 @@ Current version is V13.0.0
 * Beast of Burdon [#3249](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3249)
 * Blinding Glare ✅ 
 * Blood Rage [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
-* 
-* 
-* 
+* Blood Veins [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* Bone Shaping ✅ rest roleplaying
+* Burning Aura [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914); [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915); [#2916](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2916)
 * 
 * 
 * 
