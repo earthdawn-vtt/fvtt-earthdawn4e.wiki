@@ -33,7 +33,7 @@ Current version is V13.0.0
 * Adaptability [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233); [#3234](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3234); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Affinity for Nethermancers [#3237](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3237)
 * Aid Summoner [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233), [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
-* Ambush [#3232](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3232); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Ambush [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233); [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
 * Animate Dead [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Aquatic ✅ 
 * Armored Scales [#3243](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3243); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
@@ -49,17 +49,17 @@ Current version is V13.0.0
 * Blood Veins [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
 * Bone Shaping ✅ rest roleplaying
 * Burning Aura [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914); [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915); [#2916](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2916)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Burrow trap [#2563](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2563)
+* Calm Others [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Cause Plague [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Charge [#2883](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2883)
+* Chilling Touch ✅ 
+* color change [#3263](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3263); [#3262](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3262)
+* Commit suicide (careful rpg)
+* Confusion [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242), [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246), [#3240](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3240); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Constrict [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* Corpse Control [#3264](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3264)
+* Cornered Frenzy (frenzy of the Brithan) [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
 * 
 * 
 * 
