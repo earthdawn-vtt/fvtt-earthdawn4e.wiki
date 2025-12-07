@@ -60,6 +60,30 @@ Current version is V13.0.0
 * Constrict [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
 * Corpse Control [#3264](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3264)
 * Cornered Frenzy (frenzy of the Brithan) [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
+* Corpse Venom ✅ 
+* Corrupt Compromise [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3266](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3266); [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268)
+* Corrupt Karma [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3267](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3267)
+* Corrupt Reality [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Crackling Armor [#3270](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3270)
+* Crushing Blow [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
+* Curse [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3271)
+* Cursed Luck [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3272](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3272)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
