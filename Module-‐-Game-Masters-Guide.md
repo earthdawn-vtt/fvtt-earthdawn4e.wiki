@@ -68,7 +68,7 @@ Current version is V13.0.0
 * Crushing Blow [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
 * Curse [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3271)
 * Cursed Luck [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3272](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3272)
-* 
+* Damage Shift [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3273](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3273)
 * 
 * 
 * 
