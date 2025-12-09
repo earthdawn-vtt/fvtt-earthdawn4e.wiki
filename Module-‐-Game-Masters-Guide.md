@@ -69,24 +69,25 @@ Current version is V13.0.0
 * Curse [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3271)
 * Cursed Luck [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3272](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3272)
 * Damage Shift [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3273](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3273)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Dash ✅ 
+* Death Curse ✅ 
+* Death Spikes [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Degeneration ✅ roleplay
+* Destroy Armor [#3279](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3279)
+* Destroy Weapon [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3280](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3280); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
+* Detect poison ✅ super situational
+* Detect True Element [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
+* Disease [#1999](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1999)
+* Dispel Magic [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Displace ✅ 
+* Displace Twin ✅ 
+* Disrupt Fate [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268)
+* Disrupt Magic [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Dive ✅ 
+* Dominate Beast (see talent)
+* Dragons Breath [#3284](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3284)
+* Dragonsight (see Astral Sight Talent)
+* Dragonspeech (see summon talent)
 * 
 * 
 * 
