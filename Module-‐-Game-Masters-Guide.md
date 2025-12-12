@@ -105,17 +105,17 @@ Current version is V13.0.0
 * Enrage Element [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914); [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915); [#2916](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2916)
 * Enraging Scent [#3293](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3293); [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * Entrancement [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* False Form [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294)
+* Fear [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760)
+* Find [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Fire Breath [#3295](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3295)
+* Flay Armor [#3296](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3296)
+* Forge Construct [#3297](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3297)
+* Forge Trap [#3298](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3298)
+* Freezing Aura [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Blood Frenzy [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
+* Frenzy [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
+* Frost Web
 * 
 * 
 * 
