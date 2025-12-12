@@ -88,17 +88,23 @@ Current version is V13.0.0
 * Dragons Breath [#3284](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3284)
 * Dragonsight (see Astral Sight Talent)
 * Dragonspeech (see summon talent)
-* 
-* 
-* 
-* 
+* Earth Movement ✅ 
+* Elemental Aura [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914); [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915); [#2916](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2916)
+* Empathic Sense ✅ (as talent)
+* Empathy Net [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268)
+* Enhance Summoner [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213); [#3292](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3292)
 * Enhanced Sense - Astral Sight [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
-* 
-* 
-* 
-* 
-* 
-* 
+* Enhanced Sense [Hearing] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Other] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Sight] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Sight]: Heat Sight [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Sight]: Low Light Vision [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Smell] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Taste] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enhanced Sense [Touch] [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679); [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Enrage Element [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914); [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915); [#2916](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2916)
+* Enraging Scent [#3293](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3293); [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* Entrancement [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * 
 * 
 * 
