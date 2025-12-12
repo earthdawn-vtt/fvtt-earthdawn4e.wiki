@@ -17,15 +17,6 @@ Current version is V13.0.0
 * Trample
 * Unarmed
 * Acid Breath [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
 
 ### Powers
 * Absolute Awareness [#3255](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3255)
@@ -115,8 +106,8 @@ Current version is V13.0.0
 * Freezing Aura [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * Blood Frenzy [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
 * Frenzy [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
-* Frost Web
-* 
+* Frost Web [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785); [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
+* Fury [#3299](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3299)
 * 
 * 
 * 
