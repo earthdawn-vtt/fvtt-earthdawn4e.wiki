@@ -108,24 +108,24 @@ Current version is V13.0.0
 * Frenzy [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
 * Frost Web [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785); [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
 * Fury [#3299](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3299)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Gain Surprise [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294); [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
+* Great Leap ✅ 
+* Grim Visage ✅ 
+* Hard Bargain [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Hardened Armor [#3243](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3243); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Harvest Energy [#3306](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3306)
+* Haunting Nightmares [#3307](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3307)
+* Healing rain (see fireblood talent)
+* Horror Mark (will be its own big thing)
+* Horror Thread  (will be its own big thing)
+* Howling Challenge [#3308](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3308)
+* Ice Shackles [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Illusory World [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294)
+* Immune to Cold [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* Immune to Disease [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
+* Immune to Electricity [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* Immune to Fear [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
+* Immune to Fire [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
 * 
 * 
 * 
