@@ -156,9 +156,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spirit Mount ❗ (GM Guide needs to be activated for adding the mount)
 * Spirit Talk ✅ 
 * Spot Armor Flaw [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2626](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2626), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
-* Sprint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
+* Sprint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
 * Standard Matrix ✅ 
-* stealthy Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564),[#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
+* stealthy Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
 * Steely Stare [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * Steel Thought [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
 * Stopping Aim [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2546](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2546)
@@ -169,7 +169,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Surprise Strike [#2633](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2633)
 * Swift Kick ✅ [#2634](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2634)
 * Tactics [#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635)
-* Taunt [#1871](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1871), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628)
+* Taunt [#1871](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1871), [#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
 * Temper Flesh [#2636](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2636), [#2547](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2547), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Tenacious Weave [#2637](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2637)
 * Thought Link ✅ 
