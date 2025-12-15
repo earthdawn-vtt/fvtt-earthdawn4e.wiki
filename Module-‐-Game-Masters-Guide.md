@@ -139,13 +139,13 @@ Current version is V13.0.0
 * lightning [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * lightning Strike ✅ 
 * Lion Heart (see talent)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Magic Drain [#3326](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3326)
+* Manifest ✅ 
+* Manifestation Restriction (Earth) ✅ 
+* Manifestation Restriction (Fire) ✅ 
+* Manifestation Restriction (Water) ✅ 
+* Manifestation Restriction (Wood) ✅ 
+* Manipulate Element [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * 
 * 
 * 
