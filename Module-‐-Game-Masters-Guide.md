@@ -126,11 +126,124 @@ Current version is V13.0.0
 * Immune to Electricity [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
 * Immune to Fear [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
 * Immune to Fire [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
-* ... ich bin schon bei 
+* Insubstantial [#3317](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3317)
+* Invisibility [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
+* Iron Web [#3318](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3318)
+* Karma Boost [#3319](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3319)
+* Karma Cancel [#3320](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3320)
+* Karma Drain [#3321](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3321)
+* Killing Glare [#3323](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3323)
+* Lair Sense ✅ 
+* Larvae [#3324](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3324)
+* Lifesight (see talent)
+* lightning [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* lightning Strike ✅ 
+* Lion Heart (see talent)
 * 
 * 
 * 
-* lion heart... mist
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
