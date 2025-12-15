@@ -146,7 +146,7 @@ Current version is V13.0.0
 * Manifestation Restriction (Water) ✅ 
 * Manifestation Restriction (Wood) ✅ 
 * Manipulate Element [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
-* 
+* 141 noch übrig...
 * 
 * 
 * 
