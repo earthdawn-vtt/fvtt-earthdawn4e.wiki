@@ -126,11 +126,11 @@ Current version is V13.0.0
 * Immune to Electricity [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
 * Immune to Fear [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
 * Immune to Fire [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* ... ich bin schon bei 
 * 
 * 
 * 
-* 
-* 
+* lion heart... mist
 * 
 * 
 * 
