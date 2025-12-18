@@ -121,11 +121,11 @@ Current version is V13.0.0
 * Howling Challenge [#3308](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3308)
 * Ice Shackles [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * Illusory World [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294)
-* Immune to Cold [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
-* Immune to Disease [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
-* Immune to Electricity [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
-* Immune to Fear [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
-* Immune to Fire [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* Immune to Cold **no power but EAE** [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* Immune to Disease **no power but EAE** [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
+* Immune to Electricity **no power but EAE** [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
+* Immune to Fear **no power but EAE** [#3314](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3314)
+* Immune to Fire **no power but EAE** [#3310](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3310); [#3311](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3311); [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312)
 * Insubstantial [#3317](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3317)
 * Invisibility [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Iron Web [#3318](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3318)
@@ -151,22 +151,22 @@ Current version is V13.0.0
 * Paralyzing Breath [#3328](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3328)
 * Pheromones ✅ 
 * Poison special... its a whole requirement with a lot of features behind it [#3331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3331)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Precise Strike [#3355](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3355)
+* Pumpkin Prison [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Quills [#3356](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3356)
+* Rage [#3357](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3357)
+* Regeneration (see fireblood talent); [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268)
+* Remove Element ✅ 
+* Resist <Element> **no power but EAE** [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
+* Resist Pain **no power but EAE** [#3362](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3362)
+* repair Trap ✅ 
+* Semi-Aquatic
+* Share knowledge ✅ 
+* Skin shift [#3363](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3363)
+* Slip from View [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294); [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
+* Sonic Shriek [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Soothe [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* 71 items noch
 * 
 * 
 * 
