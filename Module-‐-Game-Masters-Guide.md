@@ -204,11 +204,11 @@ Current version is V13.0.0
 * Wood Spear ✅ 
 
 ### Maneuver
-* 
-* 
-* 
-* 
-* 
+* Armor Cutter [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
+* Back Attack [#3386](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3386)
+* Bite and Hold [#3387](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3387)
+* Block the Stream ✅ 
+* Burrow [#3201](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3201)
 * 
 * 
 * 
