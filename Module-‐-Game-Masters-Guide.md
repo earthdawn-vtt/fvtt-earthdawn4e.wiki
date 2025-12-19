@@ -166,27 +166,28 @@ Current version is V13.0.0
 * Slip from View [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294); [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569)
 * Sonic Shriek [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * Soothe [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
-* 71 items noch
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Spear [#3364](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3364)
+* Spectral Dance [#3365](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3365)
+* Spikes [#3366](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3366); [#3331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3331)
+* Spit Venom [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Spray Irritant [#3331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3331); [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
+* stealthy Stride (see talent)
+* Sticky Body [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
+* Sticky Spit [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
+* Storm Call [#3367](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3367)
+* Storm Spear [#3364](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3364)
+* Suppress Magic [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203); [#3368](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3368)
+* Suppress Mark ✅ 
+* Surprise Strike [#3369](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3369)
+* Swimming ✅ 
+* Switch Form [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* swooping attack ✅ 
+* Taunt ✅ 
+* Teamwork ✅ 
+* Temperature [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203), [#3213](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3213)
+* Terror [#3371](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3371); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Thought Mirror [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294)
+* Thoughts of Despair ✅ 
 * 
 * 
 * 
