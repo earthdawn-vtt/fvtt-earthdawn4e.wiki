@@ -31,6 +31,7 @@ Current version is V13.0.0
 * Astral Camouflage [#3245](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3245); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Astral portal [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
 * Astral Projection [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
+* Astral Tracking (see tracking)
 * Aura of Awe [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246); [#3247](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3247)
 * Awareness (see talent)
 * Battle Shout (see talent)
@@ -188,19 +189,21 @@ Current version is V13.0.0
 * Terror [#3371](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3371); [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * Thought Mirror [#3294](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3294)
 * Thoughts of Despair ✅ 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Tormenting Voice [#3372](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3372)
+* Tracking (see talent)
+* Transform [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
+* Twinbolts [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
+* Unnatural Life ✅ 
+* Vulnerability [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Water Movement ✅ 
+* Waterfall Slam (see talent)
+* web [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
+* web trap [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
+* Willful [#3377](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3377)
+* Wingbeat [#3378](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3378)
+* Wood Spear ✅ 
+
+### Maneuver
 * 
 * 
 * 
