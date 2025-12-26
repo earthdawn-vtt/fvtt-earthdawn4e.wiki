@@ -209,6 +209,119 @@ Current version is V13.0.0
 * Bite and Hold [#3387](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3387)
 * Block the Stream ✅ 
 * Burrow [#3201](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3201)
+* Cat Fight (Opponent)
+* Chain Lightning
+* Cleanse the Taint (Opponent)
+* Clip the Wing (Opponent)
+* Coil
+* Crack the Shell (Opponent)
+* Cursed Taunt
+* Death Roll
+* Defang (Opponent)
+* Desensitize (Opponent)
+* Devour
+* Disembowel (Opponent)
+* Dizzying Cry (sonic Shriek)
+* Drain Stopper (Opponent)
+* Earth-Shattering Headache
+* Engulf
+* Enrage (Opponent)
+* Eye Gouge
+* Fire Fight (Opponent, Steel Thought)
+* Flay Flesh
+* Frostbite
+* Furious Focus (Opponent)
+* Go for the Eyes (Opponent)
+* Goring Charge
+* Grab and Bite
+* Grave Danger
+* Grounding Strike (Opponent)
+* Hamstring
+* Horn Sweep
+* Induce Seizures
+* Jagged Tail
+* Killer Moves
+* Knockout
+* Maggot Assault
+* Misdirect (Opponent, Close Combat)
+* Momentum Killer
+* No-Stick Stricke
+* Opening
+* Overrun
+* Overwhelm
+* Painful Extraction
+* Plague Bearer
+* Poison Stinger
+* Pounce
+* Power Dive
+* Precise Strike
+* Provoke
+* Pry Loose
+* Pull the Stinger
+* Pushover 
+* Return the Favor
+* Rising Morale
+* Sever Tentacle
+* Shadow Stake 
+* Shatter
+* Shocking Touch
+* Skull Folding
+* Slipscream
+* Slowpoke
+* Soft Underbelly
+* Spectral Empathy
+* Squeeze the Life
+* Step into my parlor
+* Stifle
+* Tail Sweep
+* Tangle
+* Terrifying Power
+* Thorax Strike (Opponent)
+* Too. Many. Heads. (Opponent)
+* Twisted Metal
+* Wing Buffet (Creature)
+* You Won’t Be Needing That (Opponent)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
