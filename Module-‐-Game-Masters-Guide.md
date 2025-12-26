@@ -204,25 +204,26 @@ Current version is V13.0.0
 * Wood Spear ✅ 
 
 ### Maneuver
+base for all maneuvers are the following Requirements [#3382](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3382); [#3199](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3199)
 * Armor Cutter [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Back Attack [#3386](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3386)
 * Bite and Hold [#3387](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3387)
 * Block the Stream ✅ 
 * Burrow [#3201](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3201)
-* Cat Fight (Opponent)
-* Chain Lightning
-* Cleanse the Taint (Opponent)
-* Clip the Wing (Opponent)
-* Coil
-* Crack the Shell (Opponent)
-* Cursed Taunt
-* Death Roll
-* Defang (Opponent)
-* Desensitize (Opponent)
-* Devour
-* Disembowel (Opponent)
-* Dizzying Cry (sonic Shriek)
-* Drain Stopper (Opponent)
+* Cat Fight (Opponent) ✅ 
+* Chain Lightning [#3390](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3390)
+* Cleanse the Taint (Opponent) ✅ 
+* Clip the Wing (Opponent) [#3391](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3391)
+* Coil (removed its the same as grab and bite)
+* Crack the Shell (Opponent) [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
+* Cursed Taunt [#3393](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3393)
+* Death Roll [#3394](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3394)
+* Defang (Opponent) [#3395](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3395)
+* Desensitize (Opponent) clarification needed 🚫 
+* Devour [#3396](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3396)
+* Disembowel (Opponent) ✅ 
+* Dizzying Cry (sonic Shriek) [#3391](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3391)
+* Drain Stopper (Opponent) ✅ 
 * Earth-Shattering Headache
 * Engulf
 * Enrage (Opponent)
