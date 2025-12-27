@@ -224,8 +224,8 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Disembowel (Opponent) ✅ 
 * Dizzying Cry (sonic Shriek) [#3391](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3391)
 * Drain Stopper (Opponent) ✅ 
-* Earth-Shattering Headache
-* Engulf
+* Earth-Shattering Headache ✅ 
+* Engulf [#3399](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3399); [#3400](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3400); [#3401](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3401)
 * Enrage (Opponent)
 * Eye Gouge
 * Fire Fight (Opponent, Steel Thought)
