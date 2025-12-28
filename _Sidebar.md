@@ -10,6 +10,7 @@
     - [Elfennationen](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Elfennationen)
     - [Travar - Stadt der Händler](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Travar-Stadt-der-H%C3%A4ndler)
     - [Legenden von Earthdawn 1](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legenden-von-Earthdawn-1)
+    - legneden von barsaive 1
     - [Kaers](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Kaers)
     - [Tanz mit der Schlange](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Tanz-mit-der-Schlange)
     - [Geißel des Himmels](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Gei%C3%9Fel-des-Himmels)
