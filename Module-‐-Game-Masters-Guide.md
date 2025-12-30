@@ -226,17 +226,17 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Drain Stopper (Opponent) ✅ 
 * Earth-Shattering Headache ✅ 
 * Engulf [#3399](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3399); [#3400](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3400); [#3401](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3401); [#3402](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3402)
-* Enrage (Opponent)
-* Eye Gouge
-* Fire Fight (Opponent, Steel Thought)
-* Flay Flesh
-* Frostbite
-* Furious Focus (Opponent)
-* Go for the Eyes (Opponent)
-* Goring Charge
-* Grab and Bite
-* Grave Danger
-* Grounding Strike (Opponent)
+* Enrage (Opponent) ✅
+* Eye Gouge [#3408](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3408)
+* Fire Fight (Opponent, Steel Thought) ✅
+* Flay Flesh [#3409](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3409)
+* Frostbite [#3410](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3410)
+* Furious Focus (Opponent) ✅ 
+* Go for the Eyes (Opponent) ✅ 
+* Goring Charge ✅ 
+* Grab and Bite [#3414](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3414)
+* Grave Danger [#3415](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3415)
+* Grounding Strike (Opponent) [#3416](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3416)
 * Hamstring
 * Horn Sweep
 * Induce Seizures
