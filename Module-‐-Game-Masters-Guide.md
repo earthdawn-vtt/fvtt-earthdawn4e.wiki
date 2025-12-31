@@ -237,19 +237,19 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Grab and Bite [#3414](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3414)
 * Grave Danger [#3415](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3415)
 * Grounding Strike (Opponent) [#3416](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3416)
-* Hamstring
-* Horn Sweep
-* Induce Seizures
-* Jagged Tail
-* Killer Moves
-* Knockout
-* Maggot Assault
-* Misdirect (Opponent, Close Combat)
-* Momentum Killer
-* No-Stick Stricke
-* Opening
-* Overrun
-* Overwhelm
+* Hamstring ✅ 
+* Horn Sweep [#3417](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3417)
+* Induce Seizures [#2575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2575)
+* Jagged Tail [#3421](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3421)
+* Killer Moves ✅ 
+* Knockout [#3422](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3422)
+* Maggot Assault ✅
+* Misdirect (Opponent, Close Combat) ✅
+* Momentum Killer [#3423](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3423)
+* No-Stick Stricke ✅ 
+* Opening [#3424](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3424)
+* Overrun [#2746](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2746)
+* Overwhelm ✅ 
 * Painful Extraction
 * Plague Bearer
 * Poison Stinger
