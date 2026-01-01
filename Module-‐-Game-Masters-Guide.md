@@ -250,38 +250,39 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Opening [#3424](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3424)
 * Overrun [#2746](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2746)
 * Overwhelm ✅ 
-* Painful Extraction
-* Plague Bearer
-* Poison Stinger
-* Pounce
-* Power Dive
-* Precise Strike
-* Provoke
-* Pry Loose
-* Pull the Stinger
-* Pushover 
-* Return the Favor
-* Rising Morale
-* Sever Tentacle
-* Shadow Stake 
-* Shatter
-* Shocking Touch
-* Skull Folding
-* Slipscream
-* Slowpoke
-* Soft Underbelly
-* Spectral Empathy
-* Squeeze the Life
-* Step into my parlor
-* Stifle
-* Tail Sweep
-* Tangle
-* Terrifying Power
-* Thorax Strike (Opponent)
-* Too. Many. Heads. (Opponent)
-* Twisted Metal
-* Wing Buffet (Creature)
-* You Won’t Be Needing That (Opponent)
+* Painful Extraction [#3425](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3425)
+* Plague Bearer ✅ 
+* Poison Stinger ✅ 
+* Pounce [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Power Dive [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Precise Strike ✅ 
+* Provoke ✅ 
+* Pry Loose ✅ 
+* Pull the Stinger ✅ 
+* Pushover [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Return the Favor [#3426](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3426)
+* Rising Morale [#3427](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3427)
+* Sever Tentacle ✅ 
+* Shadow Stake [#3428](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3428)
+* Shatter [#3429](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3429)
+* Shocking Touch [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
+* Skull Folding [#2539](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2539)
+* Slipscream ✅
+* Slowpoke [#3430](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3430)
+* Soft Underbelly [#3431](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3431)
+* Spectral Empathy ✅ 
+* Step into my parlor [#3432](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3432)
+* Stifle ✅ 
+* Tail Sweep [#3417](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3417)
+* Tangle ✅ 
+* Terrifying Power ✅
+* Thorax Strike (Opponent) ✅
+* Too. Many. Heads. (Opponent) [#2681](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2681)
+* Twisted Metal ✅
+* Wing Buffet (Creature) [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* You Won’t Be Needing That (Opponent) ✅
+
+
 * 
 * 
 * 
