@@ -282,11 +282,10 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Wing Buffet (Creature) [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * You Won’t Be Needing That (Opponent) ✅
 
-
-* 
-* 
-* 
-* 
+### Actors
+Note down only those where something is needed
+* Basilisk (immune to knockdown) 
+* weiter bei Bear
 * 
 * 
 * 
