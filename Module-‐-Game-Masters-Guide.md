@@ -158,6 +158,7 @@ Current version is V13.0.0
 * Rage [#3357](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3357)
 * Regeneration (see fireblood talent); [#3268](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3268)
 * Remove Element ✅ 
+* Resistance **no power but EAE** [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist <Element> **no power but EAE** [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Pain **no power but EAE** [#3362](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3362)
 * repair Trap ✅ 
