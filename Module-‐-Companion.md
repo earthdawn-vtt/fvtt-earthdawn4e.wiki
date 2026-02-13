@@ -137,8 +137,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Take the Hit [#3490](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3490)
 * Arcane Curses ✅ 
 * Jinx ✅ 
-* 
-* 
+* Push Against the Horror ✅ 
+* Mobile Interference ✅
 * 
 * 
 * 
