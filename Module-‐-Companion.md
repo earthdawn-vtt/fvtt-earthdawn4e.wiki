@@ -112,6 +112,52 @@ In general all Talents are created and ready to use. If there is a link associat
 * Witty Repartee [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
 * World Pulse [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
+## Skills
+* Aggressive Maneuver [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539) @IconMissing
+* Feint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#3485](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3485) @IconMissing 
+* Intimidating Bellow @IconMissing
+* weiter bei Patient Maneuver
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 ## Powers
 ### Attacks
 * 
