@@ -121,6 +121,88 @@ In general all Talents are created and ready to use. If there is a link associat
 * Setup @IconMissing
 * Swing Attack [#3487](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3487) 
 
+## Knacks (restrictions and further requirements have to be done for all knacks)
+* Acrobatic Recovery ✅ 
+* Acrobatic Strike [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Control the Tempo [#3488](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3488)
+* Deny Terrain [#3489](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3489)
+* Air Legs ✅ 
+* Pilot Boat ✅ 
+* Sailing ✅ 
+* Heal Animal Companion [#3490](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3490)
+* Animal Handling ✅ 
+* Anticipate Movement ✅ 
+* Anticipate Spell [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585), [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Foresee Aggression [#3488](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3488) - same function as from Control Tempo
+* Take the Hit [#3490](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3490)
+* Arcane Curses ✅ 
+* Jinx ✅ 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
 ## Powers
 ### Attacks
 * 
