@@ -116,47 +116,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Aggressive Maneuver [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539) @IconMissing
 * Feint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#3485](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3485) @IconMissing 
 * Intimidating Bellow @IconMissing
-* weiter bei Patient Maneuver
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Patient Maneuver [#3486](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3486) 
+* Resist Pain (see talent)
+* Setup @IconMissing
+* Swing Attack [#3487](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3487) 
 
 ## Powers
 ### Attacks
