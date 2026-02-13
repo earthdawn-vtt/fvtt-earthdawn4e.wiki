@@ -2,7 +2,6 @@ The Companion module is based on the book with the same name released by  [Fasa 
 
 This module contains:
 * The content of the Book in a Journal distributed onto several pages
-* All disciplines up to circle 15.
 * All talents from the Companion
 * All skills from the Companion
 * All equipment from the Companion
