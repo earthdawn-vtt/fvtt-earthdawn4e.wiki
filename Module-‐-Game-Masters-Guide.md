@@ -284,60 +284,15 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * You Won’t Be Needing That (Opponent) ✅
 
 ### Actors
-Note down only those where something is needed
-* Basilisk (immune to knockdown) 
-* weiter bei Bear
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* several actors are immune to knockdown, this is currently set to a step 99 but has to be enhanced
+
+### Thread items
+* All thread item effects have to be assigned to the ranks after adding them to the world/actor (this will be addressed in Foundry V14)
+* Band of the Elements [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)
+* Bracers of Aras Rank 5 [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679) 
+* Bracers of Obsidiman Strength ✅ 
+* Conspicuous Smuggler Rank 1 [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274) 
+* Elemental Long Spear Rank 5 --> Write Macro for extra damage
 * 
 * 
 * 
