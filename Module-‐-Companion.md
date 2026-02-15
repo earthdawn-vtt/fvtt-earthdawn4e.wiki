@@ -138,9 +138,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Jinx ✅ 
 * Push Against the Horror ✅ 
 * Mobile Interference ✅
-* 
-* 
-* 
+* Arrow Cutting [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
+* Redirect Attack [#3493](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3493)
+* Roll with the Punches [#3494](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3494)
+* Beast Summons ✅ 
+* Empathic Command [#3497](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3497)
+* Call Any Missile [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
 * 
 * 
 * 
