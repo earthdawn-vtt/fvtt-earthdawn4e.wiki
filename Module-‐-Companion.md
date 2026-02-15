@@ -153,12 +153,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Empathic Command [#3497](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3497)
 * Call Any Missile [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
 * Overrun [#2557](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2557)
-* 
-* 
-* 
-* 
-* 
-* 
+* Claw Tool [#3498](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3498)
+* Savage Limbs ✅ 
+* Wrecking Claws [#3498](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3498)
+* Spider Climb ✅ 
+* Swinging Move ✅ 
+* Halt Disease (see Cold Purify Talent, its basically the same but with another DN)
 * 
 * 
 * 
