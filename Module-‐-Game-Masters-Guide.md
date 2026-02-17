@@ -293,13 +293,13 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Bracers of Obsidiman Strength ✅ 
 * Conspicuous Smuggler Rank 1 [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274) 
 * Elemental Long Spear Rank 5 --> Write Macro for extra damage
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Espagra Saddle [#3506](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3506)
+* Faerie Mail ✅ 
+* Fastoon’s Very Impressive Staff [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)
+* Feral Bracers [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)
+* Frost Pouch [#3507](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3507)
+* Kranguk’s Interjection [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)[#3086](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3086), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Lightning-Bolt Earring [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274), [#3502](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3502)
 * 
 * 
 * 
