@@ -302,7 +302,7 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Lightning-Bolt Earring [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274), [#3502](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3502)
 * Metal Inquisitor [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)[#3086], [#3502](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3502)
 * Mirror ✅ 
-* 
+* Naga-Scale Brooch --> interaction effects
 * 
 * 
 * 
