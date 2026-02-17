@@ -301,7 +301,7 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Kranguk’s Interjection [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274), [#3086](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3086), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Lightning-Bolt Earring [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274), [#3502](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3502)
 * Metal Inquisitor [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)[#3086], [#3502](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3502)
-* 
+* Mirror ✅ 
 * 
 * 
 * 
