@@ -304,11 +304,11 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Mirror ✅ 
 * Naga-Scale Brooch --> interaction effects
 * Nioku's Bow [#3091](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3091); Rank 7 resistance [#3253](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3253)
-* 
-* 
-* 
-* 
-* 
+* Oratory Necklace
+* Orichalcum Shield ✅ 
+* Poison Ivy
+* Purifier --> bonus against subtype horror
+* Rapier of Wits  [#3510](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3510)
 * 
 * 
 * 
