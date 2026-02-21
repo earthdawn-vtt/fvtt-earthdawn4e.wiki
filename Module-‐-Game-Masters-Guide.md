@@ -309,14 +309,14 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Poison Ivy
 * Purifier --> bonus against subtype horror
 * Rapier of Wits  [#3510](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3510)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Savage Hides
+* Seven League Striders --> Ability Bonus
+* Silvered Shield --> Ability Bonus
+* Smoke --> attack bonus with this weapon
+* Spell matrix object ✅ 
+* Spell Sword --> bonus explicitly to the spell in this matrix (new); attack bonus with this weapon
+* Spike bomb --> Barriers 
+* Talisman Statue --> ability bonus, bonus on karma step for spellcasting rolltypes
 * 
 * 
 * 
