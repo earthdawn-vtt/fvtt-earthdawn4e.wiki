@@ -317,7 +317,44 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Spell Sword --> bonus explicitly to the spell in this matrix (new); attack bonus with this weapon
 * Spike bomb --> Barriers 
 * Talisman Statue --> ability bonus, bonus on karma step for spellcasting rolltypes
+* Thorn Bow  --> attack bonus with this weapon; special ability, bonus damage, Special
+* Thorn Man Spear --> attack bonus with this weapon, usage may cause strain
+* Thread Axe ✅
+* Thread crystal Ringlet ✅ 
+* Thread Sword --> attack bonus with this weapon
 * 
 * 
 * 
 * 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
