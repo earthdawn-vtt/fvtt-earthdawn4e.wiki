@@ -175,31 +175,31 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral Survey
 * Cold Case
 * Grand Entrance
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Efficient Armor Forging
+* Rapid Armor Forging
+* Efficient Weapon Forging
+* Rapid Weapon Forging
+* Pounce
+* Vault Opponent
+* Evaluate
+* Psychometry
+* Touching the Past
+* Shackle Shrug
+* Extend Range
+* Setup
+* Patient Maneuver
+* Hamstring
+* Feint
+* Aggressive Maneuver
+* Tail Weapon
+* Swing Attack
+* Overpower
+* Mind Blade
+* Improvised Weapon
+* Improved Improvised Weapon
+* Harrying Attack
+* Give Ground
+* Deflect Blow
 * 
 * 
 * 
