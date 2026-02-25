@@ -159,22 +159,22 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spider Climb ✅ 
 * Swinging Move ✅ 
 * Halt Disease (see Cold Purify Talent, its basically the same but with another DN)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Getting to Know You 🚧 
+* Detect Poison 🚧 
+* Detect Weapon 🚧 
+* Assess Intentions 🚧 
+* Poisoned Influence 🚧 
+* I'll Take That 🚧
+* Ideal Appearance 🚧
+* Tame Animal 🚧
+* Accompaniment 🚧
+* Telling the Tale 🚧
+* Augment Ally’s Form
+* Mold Ally’s Form
+* Sculpt Ally’s Form
+* Astral Survey
+* Cold Case
+* Grand Entrance
 * 
 * 
 * 
