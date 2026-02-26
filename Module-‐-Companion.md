@@ -200,6 +200,50 @@ In general all Talents are created and ready to use. If there is a link associat
 * Harrying Attack
 * Give Ground
 * Deflect Blow
+* Flare
+* Point-Blank Shot
+* Wind Bow
+* Precise Shot
+* Mapmaking
+* Read River
+* Improvise Pattern
+* Streetwise
+* Make Concession
+* Claw Riposte
+* Shield Drive
+* Forgery
+* Acid Splash
+* Arcane Accuracy
+* Arcane Edge
+* Astral Strain
+* Astral Ward
+* Bleed
+* Befuddle
+* Burst of Speed
+* Courage
+* Deflection
+* Doubt
+* Fluster
+* Fortify Armor
+* Fortify Pattern
+* Grasping Vines
+* Pattern Stress
+* Soothe Venom
+* Sprain
+* Stutter
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
