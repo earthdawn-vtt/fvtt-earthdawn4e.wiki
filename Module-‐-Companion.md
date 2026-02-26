@@ -231,12 +231,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Soothe Venom
 * Sprain
 * Stutter
-* 
-* 
-* 
-* 
-* 
-* 
+* astral Stealth
+* Subtle Casting
+* Traceless Stride
+* Absorb Spell
+* Dirty Fighting
+* Opening
 * 
 * 
 * 
