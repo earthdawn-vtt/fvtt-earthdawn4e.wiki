@@ -1,0 +1,269 @@
+The Companion module is based on the book with the same name released by  [Fasa Games](https://shop.fasagames.com/index.php?main_page=index&cPath=1_102_167).
+
+This module contains:
+* The content of the Book in a Journal distributed onto several pages
+* All talents from the Companion
+* All skills from the Companion
+* All equipment from the Companion
+* All thread items from the Companion
+* All knacks from the Companion
+* Masks ready to be dropped onto a creature actor.
+* All Creatures and Horror from the Companion
+* All necessary powers
+
+Current version is V13.0.0
+
+## Changes with V13.1.0
+
+The module now supports the new system ed4e. The old system will not get any further support.
+
+## Talents
+
+In general all Talents are created and ready to use. If there is a link associated to a talent, this means there are still some features in the backlog to improve the usability.
+
+* Alley Cat Approach [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Animal Leadership ✅ 
+* Armored Matrix ✅ 
+* Astral Domain [#2670](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2670)
+* Astral Pocket [#706](https://github.com/patrickmohrmann/earthdawn4eV2/issues/706), [#2671](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2671)
+* Aura Armor [#2672](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2672), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Bardic Voice ❗ GM guide attitude [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Beguiling Blade [#2673](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2673), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
+* Blind Fire ✅ 
+* Blood Insight ✅ (mostly roleplaying)
+* Blood of Death's Sea [#2598](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2598)
+* Bloodhound Form [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2628](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2628), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Burning Vigor [#2674](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2674)
+* Casting Pattern [#2675](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2675),[#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Chameleon [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Champion Challenge [#2676](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2676)
+* Chilling Strike [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Concentrated Assault [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Concise Casting [#2680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2680)
+* Confront Horror [#2681](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2681)
+* Contest of Wills [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Critical Hit [#2682](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2682)
+* Cutting Words [#2683](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2683)
+* Defensive Posture [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Disarming Smile [#2684](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2684)
+* Dream Thief [#2685](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2685)
+* Eagle Eye [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Echolocation [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Effect Pattern [#2686](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2686)
+* Eidetic Memory [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Elemental Mastery [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Elemental Walk [#2687](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2687)
+* Enthralling Visions [#2688](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2688)
+* Escape Plan [#2689](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2689)
+* Ethereal Weapon [#2690](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2690)
+* Fluid Movement [#2691](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2691)
+* Forge Flesh ✅ 
+* Glyph of Attunement [#2692](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2692)
+* Glyph of Reversal [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
+* Glyph of Shielding [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
+* Glyph of Unweaving [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Goring Attack [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Howl ✅ 
+* Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Influence Missile [#2695](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2695)
+* Infuse Memory [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2696](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2696)
+* Lion Spirit [#2697](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2697)
+* Living Weapon [#2698](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2698)
+* Matrix Sight [#2699](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2699)
+* Memory Probe ✅ 
+* Missile Lock [#2700](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2700)
+* Multi-Charge [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Multi-Shot [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Multi-Strike [#2701](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2701)
+* Nethersoul [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2572](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2572)
+* Netherwalk [#2702](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2702)
+* Perfect Focus [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2703](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2703)
+* Plant Talk❗GM guide attitude
+* Rally [#2705](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2705)
+* Range Pattern [#2706](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2706)
+* Relentless Recovery [#2707](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2707)
+* Resist Pain [#2708](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2708)
+* Safe Thought [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Second Chance [#2709](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2709)
+* Shared Matrix ✅ 
+* Shock Treatment ✅ 
+* Snapshot [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
+* Snatch Talent [#2710](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2710)
+* Song of Battle [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Song of Deflection [#2711](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2711)
+* Soul Aegis [#2712](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2712)
+* Spirit Strike [#2713](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2713), [#2624](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2624)
+* Spliced Weave [#2714](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2714)
+* Stone Skin [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679),[#2715](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2715)
+* Storm Shield [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Summoning Circle [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Thunderous Resolve [#2716](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2716)
+* Thunderstruck [#2717](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2717)
+* Truth Through Lies ✅ 
+* Undermine ✅ 
+* Unflinching Fortitude [#2718](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2718)
+* Venom [#1999](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1999) ❗GM guide poison
+* Vicious Wound [#2719](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2719), [#2627](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2627)
+* Vine Armor [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Vital Strike [#2720](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2720), [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Vital Ward [#2721](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2721), [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Weapon Breaker [#2722](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2722)
+* Witty Repartee [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
+* World Pulse [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+
+## Skills
+* Aggressive Maneuver [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539) @IconMissing
+* Feint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#3485](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3485) @IconMissing 
+* Intimidating Bellow @IconMissing
+* Patient Maneuver [#3486](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3486) 
+* Resist Pain (see talent)
+* Setup @IconMissing
+* Swing Attack [#3487](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3487) 
+
+## Knacks (restrictions and further requirements have to be done for all knacks)
+* Acrobatic Recovery ✅ 
+* Acrobatic Strike [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
+* Control the Tempo [#3488](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3488)
+* Deny Terrain [#3489](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3489)
+* Air Legs ✅ 
+* Pilot Boat ✅ 
+* Sailing ✅ 
+* Heal Animal Companion [#3490](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3490)
+* Animal Handling ✅ 
+* Anticipate Movement ✅ 
+* Anticipate Spell [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#1585](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1585), [#2549](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2549)
+* Foresee Aggression [#3488](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3488) - same function as from Control Tempo
+* Take the Hit [#3490](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3490)
+* Arcane Curses ✅ 
+* Jinx ✅ 
+* Push Against the Horror ✅ 
+* Mobile Interference ✅
+* Arrow Cutting [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
+* Redirect Attack [#3493](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3493)
+* Roll with the Punches [#3494](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3494)
+* Lip Reading ✅ 
+* Intimidating Bellow (see Bellowing Shout)
+* Defiant Shout ???
+* Destructive Shout ????
+* Photographic Memory ✅ 
+* Remember Conversation ✅ 
+* One Eye Open ???
+* Other Sense ✅ 
+* Beast Summons ✅ 
+* Empathic Command [#3497](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3497)
+* Call Any Missile [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
+* Overrun [#2557](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2557)
+* Claw Tool [#3498](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3498)
+* Savage Limbs ✅ 
+* Wrecking Claws [#3498](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3498)
+* Spider Climb ✅ 
+* Swinging Move ✅ 
+* Halt Disease (see Cold Purify Talent, its basically the same but with another DN)
+* Getting to Know You 🚧 
+* Detect Poison 🚧 
+* Detect Weapon 🚧 
+* Assess Intentions 🚧 
+* Poisoned Influence 🚧 
+* I'll Take That 🚧
+* Ideal Appearance 🚧
+* Tame Animal 🚧
+* Accompaniment 🚧
+* Telling the Tale 🚧
+* Augment Ally’s Form
+* Mold Ally’s Form
+* Sculpt Ally’s Form
+* Astral Survey
+* Cold Case
+* Grand Entrance
+* Efficient Armor Forging
+* Rapid Armor Forging
+* Efficient Weapon Forging
+* Rapid Weapon Forging
+* Pounce
+* Vault Opponent
+* Evaluate
+* Psychometry
+* Touching the Past
+* Shackle Shrug
+* Extend Range
+* Setup
+* Patient Maneuver
+* Hamstring
+* Feint
+* Aggressive Maneuver
+* Tail Weapon
+* Swing Attack
+* Overpower
+* Mind Blade
+* Improvised Weapon
+* Improved Improvised Weapon
+* Harrying Attack
+* Give Ground
+* Deflect Blow
+* Flare
+* Point-Blank Shot
+* Wind Bow
+* Precise Shot
+* Mapmaking
+* Read River
+* Improvise Pattern
+* Streetwise
+* Make Concession
+* Claw Riposte
+* Shield Drive
+* Forgery
+* Acid Splash
+* Arcane Accuracy
+* Arcane Edge
+* Astral Strain
+* Astral Ward
+* Bleed
+* Befuddle
+* Burst of Speed
+* Courage
+* Deflection
+* Doubt
+* Fluster
+* Fortify Armor
+* Fortify Pattern
+* Grasping Vines
+* Pattern Stress
+* Soothe Venom
+* Sprain
+* Stutter
+* astral Stealth
+* Subtle Casting
+* Traceless Stride
+* Absorb Spell
+* Dirty Fighting
+* Opening
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+## Powers
+### Attacks
+* 
+* 
+
+### Powers
+* 
+* 
+* 
+* Battle Bellow (see talent)
