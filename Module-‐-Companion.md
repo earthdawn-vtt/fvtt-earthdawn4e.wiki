@@ -237,24 +237,23 @@ In general all Talents are created and ready to use. If there is a link associat
 * Absorb Spell
 * Dirty Fighting
 * Opening
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Detect Spirit
+* Detect True Element
+* Ghost Master Ritual
+* Harvest True Element
+* Strength of Bronze
+* Strength of Iron
+* Strength of Steel
+* Flare (throwing)
+* Point-Blank Shot (throwing)
+* Returning
+* Throw Anything
+* Body Blade
+* Eye Gouge
+* Give Ground (Unarmed Combat)
+* Glide
+* Flirting
+* Seduction 
 
 
 ## Powers
