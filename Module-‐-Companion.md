@@ -159,16 +159,16 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spider Climb ✅ 
 * Swinging Move ✅ 
 * Halt Disease (see Cold Purify Talent, its basically the same but with another DN)
-* Getting to Know You 🚧 
-* Detect Poison 🚧 
-* Detect Weapon 🚧 
-* Assess Intentions 🚧 
-* Poisoned Influence 🚧 
-* I'll Take That 🚧
-* Ideal Appearance 🚧
-* Tame Animal 🚧
-* Accompaniment 🚧
-* Telling the Tale 🚧
+* Getting to Know You [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
+* Detect Poison ✅ 
+* Detect Weapon ( see [#2560](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2560) )
+* Assess Intentions ✅ 
+* Poisoned Influence [#2565](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2565)
+* I'll Take That [#3519](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3519)
+* Ideal Appearance [#2576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2576)
+* Tame Animal [#2565](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2565)
+* Accompaniment [#3522](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3522)
+* Telling the Tale ✅ 
 * Augment Ally’s Form
 * Mold Ally’s Form
 * Sculpt Ally’s Form
