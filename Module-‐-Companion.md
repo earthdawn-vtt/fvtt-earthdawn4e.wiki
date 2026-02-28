@@ -169,7 +169,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Tame Animal [#2565](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2565)
 * Accompaniment [#3522](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3522)
 * Telling the Tale ✅ (see emotion song [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542))
-* Augment Ally’s Form
+* Bribery [#1194](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1194)
+* Augment Ally’s Form (based on Masked features)
 * Mold Ally’s Form
 * Sculpt Ally’s Form
 * Astral Survey
