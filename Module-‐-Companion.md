@@ -171,27 +171,27 @@ In general all Talents are created and ready to use. If there is a link associat
 * Telling the Tale ✅ (see emotion song [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2542))
 * Bribery [#1194](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1194)
 * Augment Ally’s Form (based on Masked features)
-* Mold Ally’s Form
-* Sculpt Ally’s Form
-* Astral Survey
-* Cold Case
-* Grand Entrance
-* Efficient Armor Forging
-* Rapid Armor Forging
-* Efficient Weapon Forging
-* Rapid Weapon Forging
-* Pounce
-* Vault Opponent
-* Evaluate
-* Psychometry
-* Touching the Past
-* Shackle Shrug
-* Extend Range
-* Setup
-* Patient Maneuver
-* Hamstring
-* Feint
-* Aggressive Maneuver
+* Mold Ally’s Form (based on Masked features)
+* Sculpt Ally’s Form (based on Masked features)
+* Astral Survey ✅ 
+* Cold Case ✅ 
+* Grand Entrance [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Efficient Armor Forging ✅ 
+* Rapid Armor Forging ✅ 
+* Efficient Weapon Forging ✅ 
+* Rapid Weapon Forging ✅ 
+* Pounce [#3531](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3531)
+* Vault Opponent [#3532](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3532)
+* Evaluate (see haggle [#2612](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2612) )
+* Psychometry ✅ 
+* Touching the Past ✅ 
+* Shackle Shrug [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
+* Extend Range [#3534](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3534)
+* Setup ✅ 
+* Patient Maneuver [#3535](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3535)
+* Hamstring ✅ 
+* Feint ✅ 
+* Aggressive Maneuver ✅ 
 * Tail Weapon
 * Swing Attack
 * Overpower
