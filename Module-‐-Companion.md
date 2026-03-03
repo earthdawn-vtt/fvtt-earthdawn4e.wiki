@@ -192,15 +192,15 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hamstring ✅ 
 * Feint ✅ 
 * Aggressive Maneuver ✅ 
-* Tail Weapon
-* Swing Attack
-* Overpower
-* Mind Blade
-* Improvised Weapon
-* Improved Improvised Weapon
-* Harrying Attack
-* Give Ground
-* Deflect Blow
+* Tail Weapon [#3542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3542)
+* Swing Attack [#3487](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3487)
+* Overpower [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Mind Blade [#3541](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3541)
+* Improvised Weapon [#3540](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3540)
+* Improved Improvised Weapon [#3540](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3540)
+* Harrying Attack [#3271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3271)
+* Give Ground [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Deflect Blow [#3537](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3537)
 * Flare
 * Point-Blank Shot
 * Wind Bow
