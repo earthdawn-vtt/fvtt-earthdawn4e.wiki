@@ -201,7 +201,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Harrying Attack [#3271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3271)
 * Give Ground [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Deflect Blow [#3537](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3537)
-* Flare
+* Flare [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Point-Blank Shot
 * Wind Bow
 * Precise Shot
@@ -245,7 +245,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Strength of Bronze
 * Strength of Iron
 * Strength of Steel
-* Flare (throwing)
+* Flare (throwing) [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Point-Blank Shot (throwing)
 * Returning
 * Throw Anything
