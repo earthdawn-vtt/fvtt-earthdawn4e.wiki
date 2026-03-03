@@ -218,7 +218,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Arcane Edge ✅ 
 * Astral Strain [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Astral Ward ✅ 
-* Bleed 
+* Bleed [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Befuddle ✅ 
 * Burst of Speed
 * Courage
