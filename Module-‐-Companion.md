@@ -140,7 +140,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Mobile Interference ✅
 * Arrow Cutting [#211](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/211)
 * Redirect Attack [#3493](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3493)
-* Roll with the Punches [#3494](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3494)
+* Roll with the Punches [#3545](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3545)
 * Lip Reading ✅ 
 * Intimidating Bellow (see Bellowing Shout)
 * Defiant Shout ???
@@ -202,22 +202,22 @@ In general all Talents are created and ready to use. If there is a link associat
 * Give Ground [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Deflect Blow [#3537](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3537)
 * Flare [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
-* Point-Blank Shot
-* Wind Bow
-* Precise Shot
-* Mapmaking
-* Read River
-* Improvise Pattern
-* Streetwise
-* Make Concession
-* Claw Riposte
-* Shield Drive
-* Forgery
-* Acid Splash
-* Arcane Accuracy
-* Arcane Edge
-* Astral Strain
-* Astral Ward
+* Point-Blank Shot [#2866](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2866)
+* Wind Bow [#3543](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3543)
+* Precise Shot ✅ 
+* Mapmaking ✅ 
+* Read River ✅ 
+* Improvise Pattern [#3544](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3544)
+* Streetwise ✅ 
+* Make Concession [#3545](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3545)
+* Claw Riposte ✅ 
+* Shield Drive [#3546](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3546)
+* Forgery [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556)
+* Acid Splash [#2962](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2962), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
+* Arcane Accuracy ✅ 
+* Arcane Edge ✅ 
+* Astral Strain [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
+* Astral Ward ✅ 
 * Bleed
 * Befuddle
 * Burst of Speed
@@ -246,7 +246,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Strength of Iron
 * Strength of Steel
 * Flare (throwing) [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
-* Point-Blank Shot (throwing)
+* Point-Blank Shot (throwing)  [#2866](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2866)
 * Returning
 * Throw Anything
 * Body Blade
