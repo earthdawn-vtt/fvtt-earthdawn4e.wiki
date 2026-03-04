@@ -220,18 +220,19 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral Ward ✅ 
 * Bleed [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Befuddle ✅ 
-* Burst of Speed
-* Courage
-* Deflection
-* Doubt
-* Fluster
-* Fortify Armor
-* Fortify Pattern
-* Grasping Vines
-* Pattern Stress
-* Soothe Venom
-* Sprain
-* Stutter
+* Burst of Speed ✅ 
+* Courage [#3233](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3233)
+* Deflection ✅ 
+* Doubt ✅ 
+* Fluster ✅ 
+* Fortify Armor ✅ 
+* Fortify Pattern ✅ 
+* Grasping Vines ✅ 
+* Pattern Stress ✅ 
+* Soothe Venom [#3361](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3361)
+* Sprain ✅ 
+* Stutter [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
+* Unsettle [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
 * astral Stealth
 * Subtle Casting
 * Traceless Stride
