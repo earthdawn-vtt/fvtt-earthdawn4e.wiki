@@ -260,9 +260,8 @@ In general all Talents are created and ready to use. If there is a link associat
 
 ## Thread Items
 * Aetrin [#1864](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1864)
-
-* 
-* 
+* Amulet of Agamon ✅ 
+* Astral Sextant [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553)
 * 
 * 
 * 
