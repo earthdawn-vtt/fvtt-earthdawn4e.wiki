@@ -239,23 +239,24 @@ In general all Talents are created and ready to use. If there is a link associat
 * Absorb Spell [#3545](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3545)
 * Dirty Fighting  ✅
 * Opening [#3424](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3424)
-* Detect Spirit
-* Detect True Element
-* Ghost Master Ritual
-* Harvest True Element
-* Strength of Bronze
-* Strength of Iron
-* Strength of Steel
+* Detect Spirit ✅ 
+* Detect True Element ✅ 
+* Ghost Master Ritual ✅ 
+* Harvest True Element ✅ 
+* Mind Armor [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
+* Strength of Bronze [#3548](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3548)
+* Strength of Iron [#3548](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3548)
+* Strength of Steel [#3548](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3548)
 * Flare (throwing) [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Point-Blank Shot (throwing)  [#2866](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2866)
-* Returning
-* Throw Anything
-* Body Blade
-* Eye Gouge
-* Give Ground (Unarmed Combat)
-* Glide
-* Flirting
-* Seduction 
+* Returning [#3549](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3549)
+* Throw Anything [#3550](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3550)
+* Body Blade ✅
+* Eye Gouge [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Give Ground (Unarmed Combat) [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Glide ✅
+* Flirting  ✅
+* Seduction  ✅
 
 
 ## Powers
