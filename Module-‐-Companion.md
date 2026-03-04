@@ -233,12 +233,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Sprain ✅ 
 * Stutter [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
 * Unsettle [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
-* astral Stealth
-* Subtle Casting
-* Traceless Stride
-* Absorb Spell
-* Dirty Fighting
-* Opening
+* astral Stealth ✅ 
+* Subtle Casting ✅
+* Traceless Stride ✅
+* Absorb Spell [#3545](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3545)
+* Dirty Fighting  ✅
+* Opening [#3424](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3424)
 * Detect Spirit
 * Detect True Element
 * Ghost Master Ritual
