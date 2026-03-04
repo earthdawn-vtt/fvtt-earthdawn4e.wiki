@@ -258,6 +258,36 @@ In general all Talents are created and ready to use. If there is a link associat
 * Flirting  ✅
 * Seduction  ✅
 
+## Thread Items
+* Aetrin [#1864](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1864)
+
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 
 ## Powers
 ### Attacks
