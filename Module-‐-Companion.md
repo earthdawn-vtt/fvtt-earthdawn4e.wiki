@@ -262,9 +262,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Aetrin [#1864](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1864)
 * Amulet of Agamon ✅ 
 * Astral Sextant [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553)
-* 
-* 
-* 
+* Bands of Fortune [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
+* Blade of Alemvor ✅ 
+* Blood sworn Lattice [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
 * 
 * 
 * 
