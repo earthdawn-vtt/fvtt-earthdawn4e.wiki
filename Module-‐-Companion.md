@@ -265,14 +265,14 @@ In general all Talents are created and ready to use. If there is a link associat
 * Bands of Fortune [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
 * Blade of Alemvor ✅ 
 * Blood sworn Lattice [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Bloody Ribbons
+* Bracers of Fire
+* Bracers of Wind
+* Crystal Bulwark
+* Crystal Spear [#2809](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2809)
+* Denna's Brooch [#2863](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2863), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Devastator Spear [#2809](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2809), [#3091](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3091), [#3563](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3563)
+* Dragon Mail [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849), [#3564](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3564)
 * 
 * 
 * 
