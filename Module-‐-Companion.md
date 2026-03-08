@@ -275,16 +275,16 @@ In general all Talents are created and ready to use. If there is a link associat
 * Dragon Mail [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849), [#3564](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3564)
 * Earthshatter Hammer [#3567](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3567)
 * Enchanter's Table [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Farliss's Dagger (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Forest Robes [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Gauntlets of Graaneel - Ebony [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Gauntlets of Graaneel - Ivory [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Harlequin Bow [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Ice Blade of Omifan [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867)[#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Kegel's Sword  [#2867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2867), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Kellimar's Armor of Rose Petals [#2576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2576)
+* Kolldar's Gloves [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3086](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3086)
+* Lightning mace  [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * 
 
 
