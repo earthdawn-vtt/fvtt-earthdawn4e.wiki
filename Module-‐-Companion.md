@@ -285,7 +285,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Kellimar's Armor of Rose Petals [#2576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2576)
 * Kolldar's Gloves [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3086](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3086)
 * Lightning mace  [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
-* Little Troll's Helm [#3572](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3572)
+*  Little Troll's Helm [#3572](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3572), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Lorm's Axe [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 
 
 ## Powers
