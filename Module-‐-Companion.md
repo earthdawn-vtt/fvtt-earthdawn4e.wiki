@@ -289,11 +289,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Lorm's Axe [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 * Neverburn [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Nightscar [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
-* Pathfinder [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271) [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
-* Rag of Victory
-* Rain Club
-* Reaper Blade
-* Sock of Granak
+* Pathfinder [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Rag of Victory [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Rain Club [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Reaper Blade [#3091](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3091)
+* Sock of Granak [#3577](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3577)
 * Soulsafe
 * Spell Cutter
 * Spider Slip
