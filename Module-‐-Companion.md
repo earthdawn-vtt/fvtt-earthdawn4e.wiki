@@ -287,6 +287,28 @@ In general all Talents are created and ready to use. If there is a link associat
 * Lightning mace  [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 *  Little Troll's Helm [#3572](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3572), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Lorm's Axe [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Neverburn [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Nightscar [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Pathfinder [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271) [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Rag of Victory
+* Rain Club
+* Reaper Blade
+* Sock of Granak
+* Soulsafe
+* Spell Cutter
+* Spider Slip
+* Staff of Vylir
+* Talismans of Dianuus - Amulet
+* Talismans of Dianuus - Dagger
+* Talismans of Dianuus - Robe
+* Thorn Sword
+* Thorn Wand
+* Three Axe
+* Tome of Memory
+* Truefang
+* Twilight Staff
+* Venna's Armor
+
 
 
 ## Powers
