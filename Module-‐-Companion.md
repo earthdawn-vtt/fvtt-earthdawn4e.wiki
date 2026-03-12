@@ -294,12 +294,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Rain Club [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Reaper Blade [#3091](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3091)
 * Sock of Granak [#3577](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3577), [#3577](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3577)
-* Soulsafe
-* Spell Cutter
-* Spider Slip
-* Staff of Vylir
-* Talismans of Dianuus - Amulet
-* Talismans of Dianuus - Dagger
+* Soulsafe [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Spell Cutter [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Spider Slip [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Staff of Vylir [#3587](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3587)
+* Talismans of Dianuus - Amulet [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Talismans of Dianuus - Dagger [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 * Talismans of Dianuus - Robe
 * Thorn Sword
 * Thorn Wand
