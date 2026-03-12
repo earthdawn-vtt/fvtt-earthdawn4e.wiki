@@ -300,9 +300,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Staff of Vylir [#3587](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3587)
 * Talismans of Dianuus - Amulet [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Talismans of Dianuus - Dagger [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
-* Talismans of Dianuus - Robe
-* Thorn Sword
-* Thorn Wand
+* Talismans of Dianuus - Robe [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Thorn Sword [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Thorn Wand [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Three Axe
 * Tome of Memory
 * Truefang
