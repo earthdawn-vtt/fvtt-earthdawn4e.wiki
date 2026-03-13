@@ -317,18 +317,19 @@ In general all Talents are created and ready to use. If there is a link associat
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
-* Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590), [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553)
+* Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590),
+[#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Bone Breaker [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553), [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Brittle [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589), [#3592](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3592)
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Crossing the Streams [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Cut Free [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Destroy Item ✅
+* Dispelling Strike [#2567](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2567)
+* Ethereal Attack [#3593](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3593)
+* Explosion! [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
+* Feel the Burn [#3594](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3594)
 * 
 * 
 * 
