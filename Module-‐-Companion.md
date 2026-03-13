@@ -332,7 +332,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Feel the Burn [#3594](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3594)
 * Flesh Rend [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553), [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Goad [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
-* 
+* Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595
 * 
 * 
 * 
