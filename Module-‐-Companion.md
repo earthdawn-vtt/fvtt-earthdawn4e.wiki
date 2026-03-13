@@ -313,11 +313,11 @@ In general all Talents are created and ready to use. If there is a link associat
 
 ## Powers
 ### Maneuver
-* 
-* 
-* 
-* 
-* 
+* Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
+* Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590)
 * 
 * 
 * 
