@@ -303,11 +303,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Talismans of Dianuus - Robe [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Thorn Sword [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Thorn Wand [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
-* Three Axe
-* Tome of Memory
-* Truefang
-* Twilight Staff
-* Venna's Armor
+* Three Axe [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Tome of Memory  [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Truefang [#3588](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3588)
+* Twilight Staff [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
+* Venna's Armor [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
 
 
 
