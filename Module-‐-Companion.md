@@ -311,17 +311,17 @@ In general all Talents are created and ready to use. If there is a link associat
 
 
 
-## Powers
-### Maneuver
+
+## Maneuver
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
-* Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590)
-* 
-* 
-* 
-* 
+* Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590), [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553)
+* Bone Breaker [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553), [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
+* Brittle [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589), [#3592](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3592)
+* Chill to the Bone ✅ 
+* Chilling Strike ✅ 
 * 
 * 
 * 
@@ -346,7 +346,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * 
 * 
 
-### Powers
+## Powers
 * 
 * 
 * 
