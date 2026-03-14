@@ -335,8 +335,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595)
 * Horrible Burns [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Hot stuff coming Through [#3596](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3596)
-* 
-* 
+* Inject Poison [#3332](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3332)
+* Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
 * 
 * 
 * 
