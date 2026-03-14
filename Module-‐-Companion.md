@@ -337,16 +337,16 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hot stuff coming Through [#3596](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3596)
 * Inject Poison [#3332](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3332)
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598
+* Setup [#3599](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3599)
+* Swallow Whole ✅ 
+* Switch [#3600](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3600)
+* Tail Frenzy [#3601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3601)
+* Too Much Effort [#3602](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3602)
+* Tree Spike
+* Vicious Bite --> same as Flesh Rend
+* Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
+* Zapped! [#3604](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3604)
 
 ## Powers
 * 
