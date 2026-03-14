@@ -349,7 +349,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Zapped! [#3604](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3604)
 
 ## Powers
-* 
-* 
+* Aquatic Nature ✅ 
+* Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
 * 
 * Battle Bellow (see talent)
