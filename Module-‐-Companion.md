@@ -421,11 +421,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Thorns
 * Threshing Bite
 * Thunderstruck
-* 
-* 
-* 
-* 
-* 
+* Tree Merge
+* Twilight Form
+* Undying
+* Water Stride
+* Zap
 * 
 * 
 * 
