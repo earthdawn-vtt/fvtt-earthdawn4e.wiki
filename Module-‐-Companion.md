@@ -351,5 +351,65 @@ In general all Talents are created and ready to use. If there is a link associat
 ## Powers
 * Aquatic Nature ✅ 
 * Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
-* 
 * Battle Bellow (see talent)
+* Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
