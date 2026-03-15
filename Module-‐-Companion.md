@@ -354,45 +354,73 @@ In general all Talents are created and ready to use. If there is a link associat
 * Battle Bellow (see talent)
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Blood of Death's Sea
+* Blood Vigor
+* Crossfire
+* Crystal Shards
+* Dash Attack
+* Dead Fall
+* Deafening Cry
+* Debilitating Cold
+* Difficult Terrain
+* Digest
+* Distract
+* Disturbing Number of Eyes and Tentacles
+* Earth Shudder
+* Easily Discouraged
+* Electrical Discharge
+* Empathic Bond
+* Fetid Flesh
+* Fingers of Wind
+* Fire Breathing
+* Fire Trail
+* Fluid Movement
+* Fog Cloud
+* Forge Construct
+* Freezing Breath
+* Freezing Winds
+* Frozen Ground
+* Go With the Flow
+* Grasping Limbs
+* Grasping Tentacles
+* Healing Vapors
+* Heat Spines
+* Heat Wave
+* Hypnosis Humming
+* Immune to Poison
+* Impossible Hide
+* Jaws of Winter
+* Limitless Empathic Sense
+* Mist Form
+* Misty Vortex
+* Multitude of Snakes
+* Nature's Fury
+* Nature's Guardian
+* Noxious Breath
+* Oral Fixation
+* Pack Tactics
+* Petrifying Gaze
+* Physical Nature
+* Poison Slick
+* Purity’s Heart
+* Razor Claws
+* Razor Hide
+* Reluctant Spirits
+* Resistant to Horrors
+* Scalding Vapor
+* Sidereal Blessing
+* Silver Figure
+* Silver Phantoms
+* Silver Shadow
+* Sinkhole
+* Slashing Bite
+* Spin Web
+* Spit Poison
+* Static Discharge
+* Tactics
+* Thorns
+* Threshing Bite
+* Thunderstruck
 * 
 * 
 * 
