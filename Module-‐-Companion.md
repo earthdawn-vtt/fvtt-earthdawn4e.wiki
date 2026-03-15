@@ -354,10 +354,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Battle Bellow (see talent)
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
-* Blood of Death's Sea
-* Blood Vigor
-* Crossfire
-* Crystal Shards
+* Blood of Death's Sea [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
+* Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
+* Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
 * Dash Attack
 * Dead Fall
 * Deafening Cry
