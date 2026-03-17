@@ -358,10 +358,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
-* Dash Attack
-* Dead Fall
-* Deafening Cry
-* Debilitating Cold
+* Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Dead Fall [#3294](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3294), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
+* Deafening Cry [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Debilitating Cold [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Difficult Terrain
 * Digest
 * Distract
@@ -426,18 +426,5 @@ In general all Talents are created and ready to use. If there is a link associat
 * Undying
 * Water Stride
 * Zap
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+
 
