@@ -362,15 +362,15 @@ In general all Talents are created and ready to use. If there is a link associat
 * Dead Fall [#3294](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3294), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
 * Deafening Cry [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Debilitating Cold [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
-* Difficult Terrain
-* Digest
-* Distract
-* Disturbing Number of Eyes and Tentacles
-* Earth Shudder
-* Easily Discouraged
-* Electrical Discharge
-* Empathic Bond
-* Fetid Flesh
+* Difficult Terrain [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
+* Digest [#3296](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3296)
+* Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
+* Disturbing Number of Eyes and Tentacles [#3360](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3360)
+* Earth Shudder [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Easily Discouraged [#3606](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3606)
+* Electrical Discharge ✅ 
+* Empathic Bond [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Fetid Flesh [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#3233](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3233)
 * Fingers of Wind
 * Fire Breathing
 * Fire Trail
