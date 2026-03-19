@@ -382,7 +382,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Go With the Flow ✅ 
 * Grasping Limbs [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
 * Grasping Tentacles [#3608](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3608)
-* Healing Vapors
+* Healing Vapors [#2597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2597), [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
 * Heat Spines
 * Heat Wave
 * Hypnosis Humming
