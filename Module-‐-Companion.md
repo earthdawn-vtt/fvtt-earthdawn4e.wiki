@@ -371,18 +371,17 @@ In general all Talents are created and ready to use. If there is a link associat
 * Electrical Discharge ✅ 
 * Empathic Bond [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Fetid Flesh [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#3233](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3233)
-* Fingers of Wind
-* Fire Breathing
-* Fire Trail
-* Fluid Movement
-* Fog Cloud
-* Forge Construct
-* Freezing Breath
-* Freezing Winds
-* Frozen Ground
-* Go With the Flow
-* Grasping Limbs
-* Grasping Tentacles
+* Fingers of Wind ✅ 
+* Fire Breathing [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
+* Fire Trail ✅ 
+* Fluid Movement [#3573](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3573), [#3574](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3574), [#3575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3575), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576),
+* Fog Cloud [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
+* Freezing Breath [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
+* Freezing Winds [#3607](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3607)
+* Frozen Ground [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
+* Go With the Flow ✅ 
+* Grasping Limbs [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
+* Grasping Tentacles [#3608](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3608)
 * Healing Vapors
 * Heat Spines
 * Heat Wave
