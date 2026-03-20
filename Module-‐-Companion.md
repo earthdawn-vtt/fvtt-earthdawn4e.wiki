@@ -395,17 +395,17 @@ In general all Talents are created and ready to use. If there is a link associat
 * Multitude of Snakes ✅
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
-* Noxious Breath [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
+* Noxious Breath 
 * Oral Fixation ✅ 
 * Pack Tactics [#3614](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3614)
-* Petrifying Gaze
-* Physical Nature
-* Poison Slick
-* Purity’s Heart
-* Razor Claws
-* Razor Hide
-* Reluctant Spirits
-* Resistant to Horrors
+* Petrifying Gaze [#3615](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3615)
+* Physical Nature ✅ 
+* Poison Slick [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Purity’s Heart [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
+* Razor Claws [#3280](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3280)
+* Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
+* Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
+* Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 * Scalding Vapor
 * Sidereal Blessing
 * Silver Figure
