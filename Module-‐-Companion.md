@@ -388,9 +388,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hypnosis Humming [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Immune to Poison [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
 * Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
-* Jaws of Winter
-* Limitless Empathic Sense
-* Mist Form
+* Jaws of Winter ✅ 
+* Limitless Empathic Sense ✅ 
+* Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
 * Misty Vortex
 * Multitude of Snakes
 * Nature's Fury
