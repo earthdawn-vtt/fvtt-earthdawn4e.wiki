@@ -423,7 +423,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Tree Merge ✅ 
 * Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
 * Undying
-* Water Stride
-* Zap
+* venomous Spit (see Spit Poison)
+* Water Stride ✅ 
+* Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
 
