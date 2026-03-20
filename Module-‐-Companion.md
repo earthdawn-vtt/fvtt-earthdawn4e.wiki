@@ -406,17 +406,17 @@ In general all Talents are created and ready to use. If there is a link associat
 * Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
 * Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
 * Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
-* Scalding Vapor
-* Sidereal Blessing
-* Silver Figure
-* Silver Phantoms
-* Silver Shadow
-* Sinkhole
-* Slashing Bite
-* Spin Web
-* Spit Poison
-* Static Discharge
-* Tactics
+* Scalding Vapor [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#3618](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3618)
+* Sidereal Blessing [#3619](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3619)
+* Silver Figure ✅ 
+* Silver Phantoms (see spell [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972))
+* Silver Shadow [#3621](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3621)
+* Sinkhole [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Slashing Bite ✅ 
+* Spin Web [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Tactics see talent ([#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635))
 * Thorns
 * Threshing Bite
 * Thunderstruck
