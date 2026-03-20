@@ -417,11 +417,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Tactics see talent ([#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635))
-* Thorns
-* Threshing Bite
-* Thunderstruck
-* Tree Merge
-* Twilight Form
+* Thorns [#3270](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3270)
+* Threshing Bite [#3622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3622)
+* Thunderstruck [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Tree Merge ✅ 
+* Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
 * Undying
 * Water Stride
 * Zap
