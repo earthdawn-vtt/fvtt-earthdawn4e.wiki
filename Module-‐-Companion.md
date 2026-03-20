@@ -383,11 +383,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Grasping Limbs [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
 * Grasping Tentacles [#3608](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3608)
 * Healing Vapors [#2597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2597), [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
-* Heat Spines
-* Heat Wave
-* Hypnosis Humming
-* Immune to Poison
-* Impossible Hide
+* Heat Spines [#3280](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3280)
+* Heat Wave [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915), [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
+* Hypnosis Humming [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
+* Immune to Poison [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
+* Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Jaws of Winter
 * Limitless Empathic Sense
 * Mist Form
