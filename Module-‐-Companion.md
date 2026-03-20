@@ -391,13 +391,13 @@ In general all Talents are created and ready to use. If there is a link associat
 * Jaws of Winter ✅ 
 * Limitless Empathic Sense ✅ 
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
-* Misty Vortex
-* Multitude of Snakes
-* Nature's Fury
-* Nature's Guardian
-* Noxious Breath
-* Oral Fixation
-* Pack Tactics
+* Misty Vortex [#3613](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3613)
+* Multitude of Snakes ✅
+* Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Nature's Guardian (that's roleplaying)
+* Noxious Breath [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
+* Oral Fixation ✅ 
+* Pack Tactics [#3614](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3614)
 * Petrifying Gaze
 * Physical Nature
 * Poison Slick
