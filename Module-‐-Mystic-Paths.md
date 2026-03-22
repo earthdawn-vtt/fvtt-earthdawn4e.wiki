@@ -84,6 +84,8 @@ Current version is V13.0.0
 * Wood speak
 * Wood walk
 * Woodsman
+
+## Skills
 * 
 * 
 * 
@@ -93,6 +95,22 @@ Current version is V13.0.0
 * 
 * 
 * 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+## Special Abilities
+* Karma on Spirit Handling
+* Karma to increase Pack Spells
+* Karma to increase Spirit Bindings
+* Pack Leadership
+* Spirit Fuse
+* Spirit Pact
 * 
 * 
 * 
