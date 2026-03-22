@@ -140,102 +140,47 @@ Current version is V13.0.0
 * Mountain Goat Leap
 * Soothe the Savage Beast
 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-### Circle 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+### Circle 3
+* Catwalk
+* Invoke Lion’s Pride
+* Mark of the Wolf
+* Polecat Resilience
+* Sunlight
 
+### Circle 4
+* Ferret Reflex
+* Gills
+* Invoke Shark Rend
+* Mark of the Bear
+* Repel Animal
 
+### Circle 5
+* Falcon’s Cloak
+* Gathering of Souls
+* Invoke Boar Charge
+* Mark of the Badger
+* Path Home
+
+### Circle 6
+* Life Patterns
+* Mark of the Snake
+* Pangolin Armor
+* Predator Senses
+* Storm Wolf Call
+
+### Circle 7
+* Beastform
+* Earth Q’wril
+* Invoke Unicorn Charge
+* Premonition of Victory
+* Wolf Run
+
+### Circle 8
+* Invoke Espagra Frenzy
+* Lifesense
+* Mark of the Eagle
+* Salamander Regeneration
+* War Party
 
 ## Powers
 ### Attacks
