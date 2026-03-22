@@ -17,7 +17,7 @@ This module contains:
 Current version is V13.0.0
 
 ## Talents
-* Ancient bonds
+* Ancient bonds [#3630](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3630)
 * Applied knowledge
 * Bane strike
 * Bear mark
@@ -66,17 +66,17 @@ Current version is V13.0.0
 * Shout of justice
 * Skora dance
 * Skora slam
-* Spirit covenant
+* Spirit covenant [#3629](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3629)
 * Studied Counter
-* Summon (Beast Spirits)
+* Summon (Beast Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Swimming
 * Tail dance
 * Tail dancer
 * Tail spike
-* Thread Weaving (Gauntlet Weaving)
-* Thread Weaving (River Weaving)
-* Thread Weaving (Sea Weaving)
-* Thread Weaving (Shamanism)
+* Thread Weaving (Gauntlet Weaving) ✅ 
+* Thread Weaving (River Weaving) ✅ 
+* Thread Weaving (Sea Weaving) ✅ 
+* Thread Weaving (Shamanism) ✅ 
 * Tyranny’s ruin
 * Windmaster
 * Wing blitz
@@ -119,6 +119,122 @@ Current version is V13.0.0
 * 
 * 
 * 
+
+## Spells
+### Circle 1
+* Alarm
+* Hunter’s Sense
+* Insect Repellent
+* Invoke Crow Tear
+* Invoke Leopard Pounce
+* Moonglow
+* Otter Swim
+* Pack Tactics
+* Prey Senses
+* Weather Cloak
+
+### Circle 2
+* Ferocity
+* Hero’s Feast
+* Mark of the Boar
+* Mountain Goat Leap
+* Soothe the Savage Beast
+
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+### Circle 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 
 
 ## Powers
