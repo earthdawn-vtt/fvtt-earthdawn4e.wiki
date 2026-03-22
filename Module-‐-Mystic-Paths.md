@@ -16,6 +16,93 @@ This module contains:
 
 Current version is V13.0.0
 
+## Talents
+* Ancient bonds
+* Applied knowledge
+* Bane strike
+* Bear mark
+* Body control
+* Brother of stone
+* Call of harrow
+* Ch’tard dance
+* Ch’tard pierce
+* Dance partner
+* Deliberate assault
+* Dive attack
+* Earth bond
+* Earth speak
+* Earth walk
+* Edo dance
+* Edo sweep
+* Engaging dance
+* Expansive expertise
+* Fire eater
+* Fires of gahad
+* Focused strike
+* Forest sense
+* Gaze into the abyss
+* Guardian’s service
+* Horror stalker
+* Journeyman
+* Liberation
+* Liberator
+* Messenger
+* Morphism
+* Outcast
+* Patient resilience
+* Pilot Boat
+* Purge karma
+* Purification
+* Purifier
+* Read river
+* Rite of kho’pesh
+* Sailing
+* Scholar
+* Sense captive
+* Sense horrorspawn
+* Shatter will
+* Shivoavara dance
+* Shivoavara escalation
+* Shout of justice
+* Skora dance
+* Skora slam
+* Spirit covenant
+* Studied Counter
+* Summon (Beast Spirits)
+* Swimming
+* Tail dance
+* Tail dancer
+* Tail spike
+* Thread Weaving (Gauntlet Weaving)
+* Thread Weaving (River Weaving)
+* Thread Weaving (Sea Weaving)
+* Thread Weaving (Shamanism)
+* Tyranny’s ruin
+* Windmaster
+* Wing blitz
+* Wisdom of ages
+* Wood speak
+* Wood walk
+* Woodsman
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
 ## Powers
 ### Attacks
 * 
@@ -24,3 +111,5 @@ Current version is V13.0.0
 ### Powers
 * Aid Ally ❌  special
 * 
+
+
