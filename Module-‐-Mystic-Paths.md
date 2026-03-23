@@ -108,23 +108,15 @@ Only affecting the ed4e system.
 * Woodsman
 
 ## Skills
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Bland Stride
+* Cast Net
+* Deep Diver
+* Dive Attack
+* Peer Review
+* Read river
+* Studied Counter
+* Tail dance
+* Wind Dance
 
 ## Special Abilities
 * Karma on Spirit Handling
@@ -144,16 +136,16 @@ Only affecting the ed4e system.
 
 ## Spells
 ### Circle 1
-* Alarm
-* Hunter’s Sense
-* Insect Repellent
-* Invoke Crow Tear
-* Invoke Leopard Pounce
-* Moonglow
-* Otter Swim
-* Pack Tactics
-* Prey Senses
-* Weather Cloak
+* Alarm [#2879](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2879), [#2880](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2880)
+* Hunter’s Sense [#3634](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3634)
+* Insect Repellent [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Invoke Crow Tear [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Invoke Leopard Pounce [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Moonglow [#3635](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3635)
+* Otter Swim [#2865](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2865), [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Pack Tactics [#3636](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3636)
+* Prey Senses [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Weather Cloak [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 
 ### Circle 2
 * Ferocity
