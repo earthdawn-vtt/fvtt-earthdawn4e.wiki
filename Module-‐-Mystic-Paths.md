@@ -15,6 +15,28 @@ This module contains:
 * All new thread items form Mystic Paths
 
 Current version is V13.0.0
+# Changes with V13.1.0
+Only affecting the ed4e system.
+
+## Disciplines
+* Boatman
+* Gauntlet
+* Sailor
+* Shaman
+
+# Paths
+* Brother of Stone
+* Fire Eater
+* Horror Stalker
+* Journeyman
+* Liberator
+* Messenger
+* Outcast
+* Purifier
+* Scholar
+* Tail Dancer
+* Windmaster
+* Woodsman
 
 ## Talents
 * Ancient bonds [#3630](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3630)
