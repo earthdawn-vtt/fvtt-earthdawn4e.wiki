@@ -153,11 +153,11 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Wetterfest ✔️ 
 
 ### Kreis 2 
-* Bestie Besänftigen
-* Heldenfest
-* Sprung der Bergziege
-* Wildheit
-* Zeichen des Wildschweins
+* Bestie Besänftigen ✔️ 
+* Heldenfest ✔️ 
+* Sprung der Bergziege ✔️ 
+* Wildheit ✔️ 
+* Zeichen des Wildschweins ❌ link für Zorn ist kaputt
 
 ### Kreis 3
 * Des Löwen Stolz Beschwören
