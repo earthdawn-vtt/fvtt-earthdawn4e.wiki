@@ -17,3 +17,255 @@ Das Module enthält:
 * Alle Fadengegenstände aus Mystische Pfade
 
 Aktuelle Version ist V13.0.0
+
+## Änderungen mit V13.1.0
+
+Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
+
+Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das System earthdawn4e
+
+## Talente
+* Alte Bande
+* Angewandtes Wissen
+* Ausgestossener
+* Bannschlag
+* Befreier
+* Befreiung
+* Blick in den Abgrund
+* Boot Steuern
+* Bote
+* Bruder des Steins
+* Ch’tard-Stoss
+* Ch’tard-Tanz
+* Dämonengezücht Spüren
+* Dämonenjäger
+* Dienst des Wächters
+* Durchdachter Konter
+* Edo-Feger
+* Edo-Tanz
+* Erdsprache
+* Erdverbindung
+* Erdwandeln
+* Feuer des Gahad
+* Feueresser
+* Flügelblitz
+* Fluss Lesen
+* Geduldige Widerstandskraft
+* Gefangenen Spüren
+* Geisterbund
+* Gelehrter
+* Geselle
+* Holzsprache
+* Karma Reinigen
+* Klingentanz
+* Körperkontrolle
+* Läuterer
+* Läuterung
+* Mal Tragen
+* Ritus des Kho’pesh
+* Ruf der Gerechtigkeit
+* Ruf der Qual
+* Schwanzstachel
+* Schwanztanz
+* Schwanztänzer
+* Schwimmen
+* Segeln
+* Shivoavara-Eskalation
+* Shivoavara-Tanz
+* Skora-Schlag
+* Skora-Tanz
+* Sturzflug
+* Tanzpartner
+* Umfassende Expertise
+* Verderben der Tyrannei
+* Vernichtender Schlag
+* Waldläufer
+* Waldsinn
+* Waldwandeln
+* Wandelbarkeit
+* Weisheit der Zeitalter
+* Willen Brechen
+* Windmeister
+* Wohlüberlegter Angriff
+
+## Fertigkeiten
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
