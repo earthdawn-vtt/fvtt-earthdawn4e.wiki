@@ -148,9 +148,9 @@ Only affecting the ed4e system.
 * Weather Cloak [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 
 ### Circle 2
-* Ferocity
-* Hero’s Feast
-* Mark of the Boar
+* Ferocity [#3637](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3637)
+* Hero’s Feast [#3638](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3638)
+* Mark of the Boar [#3639](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3639), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
 * Mountain Goat Leap
 * Soothe the Savage Beast
 
