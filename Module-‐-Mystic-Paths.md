@@ -22,7 +22,7 @@ Only affecting the ed4e system.
 * Boatman
 * Gauntlet
 * Sailor
-* Shaman
+* Shaman ✅ 
 
 # Paths
 * Brother of Stone
