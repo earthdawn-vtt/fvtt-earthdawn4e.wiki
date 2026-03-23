@@ -123,12 +123,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Unauffälliger Schritt
 * Windtanz
 
-## Kniffe
-* Aufstacheln
-* Mückenstich
-* Reizender Angriff
-* Schwirren
-* Zur Weissglut treiben
+## Besondere Fähigkeiten
 * 
 * 
 * 
@@ -143,55 +138,74 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * 
 * 
 * 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+
+## Zauber
+### Kreis 1
+* Alarm ✔️ 
+* Beutesinn ✔️ 
+* Insektenabwehr ✔️ 
+* Jagdsinn ✔️ 
+* Krähenträne Beschwören ✔️ 
+* Leopardensprung Beschwören ✔️ 
+* Mondschein ✔️ 
+* Rudeltaktik ✔️ 
+* Schwimmen Wie Ein Otter ✔️ 
+* Wetterfest ✔️ 
+
+### Kreis 2 
+* Bestie Besänftigen
+* Heldenfest
+* Sprung der Bergziege
+* Wildheit
+* Zeichen des Wildschweins
+
+### Kreis 3
+* Des Löwen Stolz Beschwören
+* Katzengang
+* Resistenz des Iltis
+* Sonnenlicht
+* Zeichen des Wolfes
+
+### Kreis 4
+* Frettchen-Reflex
+* Kiemen
+* Tierabwehr
+* Zeichen des Bären
+* Zerfleischenden Hai Beschwören
+
+### Kreis 5
+* Falkenmantel
+* Heimweg
+* Versammlung der Seelen
+* Wildschweinansturm Beschwören
+* Zeichen des Dachses
+
+### Kreis 6
+* Lebensstrukturen
+* Raubtier-Augen
+* Raubtier-Nase
+* Raubtier-Ohren
+* Ruf des Sturmwolfs
+* Schuppentier-Rüstung
+* Zeichen der Schlange
+
+### Kreis 7
+* Einhornansturm Beschwören
+* Erdq’wril
+* Lauf des Wolfs
+* Tiergestalt
+* Vorahnung des Sieges
+
+### Kreis 8
+* Espagra-Raserei Beschwören
+* Kriegspartei
+* Lebenssinn
+* Salamander-Regeneration
+* Zeichen des Adlers
+
+
+
+
 * 
 * 
 * 
