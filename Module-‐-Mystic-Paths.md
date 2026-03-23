@@ -179,7 +179,9 @@ Only affecting the ed4e system.
 * Life Patterns
 * Mark of the Snake
 * Pangolin Armor
-* Predator Senses
+* Predator Senses (Hearing)
+* Predator Senses (Smelling)
+* Predator Senses (Seeing)
 * Storm Wolf Call
 
 ### Circle 7
