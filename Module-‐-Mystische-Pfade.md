@@ -23,14 +23,34 @@ Aktuelle Version ist V13.0.0
 Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
 
 Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das System earthdawn4e
+## Disziplinen
+* Beschützer
+* Bootsmann
+* Schamane ✔️ 
+* Segler
+
+## Pfade
+* Ausgestoßener
+* Befreier
+* Bote
+* Bruder des Steins
+* Dämonenjäger
+* Feueresser
+* Gelehrter
+* Geselle
+* Läuterer
+* Schwanztänzer
+* Waldläufer
+* Windmeister
 
 ## Talente
-* Alte Bande
+* Alte Bande ✔️ 
 * Angewandtes Wissen
 * Ausgestossener
 * Bannschlag
 * Befreier
 * Befreiung
+* Beschwören (Tiergeister) ✔️ 
 * Blick in den Abgrund
 * Boot Steuern
 * Bote
@@ -46,13 +66,17 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Erdsprache
 * Erdverbindung
 * Erdwandeln
+* Fadenweben (Beschützerweben) ✔️ 
+* Fadenweben (Flussweben) ✔️ 
+* Fadenweben (Meeresweben) ✔️ 
+* Fadenweben (Schamanismus) ✔️ 
 * Feuer des Gahad
 * Feueresser
 * Flügelblitz
 * Fluss Lesen
 * Geduldige Widerstandskraft
 * Gefangenen Spüren
-* Geisterbund
+* Geisterbund  ✔️ 
 * Gelehrter
 * Geselle
 * Holzsprache
@@ -89,20 +113,22 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Wohlüberlegter Angriff
 
 ## Fertigkeiten
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Durchdachter Konter
+* Fluss Lesen
+* Netz Werfen
+* Peer-Review
+* Schwanztanz
+* Sturzflug
+* Tieftaucher
+* Unauffälliger Schritt
+* Windtanz
+
+## Kniffe
+* Aufstacheln
+* Mückenstich
+* Reizender Angriff
+* Schwirren
+* Zur Weissglut treiben
 * 
 * 
 * 
