@@ -160,11 +160,11 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zeichen des Wildschweins ❌ link für Zorn ist kaputt
 
 ### Kreis 3
-* Des Löwen Stolz Beschwören
-* Katzengang
-* Resistenz des Iltis
-* Sonnenlicht
-* Zeichen des Wolfes
+* Des Löwen Stolz Beschwören ✔️
+* Katzengang ✔️
+* Resistenz des Iltis ✔️
+* Sonnenlicht ✔️
+* Zeichen des Wolfes ✔️
 
 ### Kreis 4
 * Frettchen-Reflex
