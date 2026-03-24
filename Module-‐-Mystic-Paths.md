@@ -155,11 +155,11 @@ Only affecting the ed4e system.
 * Soothe the Savage Beast ✅ 
 
 ### Circle 3
-* Catwalk
-* Invoke Lion’s Pride
-* Mark of the Wolf
-* Polecat Resilience
-* Sunlight
+* Catwalk [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Invoke Lion’s Pride ✅ 
+* Mark of the Wolf [#3643](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3643)
+* Polecat Resilience [#3337](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3337)
+* Sunlight [#3635](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3635), [#3644](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3644)
 
 ### Circle 4
 * Ferret Reflex
