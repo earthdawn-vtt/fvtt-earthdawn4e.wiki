@@ -162,11 +162,11 @@ Only affecting the ed4e system.
 * Sunlight [#3635](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3635), [#3644](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3644)
 
 ### Circle 4
-* Ferret Reflex
-* Gills
-* Invoke Shark Rend
-* Mark of the Bear
-* Repel Animal
+* Ferret Reflex ✅ 
+* Gills ✅ 
+* Invoke Shark Rend [#3649](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3649)
+* Mark of the Bear [#3650](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3650)
+* Repel Animal [#3651](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3651)
 
 ### Circle 5
 * Falcon’s Cloak
