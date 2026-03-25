@@ -88,7 +88,7 @@ Only affecting the ed4e system.
 * Frighten ✔️ (see PG)
 * Garlen’s Relief [#3654](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3654)
 * Garlen’s Solace [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
-* Garlen’s Touch
+* Garlen’s Touch [#3664](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3664)
 * Gift of Life
 * Gliding Stride ✔️ (see PG)
 * Graceful Exit ✔️ (see PG)
