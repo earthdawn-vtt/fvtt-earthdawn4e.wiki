@@ -6,3 +6,179 @@ This module contains:
 * All devotions
 
 Current version is V13.0.0
+# Changes with V13.1.0
+Only affecting the ed4e system.
+
+## Questors
+* Astendar
+* Chorrolis
+* Dis (Mad Passion)
+* Floranuus
+* Garlen ✅ 
+* Jaspree
+* Lochost
+* Mynbruje
+* Raggok (Mad Passion)
+* Thystonius
+* Upandal
+* Vestrial (Mad Passion)
+
+## Devotions
+* Acrobatic Defense ✔️ (see PG)
+* Acting ✔️ (see PG)
+* Air Speaking ✔️ (see PG)
+* Alchemy ✔️ (see PG)
+* Animal Bond ✔️ (see PG)
+* Animal Leadership ✔️ (see Companion)
+* Animal Talk ✔️ (see PG)
+* Armor of Thystonius
+* Artisan ✔️ (see PG)
+* Artist ✔️ (see PG)
+* Assess Intentions ✔️ (see Companion)
+* Astendar’s Muse
+* Astendar’s Voice
+* Astral Sight ✔️ (see PG)
+* Avoid Blow ✔️ (see PG)
+* Awaken the Wood
+* Awareness ✔️ (see PG)
+* Bardic Voice ✔️ (see Companion)
+* Battle Bellow ✔️ (see PG)
+* Battle Shout ✔️ (see PG)
+* Beast Summons ✔️ (see Companion)
+* Bloom and Flourish
+* Book Memory ✔️ (see PG)
+* Break Shackles
+* Bribery ✔️ (see PG)
+* Buttress Armor
+* Call Animal Companion ✔️ (see PG)
+* Chains of Obedience
+* Challenge of Dis
+* Cold Reminder
+* Compel ✔️ (see PG)
+* Conceal Object ✔️ (see PG)
+* Conversation ✔️ (see PG)
+* Craftsman ✔️ (see PG)
+* Creature Analysis ✔️ (see PG)
+* Danger Sense ✔️ (see PG)
+* Defiant Shout ✔️ (see Companion)
+* Desolate
+* Detail Oriented
+* Diplomacy ✔️ (see PG)
+* Disarming Smile ✔️ (see Companion)
+* Disguise Self ✔️ (see PG)
+* Dominate Beast ✔️ (see PG)
+* Durability 5
+* Eidetic Memory ✔️ (see Companion)
+* Emotion Song ✔️ (see PG)
+* Empathic Command ✔️ (see Companion)
+* Empathic Sense ✔️ (see PG)
+* Enchanted Gift
+* Encouraging Oratory
+* Energy in Motion
+* Entertainer ✔️ (see PG)
+* Etiquette ✔️ (see PG)
+* Evaluate ✔️ (see Companion)
+* Evidence Analysis ✔️ (see PG)
+* Fast Hand ✔️ (see PG)
+* Fertility’s Season
+* First Impression ✔️ (see PG)
+* Forgery ✔️ (see PG)
+* Fortify
+* Friend of the Land
+* Frighten ✔️ (see PG)
+* Garlen’s Relief [#3654](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3654)
+* Garlen’s Solace [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
+* Garlen’s Touch
+* Gift of Life
+* Gliding Stride ✔️ (see PG)
+* Graceful Exit ✔️ (see PG)
+* Grave Commands
+* Grave Empowerment
+* Great Leap ✔️ (see PG)
+* Grip of Chorrolis
+* Haggle ✔️ (see PG)
+* Heal Animal Companion ✔️ (see Companion)
+* Heart’s Wish
+* Heartening Laugh ✔️ (see PG)
+* Hone Weapon
+* Impossible Hide ✔️ (see Companion)
+* Impressive Display ✔️ (see PG)
+* Incite Obsession
+* Incite Rage
+* Incite Rebellion
+* Inspired Endurance
+* Inspired Might
+* Intimidating Bellow ✔️ (see Companion)
+* Inspired Tenacity
+* Invigorate
+* Jaspree’s Solace
+* Jury-Rig
+* Lasting Impression ✔️ (see PG)
+* Leadership ✔️ (see PG)
+* Let’s Make a Deal
+* Lifesight ✔️ (see PG)
+* Lion Heart ✔️ (see PG)
+* Lip Reading ✔️ (see Companion)
+* Living Death
+* Love in Bloom
+* Melee Weapons ✔️ (see PG)
+* Mimic Voice ✔️ (see PG)
+* Mynbruje’s Eye
+* Open Mind
+* Passion’s Comfort
+* Passion’s Empowerment
+* Passion’s Insight
+* Passion’s Inspiration
+* Perfect Focus ✔️ (see Companion)
+* Photographic Memory ✔️ (see Companion)
+* Physician ✔️ (see PG)
+* Pidgin
+* Plant Talk ✔️ (see Companion)
+* Poisoned Influence ✔️ (see Companion)
+* Project Management
+* Psychometry ✔️ (see Companion)
+* Questor
+* Rally ✔️ (see Companion)
+* Remember Conversation ✔️ (see Companion)
+* Research ✔️ (see PG)
+* Resist Influence
+* Resist Pain ✔️ (see Companion)
+* Resist Taunt ✔️ (see PG)
+* Safe Path ✔️ (see PG)
+* Safe Thought ✔️ (see Companion)
+* Seal Home
+* Shield the Innocent
+* Silence Influence
+* Slough Blame ✔️ (see PG)
+* Sprint ✔️ (see PG)
+* Stealthy Stride ✔️ (see PG)
+* Steel Thought ✔️ (see PG)
+* Steely Stare ✔️ (see PG)
+* Stride of Floranuus
+* Streetwise ✔️ (see PG)
+* Submit
+* Surprise Strike ✔️ (see PG)
+* Tactics ✔️ (see PG)
+* Taste of Power
+* Telling the Tale
+* Thought Link ✔️ (see PG)
+* Torment
+* Touching the Past ✔️ (see Companion)
+* Tracking ✔️ (see PG)
+* True Sight ✔️ (see PG)
+* Undermine ✔️ (see Companion)
+* Upandal’s Armory
+* Upandal’s Palisade
+* Vestrial’s Tongue
+* Vicious Wound ✔️ (see Companion)
+* Vital Strike ✔️ (see Companion)
+* Wilderness Survival ✔️ (see PG)
+* Wind Catcher ✔️ (see PG)
+* Winning Smile ✔️ (see PG)
+* Wound Balance ✔️ (see PG)
+* 
+* 
+* 
+* 
+* 
+* 
