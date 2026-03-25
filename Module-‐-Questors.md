@@ -45,7 +45,7 @@ Only affecting the ed4e system.
 * Battle Bellow ✔️ (see PG)
 * Battle Shout ✔️ (see PG)
 * Beast Summons ✔️ (see Companion)
-* Bloom and Flourish
+* Bloom and Flourish ✅ 
 * Book Memory ✔️ (see PG)
 * Break Shackles
 * Bribery ✔️ (see PG)
@@ -80,7 +80,7 @@ Only affecting the ed4e system.
 * Evaluate ✔️ (see Companion)
 * Evidence Analysis ✔️ (see PG)
 * Fast Hand ✔️ (see PG)
-* Fertility’s Season
+* Fertility’s Season ✅ 
 * First Impression ✔️ (see PG)
 * Forgery ✔️ (see PG)
 * Fortify
@@ -89,7 +89,7 @@ Only affecting the ed4e system.
 * Garlen’s Relief [#3654](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3654)
 * Garlen’s Solace [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Garlen’s Touch [#3664](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3664)
-* Gift of Life
+* Gift of Life [#3668](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3668)
 * Gliding Stride ✔️ (see PG)
 * Graceful Exit ✔️ (see PG)
 * Grave Commands
@@ -127,8 +127,8 @@ Only affecting the ed4e system.
 * Open Mind
 * Passion’s Comfort [#3661](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3661), [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Passion’s Empowerment [#3662](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3662)
-* Passion’s Insight
-* Passion’s Inspiration
+* Passion’s Insight ✅ 
+* Passion’s Inspiration [#3665](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3665),[#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Perfect Focus ✔️ (see Companion)
 * Photographic Memory ✔️ (see Companion)
 * Physician ✔️ (see PG)
@@ -147,8 +147,8 @@ Only affecting the ed4e system.
 * Safe Path ✔️ (see PG)
 * Safe Thought ✔️ (see Companion)
 * Seal Home [#3663](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3663)
-* Shield the Innocent
-* Silence Influence
+* Shield the Innocent [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542), [#3666](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3666)
+* Silence Influence [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542),[#3667](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3667), [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
 * Slough Blame ✔️ (see PG)
 * Sprint ✔️ (see PG)
 * Stealthy Stride ✔️ (see PG)
