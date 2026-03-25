@@ -125,8 +125,8 @@ Only affecting the ed4e system.
 * Mimic Voice ✔️ (see PG)
 * Mynbruje’s Eye
 * Open Mind
-* Passion’s Comfort
-* Passion’s Empowerment
+* Passion’s Comfort [#3661](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3661), [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
+* Passion’s Empowerment [#3662](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3662)
 * Passion’s Insight
 * Passion’s Inspiration
 * Perfect Focus ✔️ (see Companion)
@@ -141,12 +141,12 @@ Only affecting the ed4e system.
 * Rally ✔️ (see Companion)
 * Remember Conversation ✔️ (see Companion)
 * Research ✔️ (see PG)
-* Resist Influence
+* Resist Influence [#3656](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3656), [#3314](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3314), [#3361](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3361)
 * Resist Pain ✔️ (see Companion)
 * Resist Taunt ✔️ (see PG)
 * Safe Path ✔️ (see PG)
 * Safe Thought ✔️ (see Companion)
-* Seal Home
+* Seal Home [#3663](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3663)
 * Shield the Innocent
 * Silence Influence
 * Slough Blame ✔️ (see PG)
@@ -176,9 +176,3 @@ Only affecting the ed4e system.
 * Wind Catcher ✔️ (see PG)
 * Winning Smile ✔️ (see PG)
 * Wound Balance ✔️ (see PG)
-* 
-* 
-* 
-* 
-* 
-* 
