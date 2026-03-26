@@ -169,7 +169,7 @@ Only affecting the ed4e system.
 * Repel Animal [#3651](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3651)
 
 ### Circle 5
-* Falcon’s Cloak
+* Falcon’s Cloak [#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 * Gathering of Souls
 * Invoke Boar Charge
 * Mark of the Badger
