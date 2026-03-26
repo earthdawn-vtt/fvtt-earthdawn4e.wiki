@@ -167,11 +167,11 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zeichen des Wolfes ✔️
 
 ### Kreis 4
-* Frettchen-Reflex
-* Kiemen
-* Tierabwehr
-* Zeichen des Bären
-* Zerfleischenden Hai Beschwören
+* Frettchen-Reflex ✔️
+* Kiemen ✔️
+* Tierabwehr ✔️
+* Zeichen des Bären ✔️
+* Zerfleischenden Hai Beschwören ✔️
 
 ### Kreis 5
 * Falkenmantel
