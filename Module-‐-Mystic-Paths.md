@@ -176,9 +176,9 @@ Only affecting the ed4e system.
 * Path Home ✅ 
 
 ### Circle 6
-* Life Patterns
-* Mark of the Snake
-* Pangolin Armor
+* Life Patterns ✅ 
+* Mark of the Snake [#3671](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3671)
+* Pangolin Armor ✅
 * Predator Senses (Hearing)
 * Predator Senses (Smelling)
 * Predator Senses (Seeing)
