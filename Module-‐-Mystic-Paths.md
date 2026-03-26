@@ -171,9 +171,9 @@ Only affecting the ed4e system.
 ### Circle 5
 * Falcon’s Cloak [#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 * Gathering of Souls [#3670](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3670)
-* Invoke Boar Charge
-* Mark of the Badger
-* Path Home
+* Invoke Boar Charge ✅ 
+* Mark of the Badger [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
+* Path Home ✅ 
 
 ### Circle 6
 * Life Patterns
