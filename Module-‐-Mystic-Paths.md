@@ -185,11 +185,11 @@ Only affecting the ed4e system.
 * Storm Wolf Call [#3088 ](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3088)
 
 ### Circle 7
-* Beastform
-* Earth Q’wril
-* Invoke Unicorn Charge
-* Premonition of Victory
-* Wolf Run
+* Beastform [#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
+* Earth Q’wril ✅ 
+* Invoke Unicorn Charge [#3673](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3673)
+* Premonition of Victory [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Wolf Run [#3674](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3674),[#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 
 ### Circle 8
 * Invoke Espagra Frenzy
