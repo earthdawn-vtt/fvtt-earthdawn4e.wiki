@@ -174,20 +174,20 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zerfleischenden Hai Beschwören ✔️
 
 ### Kreis 5
-* Falkenmantel
-* Heimweg
-* Versammlung der Seelen
-* Wildschweinansturm Beschwören
-* Zeichen des Dachses
+* Falkenmantel ✔️
+* Heimweg ✔️
+* Versammlung der Seelen ✔️
+* Wildschweinansturm Beschwören ✔️
+* Zeichen des Dachses ✔️
 
 ### Kreis 6
-* Lebensstrukturen
-* Raubtier-Augen
-* Raubtier-Nase
-* Raubtier-Ohren
-* Ruf des Sturmwolfs
-* Schuppentier-Rüstung
-* Zeichen der Schlange
+* Lebensstrukturen ✔️
+* Raubtier-Augen ✔️
+* Raubtier-Nase ✔️
+* Raubtier-Ohren ✔️
+* Ruf des Sturmwolfs ✔️
+* Schuppentier-Rüstung ✔️
+* Zeichen der Schlange ✔️
 
 ### Kreis 7
 * Einhornansturm Beschwören
