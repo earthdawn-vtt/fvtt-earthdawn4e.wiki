@@ -179,10 +179,10 @@ Only affecting the ed4e system.
 * Life Patterns ✅ 
 * Mark of the Snake [#3671](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3671)
 * Pangolin Armor ✅
-* Predator Senses (Hearing)
-* Predator Senses (Smelling)
-* Predator Senses (Seeing)
-* Storm Wolf Call
+* Predator Senses (Hearing) [#1680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1680), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Predator Senses (Smelling) [#1680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1680), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679),[#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Predator Senses (Seeing) [#1680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1680), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
+* Storm Wolf Call [#3088 ](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3088)
 
 ### Circle 7
 * Beastform
