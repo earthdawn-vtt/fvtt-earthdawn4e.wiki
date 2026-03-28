@@ -192,11 +192,11 @@ Only affecting the ed4e system.
 * Wolf Run [#3674](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3674),[#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 
 ### Circle 8
-* Invoke Espagra Frenzy
-* Lifesense
-* Mark of the Eagle
-* Salamander Regeneration
-* War Party
+* Invoke Espagra Frenzy [#3675](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3675)
+* Lifesense [#3676](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3676)
+* Mark of the Eagle [#3677](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3677)
+* Salamander Regeneration [#3678](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3678)
+* War Party [#3679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3679)
 
 ## Powers
 ### Attacks
