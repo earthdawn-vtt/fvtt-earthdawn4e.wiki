@@ -309,9 +309,6 @@ In general all Talents are created and ready to use. If there is a link associat
 * Twilight Staff [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Venna's Armor [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
 
-
-
-
 ## Maneuver
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
@@ -427,4 +424,111 @@ In general all Talents are created and ready to use. If there is a link associat
 * Water Stride ✅ 
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
+## Actors
+* Afanc ✅ 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
