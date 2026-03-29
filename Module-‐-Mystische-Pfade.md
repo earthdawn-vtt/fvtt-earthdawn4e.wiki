@@ -190,18 +190,18 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zeichen der Schlange ✔️
 
 ### Kreis 7
-* Einhornansturm Beschwören
-* Erdq’wril
-* Lauf des Wolfs
-* Tiergestalt
-* Vorahnung des Sieges
+* Einhornansturm Beschwören ✔️
+* Erdq’wril ✔️
+* Lauf des Wolfs ✔️
+* Tiergestalt ✔️
+* Vorahnung des Sieges ✔️
 
 ### Kreis 8
-* Espagra-Raserei Beschwören
-* Kriegspartei
-* Lebenssinn
-* Salamander-Regeneration
-* Zeichen des Adlers
+* Espagra-Raserei Beschwören ✔️
+* Kriegspartei ✔️
+* Lebenssinn ✔️
+* Salamander-Regeneration ✔️
+* Zeichen des Adlers ✔️
 
 
 
