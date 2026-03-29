@@ -370,7 +370,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Fetid Flesh [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#3233](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3233)
 * Fingers of Wind ✅ 
 * Fire Breathing [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
-* Fire Trail ✅ 
+* Fire Trail ✅
+* Flashing Mandibles ✅  
 * Fluid Movement [#3573](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3573), [#3574](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3574), [#3575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3575), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576),
 * Fog Cloud [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
 * Freezing Breath [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
@@ -399,6 +400,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Physical Nature ✅ 
 * Poison Slick [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Purity’s Heart [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
+* Razor Boar Frenzy [#3681](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3681)
 * Razor Claws [#3280](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3280)
 * Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
 * Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
@@ -422,17 +424,19 @@ In general all Talents are created and ready to use. If there is a link associat
 * Undying
 * venomous Spit (see Spit Poison)
 * Water Stride ✅ 
+* Wing Blast [#3680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3680)
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
 ## Actors
 * Afanc ✅ 
 * Antlion, Badlands ✅ 
-* 
-* 
-* 
-* 
-* 
-* 
+* Ape, Dread [#3439](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3439)
+* Azijin [#3439](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3439)
+* Bear, Honey ✅ 
+* Beetle, Thundra ✅ 
+* Beetle, Turfcutter ✅ 
+* Boar, Blood ✅ 
+* Boar, Razor ✅ 
 * 
 * 
 * 
