@@ -442,8 +442,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Centaur, Carad ✅ 
 * Centipede, Dread ✅ 
 * Chidra ✅ 
-* 
-* 
+* Cloud Bird, Adult ✅ 
+* Cloud Bird, Baby ✅ 
 * 
 * 
 * 
