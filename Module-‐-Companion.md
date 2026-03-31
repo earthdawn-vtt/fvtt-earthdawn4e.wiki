@@ -406,6 +406,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
 * Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
 * Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Resist Cold [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Scalding Vapor [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#3618](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3618)
 * Sidereal Blessing [#3619](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3619)
 * Silver Figure ✅ 
@@ -444,9 +445,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Chidra ✅ 
 * Cloud Bird, Adult ✅ 
 * Cloud Bird, Baby ✅ 
-* 
-* 
-* 
+* Crane, Mist ✅ 
+* Crocodile, Jungle ✅ 
+* Eagle, Fire ✅ 
 * 
 * 
 * 
