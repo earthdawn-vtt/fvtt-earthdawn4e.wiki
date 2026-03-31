@@ -439,8 +439,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Boar, Blood ✅ 
 * Boar, Razor ✅ 
 * Broccha ✅ 
-* 
-* 
+* Centaur, Carad ✅ 
+* Centipede, Dread ✅ 
 * 
 * 
 * 
