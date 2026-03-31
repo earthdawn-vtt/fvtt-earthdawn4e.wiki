@@ -455,7 +455,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Espagra, Death's Sea ✅ 
 * Espagra, Jungle ✅
 * Espagra, Mountain ✅ 
-* 
+* Espagra, Swamp ✅ 
 * 
 * 
 * 
