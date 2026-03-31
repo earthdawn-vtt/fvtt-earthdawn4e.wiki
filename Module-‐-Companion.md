@@ -449,7 +449,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Crocodile, Jungle ✅ 
 * Eagle, Fire ✅ 
 * Elk, Tundra ✅ 
-* 
+* Eloko ✅ 
 * 
 * 
 * 
