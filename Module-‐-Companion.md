@@ -441,7 +441,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Broccha ✅ 
 * Centaur, Carad ✅ 
 * Centipede, Dread ✅ 
-* 
+* Chidra ✅ 
 * 
 * 
 * 
