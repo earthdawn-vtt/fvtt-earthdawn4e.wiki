@@ -7,7 +7,8 @@ This module contains:
 * All necessary powers
 * All Thread items from the Game Masters Guide
 
-Current version is V13.0.0
+Changes with V13.1.0
+The module now supports the new system ed4e. The old system will not get any further support.
 
 ## Powers
 ### Attacks
@@ -322,39 +323,12 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Thread Axe ✅
 * Thread crystal Ringlet ✅ 
 * Thread Sword --> attack bonus with this weapon
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
 
+Changes with V13.1.1
+
+## Powers
+* Spellcasting ✅ 
+
+## Actors
+* Manticore
+* 
