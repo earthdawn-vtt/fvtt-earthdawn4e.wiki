@@ -361,6 +361,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Debilitating Cold [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Difficult Terrain [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Digest [#3296](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3296)
+* Dispel Magic (see Talent)
 * Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
 * Disturbing Number of Eyes and Tentacles [#3360](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3360)
 * Earth Shudder [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
@@ -457,9 +458,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Espagra, Mountain ✅ 
 * Espagra, Swamp ✅ 
 * Firescale ✅ 
-* 
-* 
-* 
+* Gelteckin ✅ 
+* Gorgon ✅ 
+* Hawk, Sentinel ❌ (creature casting does not work)
 * 
 * 
 * 
