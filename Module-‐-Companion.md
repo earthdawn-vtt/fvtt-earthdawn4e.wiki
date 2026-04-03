@@ -460,12 +460,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Firescale ✅ 
 * Gelteckin ✅ 
 * Gorgon ✅ 
-* Hawk, Sentinel ❌ (creature casting does not work)
-* 
-* 
-* 
-* 
-* 
+* Hawk, Sentinel ✅ 
+* Hawk, Silver ✅ 
+* Hulker ✅ 
+* Jacoti ✅ 
+* Jacoti, Albino ✅ 
+* Kharefya ✅ 
 * 
 * 
 * 
