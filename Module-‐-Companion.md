@@ -476,7 +476,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ogre Twins, Swamp ✅ 
 * Ogre, Swamp ✅ 
 * Panther, Twilight ✅ 
-* 
+* Salamander, Death's Sea ✅ 
 * 
 * 
 * 
