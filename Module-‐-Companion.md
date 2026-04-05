@@ -428,6 +428,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Undying
 * venomous Spit (see Spit Poison)
 * Water Stride ✅ 
+* Weakness [#3686](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3686)
 * Wing Blast [#3680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3680)
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
@@ -466,14 +467,14 @@ In general all Talents are created and ready to use. If there is a link associat
 * Jacoti ✅ 
 * Jacoti, Albino ✅ 
 * Kharefya ✅ 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Kotili ✅ 
+* Leech, Titan ✅ 
+* Magma Beast ✅ 
+* Mamont ✅ 
+* Mandrake ✅ 
+* Mastrylith ✅ 
+* Ogre Twins, Swamp ✅ 
+* Ogre, Swamp ✅ 
 * 
 * 
 * 
