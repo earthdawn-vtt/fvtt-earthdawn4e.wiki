@@ -477,9 +477,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ogre, Swamp ✅ 
 * Panther, Twilight ✅ 
 * Salamander, Death's Sea ✅ 
-* 
-* 
-* 
+* Scorpion, Boncracker (Juvenile) ✅ 
+* Scorpion, Bonecracker (Adult) ✅ 
+* Scorpion, Bonecracker (Nymph) ✅ 
 * 
 * 
 * 
