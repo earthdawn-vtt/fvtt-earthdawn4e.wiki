@@ -149,74 +149,127 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Wahres Element Entdecken (Fadenschmieden)
 * Wahres Element Entdecken (Kundschafterweben)
 * Wahres Element Ernten
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Schätzen
+* Gift Entdecken
+* Waffen Entdecken
+* Begleitmusik
+* Geschichten Erzählen
+* Flirten
+* Verführen
+* Astrale Heimlichkeit
+* Heimlicher Zauber
+* Spurloser Schritt
+* Angriff Umlenken
+* Einstecken
+* Pfeil Zerteilen
+* Herausforderndes Gebrüll
+* Zerstörendes Gebrüll
+* Aggression Vorhersehen
+* Bewegung Vorhersehen
+* Treffer Auffangen
+* Zauber Vorhersehen
+* Schwingende Bewegung
+* Wie eine Spinne
+* Kennenlernen
+* Krallengliedmasse
+* Krallenwerkzeug ✔️ 
+* Trümmerkrallen
+* Boot Steuern
+* Luftbeine
+* Segeln
+* Präziser Schuss
+* Ideale Erscheinung
+* Aggressives Manövrieren
+* Finte
+* Geduldiges Manövrieren
+* In die Falle locken
+* Lähmen
+* Bedrängender Angriff
+* Geistklinge
+* Hieb Ablenken
+* Improvisierte Waffe
+* Niederkämpfen
+* Schwanzwaffe
+* Schwungangriff
+* Verbesserte Improvisierte Waffe
+* Zurückweichen (Nahkampfwaﬀen)
+* Fluss Lesen
+* Karten Zeichnen
+* Jedes Projektil Rufen
+* Aufgesetzter Schuss (Projektilwaﬀen)
+* Leuchtgeschoss (Projektilwaﬀen)
+* Windbogen
+* Krankheit Aufhalten
+* Krallenriposte
+* Effizientes Rüstungsschmieden ✔️ 
+* Schnelles Rüstungsschmieden
+* Schildniederschlag
+* Einschüchternder Ruf ✔️ 
+* Bande Abwerfen
+* Fälschen
+* Ablenken
+* Arkane Präzision
+* Arkane Schneide
+* Astrale Belastung
+* Astraler Schutz
+* Blute
+* Durcheinander
+* Geschwindigkeitsschub
+* Gift Schwächen
+* Greifende Ranken
+* Mut
+* Rüstung Verstärken
+* Säurespritzer
+* Stottern
+* Struktur Schwächen
+* Struktur Verstärken
+* Verstauchung
+* Verunsichern
+* Verwirren
+* Zweifel
+* Zugeständnis
+* Improvisierte Struktur
+* Umrennen
+* Bresche
+* Gassenwissen
+* Tier Zähmen
+* Tiergefährten Heilen ✔️ 
+* Empathischer Befehl
+* Tier Herbeirufen
+* Gefährtengestalt Erweitern
+* Gefährtengestalt Formen
+* Gefährtengestalt Modellieren
+* Anderer Sinn
+* Ein Auge Offen
+* Schmutzige Tricks
+* Allgemeine Magische Gegenstände Herstellen
+* Blutamulett Herstellen
+* Elemente Bearbeiten (Fadenschmieden)
+* Elemente Bearbeiten (Struktur Verstehen)
+* Gebundenen Geist Integrieren
+* Gift Mischen (Diebweben)
+* Gift Mischen (Kundschafterweben)
+* Glyphe Erschaffen
+* Orichalkum Herstellen (Elementarismus)
+* Orichalkum Herstellen (Fadenschmieden)
+* Verzauberungsstruktur Entwerfen (Fadenschmieden)
+* Verzauberungsstruktur Entwerfen (Struktur Verstehen)
+* Wahre Struktur Erschaffen (Fadenschmieden) ✔️ 
+* Wahre Struktur Erschaffen (Struktur Verstehen)
+* Effizientes Waffenschmieden
+* Schnelles Waffenschmieden
+* Ins Auge
+* Körperklinge
+* Zurückweichen (Waffenloser Kampf)
+* Reichweite Erhöhen
+* Anspringen
+* Gegner Überspringen
+* Gleiten
+* Bestechung
+* Aufgesetzter Schuss (Wurfwaﬀen)
+* Improvisierte Wurfwaffe
+* Leuchtgeschoss (Wurfwaﬀen)
+* Wiederkehr
 
 
 ## Fadengegenstände
