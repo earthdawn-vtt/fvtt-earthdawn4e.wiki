@@ -121,34 +121,34 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Akrobatischer Angriff
 * Gelände Verweigern
 * Tempo Kontrollieren
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Arkane Flüche
+* Verhexen
+* Psychometrie
+* Vergangenheitsberührung
+* Dämoneninterferenz
+* Mobile interferenz
+* Lippenlesen
+* Astrale Untersuchung
+* Ungeklärter Fall
+* Fotografisches Gedächtnis
+* Unterhaltungsgedächtnis
+* Absichten Einschätzen
+* Vergifteter Einfluss
+* Zauber Absorbieren
+* Das Ist Für Mich
+* Grossartiger Auftritt
+* Geist Entdecken (Elementarismus)
+* Geist Entdecken (Geisterbeschwörung)
+* Geist Entdecken (Kundschafterweben)
+* Geistrüstung ✔️ 
+* Ritual des Lehrergeistes
+* Stärke der Bronze
+* Stärke des Eisens
+* Stärke des Stahls
+* Wahres Element Entdecken (Elementarismus)
+* Wahres Element Entdecken (Fadenschmieden)
+* Wahres Element Entdecken (Kundschafterweben)
+* Wahres Element Ernten
 * 
 * 
 * 
