@@ -112,3 +112,117 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * zweiter zauber ✔️
 * Ätherwaffe ✔️
 * Üble wunde ✔️
+
+## Fertigkeiten
+
+## Kniffe
+* Tierbeherrschung
+* Akrobatische Erholung
+* Akrobatischer Angriff
+* Gelände Verweigern
+* Tempo Kontrollieren
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+
+## Fadengegenstände
+
+## Manöver
+
+## Kräfte
+
+## Akteure
