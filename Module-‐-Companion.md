@@ -390,6 +390,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
 * Jaws of Winter ✅ 
 * Limitless Empathic Sense ✅ 
+* Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
 * Misty Vortex [#3613](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3613)
 * Multitude of Snakes ✅
@@ -481,9 +482,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Scorpion, Bonecracker (Adult) ✅ 
 * Scorpion, Bonecracker (Nymph) ✅ 
 * Scorpion, Nightwisp ✅ 
-* 
-* 
-* 
+* Simargl ✅ 
+* Skulk ✅ 
+* Snowbird ✅ 
 * 
 * 
 * 
