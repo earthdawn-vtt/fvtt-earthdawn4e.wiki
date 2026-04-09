@@ -494,11 +494,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Tortoise, Inferno ✅ 
 * Triplicant ✅ 
 * Troll, Forest ✅ 
-* 
-* 
-* 
-* 
-* 
+* Ufghant, Adult ✅ 
+* Ufghant, Bull ✅ 
+* Viraas ✅ 
+* Wolf, Dire ✅ 
+* Wolf, Winter ✅ 
 * 
 * 
 * 
