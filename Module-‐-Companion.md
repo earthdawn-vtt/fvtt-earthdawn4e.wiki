@@ -321,6 +321,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
 * Crossing the Streams [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Crush [#3689](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3689)
 * Cut Free [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Destroy Item ✅
 * Dispelling Strike [#2567](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2567)
@@ -389,12 +390,13 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hypnosis Humming [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Immune to Poison [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
 * Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
-* Jaws of Winter ✅ 
+* Jaws of Winter ✅ (renamed and combined to Multiple Bite) 
 * Limitless Empathic Sense ✅ 
-* Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
+* Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
+* Many Hungry Mouths ✅ (renamed and combined to Multiple Bite)
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
 * Misty Vortex [#3613](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3613)
-* Multitude of Snakes ✅
+* Multitude of Snakes ✅ (renamed and combined to Multiple Bite)
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
 * Noxious Breath 
@@ -417,7 +419,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Silver Phantoms (see spell [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972))
 * Silver Shadow [#3621](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3621)
 * Sinkhole [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
-* Slashing Bite ✅ 
+* Slashing Bite ✅ (renamed and combined to Multiple Bite) 
 * Spin Web [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
@@ -427,6 +429,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Thunderstruck [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Tree Merge ✅ 
 * Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
+* Undead Horror Construct [#1849](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1849) to be removed once this is done
 * Undying
 * venomous Spit (see Spit Poison)
 * Water Stride ✅ 
@@ -499,8 +502,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Viraas ✅ 
 * Wolf, Dire ✅ 
 * Wolf, Winter ✅ 
-* 
-* 
+* Boneless ✅ 
+* Brute ✅ 
 * 
 * 
 * 
