@@ -311,6 +311,7 @@ In general all Talents are created and ready to use. If there is a link associat
 
 ## Maneuver
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
+* Agony [#3691](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3691)
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
@@ -329,6 +330,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Explosion! [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Feel the Burn [#3594](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3594)
 * Flesh Rend [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553), [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
+* Fight or Flight [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Goad [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Grab and Swallow ✅ 
 * Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595)
@@ -338,10 +340,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
 * Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598
 * Setup [#3599](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3599)
+* Stagger [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679). [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Swallow Whole ✅ 
 * Switch [#3600](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3600)
 * Tail Frenzy [#3601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3601)
 * Too Much Effort [#3602](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3602)
+* Trapped in the Dream [#2971](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2971)
 * Tree Spike
 * Vicious Bite --> same as Flesh Rend
 * Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
@@ -366,16 +370,19 @@ In general all Talents are created and ready to use. If there is a link associat
 * Dispel Magic (see Talent)
 * Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
 * Disturbing Number of Eyes and Tentacles [#3360](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3360)
+* Dual Strike [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#3260](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3260)
 * Earth Shudder [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Easily Discouraged [#3606](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3606)
 * Electrical Discharge ✅ 
 * Empathic Bond [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Explosive Fire Breath [#3682](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3682)
+* Eyes in the Back of Their Head [#3314](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3314)
 * Fetid Flesh [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#3233](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3233)
 * Fingers of Wind ✅ 
 * Fire Breathing [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Fire Trail ✅
-* Flashing Mandibles ✅  
+* Flashing Mandibles ✅ to combine with other multi attack options ❗ 
+* Flashing Blades [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Fluid Movement [#3573](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3573), [#3574](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3574), [#3575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3575), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576),
 * Fog Cloud [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
 * Freezing Breath [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
@@ -390,6 +397,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hypnosis Humming [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Immune to Poison [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
 * Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* lllusory Horror ✅ 
 * Jaws of Winter ✅ (renamed and combined to Multiple Bite) 
 * Limitless Empathic Sense ✅ 
 * Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
@@ -399,6 +407,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Multitude of Snakes ✅ (renamed and combined to Multiple Bite)
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
+* Night Terrors [#3690](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3690)
 * Noxious Breath 
 * Oral Fixation ✅ 
 * Pack Tactics [#3614](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3614)
@@ -504,9 +513,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wolf, Winter ✅ 
 * Boneless ✅ 
 * Brute ✅ 
-* 
-* 
-* 
+* Deathless Reaver ✅ 
+* Dil‘kava ✅ 
+* Dreamer ✅ 
 * 
 * 
 * 
