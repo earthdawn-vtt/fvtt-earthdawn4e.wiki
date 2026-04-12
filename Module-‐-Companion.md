@@ -548,8 +548,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ghoul, Pestilent ✅ 
 * Gloomwing ✅ 
 * Grotesques ✅ 
-* Kaer Crawler
-* Mournguard
+* Kaer Crawler ✅ 
+* Mournguard ✅ 
 * Nightwist
 * Nightworm
 * Norikot
