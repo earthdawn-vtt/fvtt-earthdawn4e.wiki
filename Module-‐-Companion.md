@@ -343,6 +343,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ignition [#3260](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3260)
 * Inject Poison [#3332](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3332)
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
+* Looking Upon Madness ✅ 
 * Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598)
 * Pollute Matrix [#3698](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3698)
 * Searing Lash [#3694](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3694)
@@ -371,6 +372,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Blood of Death's Sea [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
 * Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
 * Cinderskin [#3692](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3692)
+* Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
@@ -414,7 +416,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * lllusory Horror ✅ 
 * Jaws of Winter ✅ (renamed and combined to Multiple Bite) 
 * Limitless Empathic Sense ✅ 
-* Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
+* Long Entangling Extremity [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
+* Malleable Form [#3707](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3707)
 * Many Hungry Mouths ✅ (renamed and combined to Multiple Bite)
 * Miasma of Corruption [#3699](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3699)
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
@@ -544,7 +547,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Flesh Beast ✅ 
 * Ghoul, Pestilent ✅ 
 * Gloomwing ✅ 
-* Grotesques
+* Grotesques ✅ 
 * Kaer Crawler
 * Mournguard
 * Nightwist
