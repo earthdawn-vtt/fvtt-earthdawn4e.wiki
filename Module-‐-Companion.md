@@ -337,6 +337,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Goad [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Grab and Swallow ✅ 
 * Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595)
+* Hemorrhaging Blood [#3703](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3703)
 * Horrible Burns [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Hot stuff coming Through [#3596](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3596)
 * Ignition [#3260](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3260)
@@ -353,6 +354,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Too Much Effort [#3602](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3602)
 * Trapped in the Dream [#2971](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2971)
 * Tree Spike
+* Unending Tears [#3704](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3704)
 * Vicious Bite --> same as Flesh Rend
 * Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
 * Zapped! [#3604](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3604)
@@ -362,6 +364,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Aquatic Nature ✅ 
 * Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
 * Astral Wake [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Aura of Dejection [#3701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3701)
 * Battle Bellow (see talent)
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
@@ -448,6 +451,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Tactics see talent ([#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635))
+* Tears of Blood [#3702](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3702)
 * Thorns [#3270](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3270)
 * Threshing Bite [#3622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3622)
 * Thunderstruck [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
@@ -539,7 +543,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Fire Wraith ✅ 
 * Flesh Beast ✅ 
 * Ghoul, Pestilent ✅ 
-* Gloomwing
+* Gloomwing ✅ 
 * Grotesques
 * Kaer Crawler
 * Mournguard
