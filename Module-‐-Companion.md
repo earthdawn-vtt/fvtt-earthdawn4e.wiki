@@ -319,6 +319,7 @@ In general all Talents are created and ready to use. If there is a link associat
 [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Bone Breaker --> Replaced by Flesh Rend
 * Brittle [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589), [#3592](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3592)
+* Capture Nightwist ✅ 
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
 * Corrupt Enchantment [#3696](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3696)
@@ -341,6 +342,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Horrible Burns [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Hot stuff coming Through [#3596](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3596)
 * Ignition [#3260](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3260)
+* Infest Pattern ✅ 
 * Inject Poison [#3332](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3332)
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
 * Looking Upon Madness ✅ 
@@ -389,6 +391,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Easily Discouraged [#3606](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3606)
 * Electrical Discharge ✅ 
 * Empathic Bond [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
+* Enemy within ✅ 
 * Explosive Fire Breath [#3682](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3682)
 * Eyes in the Back of Their Head [#3314](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3314)
 * Feast of Suffering [#3693](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3693)
@@ -550,7 +553,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Grotesques ✅ 
 * Kaer Crawler ✅ 
 * Mournguard ✅ 
-* Nightwist
+* Nightwist ✅ 
 * Nightworm
 * Norikot
 * Shadow
