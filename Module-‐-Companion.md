@@ -361,6 +361,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Already Blind [#3255](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3255)
 * Aquatic Nature ✅ 
 * Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
+* Astral Wake [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Battle Bellow (see talent)
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
@@ -412,13 +413,15 @@ In general all Talents are created and ready to use. If there is a link associat
 * Limitless Empathic Sense ✅ 
 * Long Tongue [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
 * Many Hungry Mouths ✅ (renamed and combined to Multiple Bite)
+* Miasma of Corruption [#3699](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3699)
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
 * Misty Vortex [#3613](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3613)
 * Multitude of Snakes ✅ (renamed and combined to Multiple Bite)
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
 * Night Terrors [#3690](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3690)
-* Noxious Breath 
+* Noxious Breath ❓ 
+* Oh, Just shut up! [#3700](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3700)
 * Oral Fixation ✅ 
 * Pack Tactics [#3614](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3614)
 * Petrifying Gaze [#3615](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3615)
@@ -428,6 +431,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Razor Boar Frenzy [#3681](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3681)
 * Razor Claws [#3280](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3280)
 * Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
+* Ray of Corruption [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
 * Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 * Resist Cold [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
@@ -528,42 +532,40 @@ In general all Talents are created and ready to use. If there is a link associat
 * Deathless Reaver ✅ 
 * Dil‘kava ✅ 
 * Dreamer ✅ 
+* Ehrlgren, Robiech ✅ 
+* Erhlgren, Draamf ✅ 
+* Erhlgren, Kaschrek ✅ 
+* Erhlgren, Kruhz ✅ 
 * Fire Wraith ✅ 
 * Flesh Beast ✅ 
-* Ehrlgren, Robiech ✅ 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Ghoul, Pestilent ✅ 
+* Gloomwing
+* Grotesques
+* Kaer Crawler
+* Mournguard
+* Nightwist
+* Nightworm
+* Norikot
+* Shadow
+* Skullfiend
+* Spectral Child
+* Umbral Stalker
+* Wind Hag
+* Wretched Imp
+* Bloatform, Greater
+* Bloodshaper
+* Crystal Entity, Greater
+* Gharmek, Greater
+* Gnasher, Crackjaw
+* Gnasher, Deepcrawler
+* Gnasher, Gravetail
+* Gnasher, Gyre
+* Gnasher, Slitherhorn
+* Gnasher, Spikestalker
+* Miseryworm
+* Slipshade, Greater
+* Wingflayer, Greater
+* Wormskull, Greater
+
+## Masks
 
