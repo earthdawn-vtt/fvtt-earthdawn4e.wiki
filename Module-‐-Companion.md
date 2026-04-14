@@ -311,6 +311,7 @@ In general all Talents are created and ready to use. If there is a link associat
 
 ## Maneuver
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
+* Agonizing Wound ✅ 
 * Agony [#3691](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3691)
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
@@ -449,6 +450,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Mystic Pursuit ✅ 
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
+* Netherwalk [#2702](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2702)
 * Night Terrors [#3690](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3690)
 * Nightworm Silk [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
 * Noxious Breath ❓ 
@@ -595,7 +597,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spectral Child ✅ 
 * Umbral Stalker ✅ 
 * Wind Hag ✅ 
-* Wretched Imp
+* Wretched Imp ✅ 
 * Bloatform, Greater
 * Bloodshaper
 * Crystal Entity, Greater
