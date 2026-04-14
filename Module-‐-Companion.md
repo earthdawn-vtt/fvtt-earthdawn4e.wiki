@@ -319,6 +319,7 @@ In general all Talents are created and ready to use. If there is a link associat
 [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Bone Breaker --> Replaced by Flesh Rend
 * Brittle [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589), [#3592](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3592)
+* Broken Heart [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Capture Nightwist ✅ 
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
@@ -336,6 +337,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Flesh Rend [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553), [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Fight or Flight [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Goad [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Ghostly Attack ✅ 
 * Grab and Swallow ✅ 
 * Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595)
 * Hemorrhaging Blood [#3703](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3703)
@@ -345,7 +347,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Infest Pattern ✅ 
 * Inject Poison [#3332](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3332)
 * Just a Bite ✅ 
+* Just Unnerving [#3721](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3721)
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
+* Lockjaw [#3722](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3722)
 * Looking Upon Madness ✅ 
 * Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598)
 * Plunge into Darkness [#3717](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3717)
@@ -353,6 +357,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Searing Lash [#3694](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3694)
 * Setup [#3599](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3599)
 * Shadow Pin [#3718](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3718)
+* Spectral Empathy (Opponent) ✅ 
 * Stagger [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679). [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Swallow Whole ✅ 
 * Switch [#3600](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3600)
@@ -378,6 +383,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
 * Cinderskin [#3692](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3692)
 * Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
+* Constrict Heart ✅ 
+* Comforting Embrace [#3723](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3723)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
@@ -434,6 +441,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Mist Form [#3612](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3612)
 * Misty Vortex [#3613](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3613)
 * Multitude of Snakes ✅ (renamed and combined to Multiple Bite)
+* Mystic Pursuit ✅ 
 * Nature's Fury [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Nature's Guardian (that's roleplaying)
 * Night Terrors [#3690](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3690)
@@ -464,6 +472,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Silver Shadow [#3621](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3621)
 * Sinkhole [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Slashing Bite ✅ (renamed and combined to Multiple Bite) 
+* Soul Aim [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Soul Mark ✅ 
 * Source of Corruption [#3695](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3695)
 * Spin Web [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
@@ -471,12 +481,14 @@ In general all Talents are created and ready to use. If there is a link associat
 * Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Tactics see talent ([#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635))
 * Tears of Blood [#3702](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3702)
+* Terrorizing Scream ✅ 
 * Thorns [#3270](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3270)
 * Threshing Bite [#3622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3622)
 * Thunderstruck [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Tree Merge ✅ 
 * Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
 * Two-Dimensional [#3715](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3715)
+* Typhoon of Skulls [#2850](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2850)
 * Undead Horror Construct [#1849](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1849) to be removed once this is done
 * Undying ❓ 
 * Unnatural Movement ✅ 
@@ -571,8 +583,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Nightworm ✅ 
 * Norikot ✅ 
 * Shadow ✅ 
-* Skullfiend
-* Spectral Child
+* Skullfiend ✅ 
+* Spectral Child ✅ 
 * Umbral Stalker
 * Wind Hag
 * Wretched Imp
