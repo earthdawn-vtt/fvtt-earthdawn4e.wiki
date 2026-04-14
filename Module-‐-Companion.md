@@ -390,6 +390,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
 * Constrict Heart ✅ 
 * Comforting Embrace [#3723](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3723)
+* Corrupt Counter
+* Corrupt Thread
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
@@ -399,6 +401,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Difficult Terrain [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Digest [#3296](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3296)
 * Dispel Magic (see Talent)
+* Distorted Will [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937) 
 * Distract [#2568](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2568)
 * Disturbing Number of Eyes and Tentacles [#3360](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3360)
 * Dual Strike [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#3260](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3260)
@@ -598,7 +601,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Umbral Stalker ✅ 
 * Wind Hag ✅ 
 * Wretched Imp ✅ 
-* Bloatform, Greater
+* Bloatform, Greater ✅ 
 * Bloodshaper
 * Crystal Entity, Greater
 * Gharmek, Greater
