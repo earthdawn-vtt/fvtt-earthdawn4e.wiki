@@ -585,7 +585,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Shadow ✅ 
 * Skullfiend ✅ 
 * Spectral Child ✅ 
-* Umbral Stalker
+* Umbral Stalker ✅ 
 * Wind Hag
 * Wretched Imp
 * Bloatform, Greater
