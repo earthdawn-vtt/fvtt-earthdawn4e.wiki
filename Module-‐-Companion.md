@@ -316,6 +316,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
+* Bloodied Vision
 * Blistering Wounds [#3590](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3590),
 [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Bone Breaker --> Replaced by Flesh Rend
@@ -377,6 +378,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Already Blind [#3255](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3255)
 * Aquatic Nature ✅ 
 * Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
+* Astral Nature ✅ 
 * Astral Wake [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Aura of Dejection [#3701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3701)
 * Battle Bellow (see talent)
@@ -384,14 +386,18 @@ In general all Talents are created and ready to use. If there is a link associat
 * Blind ✅ 
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
+* Blood Boil ✅ 
 * Blood of Death's Sea [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
+* Bloodshape ✅ 
+* Blood Sweat and Tears [#3729](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3729)
 * Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
 * Cinderskin [#3692](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3692)
 * Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
 * Constrict Heart ✅ 
 * Comforting Embrace [#3723](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3723)
-* Corrupt Counter
-* Corrupt Thread
+* Corrupt Blood ✅ 
+* Corrupt Counter [#3727](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
+* Corrupt Thread [#3728](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
