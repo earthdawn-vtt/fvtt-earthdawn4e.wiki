@@ -380,6 +380,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Aura of Dejection [#3701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3701)
 * Battle Bellow (see talent)
 * Biting Wind [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Blind ✅ 
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
 * Blood of Death's Sea [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
@@ -434,6 +435,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Hypnosis Humming [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Immune to Poison [#3359](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3359)
 * Impossible Hide [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2679](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2679)
+* Inflict Suffering [#3726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3726)
 * lllusory Horror ✅ 
 * Jaws of Winter ✅ (renamed and combined to Multiple Bite) 
 * Limitless Empathic Sense ✅ 
