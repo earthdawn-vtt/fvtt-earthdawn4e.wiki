@@ -359,12 +359,14 @@ In general all Talents are created and ready to use. If there is a link associat
 * Shadow Pin [#3718](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3718)
 * Spectral Empathy (Opponent) ✅ 
 * Stagger [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679). [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Steal Breath [#3724](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3724)
 * Swallow Whole ✅ 
 * Switch [#3600](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3600)
 * Tail Frenzy [#3601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3601)
+* Take Her Breath Aways [#3725](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3725) 
 * Too Much Effort [#3602](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3602)
 * Trapped in the Dream [#2971](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2971)
-* Tree Spike
+* Tree Spike ❓ 
 * Unending Tears [#3704](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3704)
 * Vicious Bite --> same as Flesh Rend
 * Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
@@ -377,6 +379,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral Wake [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Aura of Dejection [#3701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3701)
 * Battle Bellow (see talent)
+* Biting Wind [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Blinding Spit [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Blizzard [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#2914](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2914)
 * Blood of Death's Sea [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
@@ -461,8 +464,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ray of Corruption [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Reluctant Spirits [#3617](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3617)
 * Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
+* Resist Air [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Cold [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Fire [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
+* Resist Water [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Scalding Vapor [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#3618](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3618)
 * Sensitivity to Light [#3716](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3716)
 * Shadowed Claws [#3714](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3714)
@@ -485,6 +490,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Thorns [#3270](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3270)
 * Threshing Bite [#3622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3622)
 * Thunderstruck [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Torturous Hail [#2915](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2915), [#2914](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2914)
 * Tree Merge ✅ 
 * Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
 * Two-Dimensional [#3715](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3715)
