@@ -328,6 +328,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
 * Corrupt Enchantment [#3696](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3696)
+* Corrupted Wound [#3747](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3747)
 * Crossing the Streams [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Crush [#3689](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3689)
 * Cut Free [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
@@ -345,6 +346,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Ghostly Attack ✅ 
 * Grab and Swallow ✅ 
 * Grab and Take Off [#3595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3595)
+* Hello Darkness, My Old Friend ✅ 
 * Hemorrhaging Blood [#3703](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3703)
 * Horrible Burns [#3591](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3591)
 * Hot stuff coming Through [#3596](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3596)
@@ -354,9 +356,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Just a Bite ✅ 
 * Just Unnerving [#3721](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3721)
 * Lead the Attack [#3597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3597)
+* Life Siphon [#3744](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3744)
 * Lockjaw [#3722](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3722)
 * Looking Upon Madness ✅ 
 * Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598)
+* Oh, You Look Hungry ✅ 
 * Pattern Bleed [#3735](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3735)
 * Plunge into Darkness [#3717](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3717)
 * Pollute Matrix [#3698](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3698)
@@ -374,6 +378,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Too Much Effort [#3602](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3602)
 * Trapped in the Dream [#2971](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2971)
 * Tree Spike ❓ 
+* Trip [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Unending Tears [#3704](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3704)
 * Vicious Bite --> same as Flesh Rend
 * Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
@@ -397,6 +402,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Bloodshape ✅ 
 * Blood Sweat and Tears [#3729](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3729)
 * Blood Vigor [#2601](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2601)
+* Cause Doubt [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
 * Cinderskin [#3692](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3692)
 * Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
 * Constrict Heart ✅ 
@@ -480,9 +486,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Pack Tactics [#3614](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3614)
 * Petrifying Gaze [#3615](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3615)
 * Physical Nature ✅ 
+* Piercing Cacophony [#3746](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3746)
 * Poison Slick [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Possession [#3713](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3713)
 * Purity’s Heart [#2595](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2595)
+* Ravenous [#3745](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3745)
 * Razor Boar Frenzy [#3681](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3681)
 * Razor Claws [#3280](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3280)
 * Razor Hide  [#3616](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3616)
@@ -496,6 +504,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Scalding Vapor [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#3618](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3618)
 * Sensitivity to Light [#3716](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3716)
 * Shadowed Claws [#3714](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3714)
+* Shades of Fear ✅ 
 * Sidereal Blessing [#3619](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3619)
 * Silver Figure ✅ 
 * Silver Phantoms (see spell [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972))
@@ -533,6 +542,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Weakness [#3686](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3686)
 * Wicked Barb [#3743](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3743)
 * Wing Blast [#3680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3680)
+* Wither Away ✅ 
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
 ## Actors
