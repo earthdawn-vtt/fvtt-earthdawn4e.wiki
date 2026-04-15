@@ -313,6 +313,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
 * Agonizing Wound ✅ 
 * Agony [#3691](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3691)
+* Armor Piercing --> assign multiple maneuver usage
 * Avoid the Pointy Bits [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Been Burned Before  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
 * Blind the Eyes!  [#3389](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3389)
@@ -442,6 +443,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Freezing Winds [#3607](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3607)
 * Frozen Ground [#2915](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2915)
 * Gathering Shadows similar to [#3371](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3371), [#3712](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3712)
+* Grinding Teeth [#3740](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3740)
 * Go With the Flow ✅ 
 * Grasping Limbs [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817)
 * Grasping Tentacles [#3608](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3608)
@@ -509,6 +511,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Spit Silk [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Static Discharge [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Stolen Vitality [#3742](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3742)
 * Tactics see talent ([#2635](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2635))
 * Tears of Blood [#3702](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3702)
 * Terrorizing Scream ✅ 
@@ -520,6 +523,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Twilight Form [#3623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3623)
 * Two-Dimensional [#3715](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3715)
 * Typhoon of Skulls [#2850](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2850)
+* Ultrasonic Moan [#3741](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3741)
 * Undead Horror Construct [#1849](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1849) to be removed once this is done
 * Undying ❓ 
 * Undead Puppeteer [#3737](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3737)
@@ -527,6 +531,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * venomous Spit (see Spit Poison)
 * Water Stride ✅ 
 * Weakness [#3686](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3686)
+* Wicked Barb [#3743](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3743)
 * Wing Blast [#3680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3680)
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
