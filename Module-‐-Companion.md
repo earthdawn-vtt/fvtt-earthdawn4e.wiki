@@ -322,6 +322,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Bone Breaker --> Replaced by Flesh Rend
 * Brittle [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589), [#3592](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3592)
 * Broken Heart [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Cadaver Flesh [#3738](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3738)
 * Capture Nightwist ✅ 
 * Chill to the Bone ✅ 
 * Chilling Strike ✅ 
@@ -333,6 +334,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Dislodge Crystal [#3697](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3697)
 * Destroy Item ✅
 * Dispelling Strike [#2567](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2567)
+* Eject Spell ✅ 
 * Ethereal Attack [#3593](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3593)
 * Explosion! [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#3384](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3384)
 * Feel the Burn [#3594](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3594)
@@ -354,8 +356,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Lockjaw [#3722](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3722)
 * Looking Upon Madness ✅ 
 * Misty Strike [#3598](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3598)
+* Pattern Bleed [#3735](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3735)
 * Plunge into Darkness [#3717](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3717)
 * Pollute Matrix [#3698](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3698)
+* Rupture Magic ✅ 
 * Searing Lash [#3694](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3694)
 * Setup [#3599](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3599)
 * Shadow Pin [#3718](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3718)
@@ -381,6 +385,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral Nature ✅ 
 * Astral Wake [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Aura of Dejection [#3701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3701)
+* Baseline Subtraction ✅ 
 * Battle Bellow (see talent)
 * Biting Wind [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Blind ✅ 
@@ -395,13 +400,16 @@ In general all Talents are created and ready to use. If there is a link associat
 * Confounding Appearance [#3705](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3705)
 * Constrict Heart ✅ 
 * Comforting Embrace [#3723](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3723)
+* Corrosive Fluid [#3739](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3739)
 * Corrupt Blood ✅ 
 * Corrupt Counter [#3727](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
 * Corrupt Thread [#3728](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
+* Crystallize Thread [#3732](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3732)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Dead Fall [#3294](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3294), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
+* Dead Zone [#3736](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3736)
 * Deafening Cry [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Debilitating Cold [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 * Difficult Terrain [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
@@ -416,6 +424,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Electrical Discharge ✅ 
 * Empathic Bond [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Enemy within ✅ 
+* Empower Undead ✅ 
 * Ethereal Darkness [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Explosive Fire Breath [#3682](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3682)
 * Eyes in the Back of Their Head [#3314](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3314)
@@ -450,6 +459,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Jaws of Winter ✅ (renamed and combined to Multiple Bite) 
 * Limitless Empathic Sense ✅ 
 * Long Entangling Extremity [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817) --> to be combined with Grasping Limbs
+* Magic Twist [#3733](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3733)
 * Malleable Form [#3707](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3707)
 * Many Hungry Mouths ✅ (renamed and combined to Multiple Bite)
 * Miasma of Corruption [#3699](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3699)
@@ -489,10 +499,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Silver Phantoms (see spell [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972))
 * Silver Shadow [#3621](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3621)
 * Sinkhole [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
+* Skewered ✅ 
 * Slashing Bite ✅ (renamed and combined to Multiple Bite) 
 * Soul Aim [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Soul Mark ✅ 
 * Source of Corruption [#3695](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3695)
+* Spell Backlash [#3734](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3734)
 * Spin Web [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Spit Poison [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909)
 * Spit Silk [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
@@ -510,6 +522,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Typhoon of Skulls [#2850](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2850)
 * Undead Horror Construct [#1849](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1849) to be removed once this is done
 * Undying ❓ 
+* Undead Puppeteer [#3737](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3737)
 * Unnatural Movement ✅ 
 * venomous Spit (see Spit Poison)
 * Water Stride ✅ 
