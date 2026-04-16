@@ -639,8 +639,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Bloodshaper ✅ 
 * Crystal Entity, Greater ✅ 
 * Gharmek, Greater ✅ 
-* Gnasher, Crackjaw
-* Gnasher, Deepcrawler
+* Gnasher, Crackjaw ✅ 
+* Gnasher, Deepcrawler ✅ 
 * Gnasher, Gravetail
 * Gnasher, Gyre
 * Gnasher, Slitherhorn
@@ -652,3 +652,5 @@ In general all Talents are created and ready to use. If there is a link associat
 
 ## Masks
 * Astral - Awakened ✅ 
+* Astral - Empyrean ✅ 
+* Astral - Ethereal ✅ 
