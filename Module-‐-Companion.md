@@ -636,8 +636,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wind Hag ✅ 
 * Wretched Imp ✅ 
 * Bloatform, Greater ✅ 
-* Bloodshaper
-* Crystal Entity, Greater
+* Bloodshaper ✅ 
+* Crystal Entity, Greater ✅ 
 * Gharmek, Greater
 * Gnasher, Crackjaw
 * Gnasher, Deepcrawler
