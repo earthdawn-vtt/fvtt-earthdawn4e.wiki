@@ -643,7 +643,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Gnasher, Deepcrawler ✅ 
 * Gnasher, Gravetail ✅ 
 * Gnasher, Gyre ✅ 
-* Gnasher, Slitherhorn
+* Gnasher, Slitherhorn ✅ 
 * Gnasher, Spikestalker
 * Miseryworm
 * Slipshade, Greater
