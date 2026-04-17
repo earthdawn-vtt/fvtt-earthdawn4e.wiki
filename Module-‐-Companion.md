@@ -641,8 +641,8 @@ In general all Talents are created and ready to use. If there is a link associat
 * Gharmek, Greater ✅ 
 * Gnasher, Crackjaw ✅ 
 * Gnasher, Deepcrawler ✅ 
-* Gnasher, Gravetail
-* Gnasher, Gyre
+* Gnasher, Gravetail ✅ 
+* Gnasher, Gyre ✅ 
 * Gnasher, Slitherhorn
 * Gnasher, Spikestalker
 * Miseryworm
