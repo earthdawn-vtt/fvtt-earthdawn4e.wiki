@@ -645,7 +645,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Gnasher, Gyre ✅ 
 * Gnasher, Slitherhorn ✅ 
 * Gnasher, Spikestalker ✅ 
-* Miseryworm
+* Miseryworm ✅ 
 * Slipshade, Greater
 * Wingflayer, Greater
 * Wormskull, Greater
