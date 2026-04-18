@@ -646,9 +646,9 @@ In general all Talents are created and ready to use. If there is a link associat
 * Gnasher, Slitherhorn ✅ 
 * Gnasher, Spikestalker ✅ 
 * Miseryworm ✅ 
-* Slipshade, Greater
-* Wingflayer, Greater
-* Wormskull, Greater
+* Slipshade, Greater ✅ 
+* Wingflayer, Greater ✅ 
+* Wormskull, Greater ✅ 
 
 ## Masks
 * Astral - Awakened ✅ 
