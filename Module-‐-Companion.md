@@ -654,3 +654,70 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral - Awakened ✅ 
 * Astral - Empyrean ✅ 
 * Astral - Ethereal ✅ 
+* Cadaverous - Major
+* Cadaverous - Minor
+* Cadaverous - Moderate
+* Corrupted - Aberrant
+* Corrupted - Gruesome
+* Corrupted - Horrifying
+* Elemental - Air Attuned
+* Elemental - Air Imbued
+* Elemental - Air Infused
+* Elemental - Cold Attuned
+* Elemental - Cold Imbued
+* Elemental - Cold Infused
+* Elemental - Crystal Attuned
+* Elemental - Crystal Imbued
+* Elemental - Crystal Infused
+* Elemental - Earth Attuned
+* Elemental - Earth Imbued
+* Elemental - Earth Infused
+* Elemental - Fire Attuned
+* Elemental - Fire Imbued
+* Elemental - Fire Infused
+* Elemental - Metal Attuned
+* Elemental - Metal Imbued
+* Elemental - Metal Infused
+* Elemental - Storm Attuned
+* Elemental - Storm Imbued
+* Elemental - Storm Infused
+* Elemental - Water Attuned
+* Elemental - Water Imbued
+* Elemental - Water Infused
+* Elemental - Wood Attuned
+* Elemental - Wood Imbued
+* Elemental - Wood Infused
+* Elite Mount
+* Fast - Fleet
+* Fast - Quicksilver
+* Fast - Swift
+* Leader - Chief
+* Leader - Warlord
+* Pack Tactics - Soldier
+* Pack Tactics - Myrmidon
+* Pack Tactics - Phalanx
+* Poisonous - Noxious
+* Poisonous - Toxic
+* Poisonous - Venomous
+* Size - Child
+* Size - Huge
+* Size - Infant
+* Size - Large
+* Size - Massive
+* Size - Small
+* Skeletal - Bony
+* Skeletal - Gaunt
+* Skeletal - Petrified
+* Spell-Draining - Major
+* Spell-Draining - Minor
+* Spell-Draining - Moderate
+* Stealthy - Cloaked
+* Stealthy - Shadow
+* Stealthy - Shrouded
+* Strong - Deformed
+* Strong - Grotesque
+* Strong - Monstrous
+* Undead - Fresh
+* Undead - Putrefied
+* Undead - Rancid
+* Undead - Rotten
