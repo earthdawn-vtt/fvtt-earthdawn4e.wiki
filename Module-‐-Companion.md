@@ -654,12 +654,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Astral - Awakened ✅ 
 * Astral - Empyrean ✅ 
 * Astral - Ethereal ✅ 
-* Cadaverous - Major
-* Cadaverous - Minor
-* Cadaverous - Moderate
-* Corrupted - Aberrant
-* Corrupted - Gruesome
-* Corrupted - Horrifying
+* Cadaverous - Major ✅ 
+* Cadaverous - Minor ✅ 
+* Cadaverous - Moderate ✅ 
+* Corrupted - Aberrant ✅ 
+* Corrupted - Gruesome ✅ 
+* Corrupted - Horrifying ✅ 
 * Elemental - Air Attuned
 * Elemental - Air Imbued
 * Elemental - Air Infused
