@@ -196,7 +196,11 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Transform [#3242](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3242)
 * Twinbolts [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 * Unnatural Life ✅ 
-* Vulnerability [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Air [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Earth [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Fire [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Water [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Wood [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
 * Water Movement ✅ 
 * Waterfall Slam (see talent)
 * web [#2785](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2785)
