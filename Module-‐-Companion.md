@@ -660,12 +660,12 @@ In general all Talents are created and ready to use. If there is a link associat
 * Corrupted - Aberrant ✅ 
 * Corrupted - Gruesome ✅ 
 * Corrupted - Horrifying ✅ 
-* Elemental - Air Attuned
-* Elemental - Air Imbued
-* Elemental - Air Infused
-* Elemental - Cold Attuned
-* Elemental - Cold Imbued
-* Elemental - Cold Infused
+* Elemental - Air Attuned [#3754](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754)
+* Elemental - Air Imbued [#3754](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754)
+* Elemental - Air Infused (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Cold Attuned ✅ 
+* Elemental - Cold Imbued [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Cold Infused [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
 * Elemental - Crystal Attuned
 * Elemental - Crystal Imbued
 * Elemental - Crystal Infused
