@@ -672,29 +672,29 @@ In general all Talents are created and ready to use. If there is a link associat
 * Elemental - Crystal Imbued [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760), (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
 * Elemental - Crystal Infused ✅ 
 * Elemental - Earth Attuned [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
-* Elemental - Earth Imbued [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
-* Elemental - Earth Infused
-* Elemental - Fire Attuned
-* Elemental - Fire Imbued
-* Elemental - Fire Infused
-* Elemental - Metal Attuned
-* Elemental - Metal Imbued
-* Elemental - Metal Infused
-* Elemental - Storm Attuned
-* Elemental - Storm Imbued
-* Elemental - Storm Infused
-* Elemental - Water Attuned
-* Elemental - Water Imbued
-* Elemental - Water Infused
-* Elemental - Wood Attuned
-* Elemental - Wood Imbued
-* Elemental - Wood Infused
-* Elite Mount
-* Fast - Fleet
-* Fast - Quicksilver
-* Fast - Swift
-* Leader - Chief
-* Leader - Warlord
+* Elemental - Earth Imbued [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762), (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Earth Infused [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
+* Elemental - Fire Attuned (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Fire Imbued (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Fire Infused [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Metal Attuned ✅ 
+* Elemental - Metal Imbued ✅ 
+* Elemental - Metal Infused ✅ 
+* Elemental - Storm Attuned ✅ 
+* Elemental - Storm Imbued (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755),  [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760) 
+* Elemental - Storm Infused (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755),  [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760)
+* Elemental - Water Attuned [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
+* Elemental - Water Imbued [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
+* Elemental - Water Infused [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
+* Elemental - Wood Attuned ✅ 
+* Elemental - Wood Imbued (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Wood Infused (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elite Mount [#3767](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3767)
+* Fast - Fleet [#3767](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3767)
+* Fast - Quicksilver [#3767](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3767)
+* Fast - Swift  [#3767](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3767)
+* Leader - Chief ✅ 
+* Leader - Warlord ✅ 
 * Pack Tactics - Soldier
 * Pack Tactics - Myrmidon
 * Pack Tactics - Phalanx
