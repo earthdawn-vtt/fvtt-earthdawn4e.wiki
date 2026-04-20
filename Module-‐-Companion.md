@@ -412,7 +412,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Corrupt Counter [#3727](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
 * Corrupt Thread [#3728](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3728)
 * Crossfire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
-* Crystal Shards [#2955](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2955)
+* Crystal Shards [#3759](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3759)
 * Crystallize Thread [#3732](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3732)
 * Dash Attack [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Dead Fall [#3294](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3294), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
@@ -499,8 +499,10 @@ In general all Talents are created and ready to use. If there is a link associat
 * Resistant to Horrors [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
 * Resist Air [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Cold [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
+* Resist Earth [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Fire [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Resist Water [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
+* Resist Wood [#3312](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3312); [#3359](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3359); [#3361](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3361)
 * Scalding Vapor [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203), [#2909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2909), [#3618](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3618)
 * Sensitivity to Light [#3716](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3716)
 * Shadowed Claws [#3714](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3714)
@@ -666,11 +668,11 @@ In general all Talents are created and ready to use. If there is a link associat
 * Elemental - Cold Attuned ✅ 
 * Elemental - Cold Imbued [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
 * Elemental - Cold Infused [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
-* Elemental - Crystal Attuned
-* Elemental - Crystal Imbued
-* Elemental - Crystal Infused
-* Elemental - Earth Attuned
-* Elemental - Earth Imbued
+* Elemental - Crystal Attuned ✅ 
+* Elemental - Crystal Imbued [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760), (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Elemental - Crystal Infused ✅ 
+* Elemental - Earth Attuned [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
+* Elemental - Earth Imbued [#3762](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3762)
 * Elemental - Earth Infused
 * Elemental - Fire Attuned
 * Elemental - Fire Imbued
