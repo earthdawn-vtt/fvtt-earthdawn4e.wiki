@@ -695,18 +695,18 @@ In general all Talents are created and ready to use. If there is a link associat
 * Fast - Swift  [#3767](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3767)
 * Leader - Chief ✅ 
 * Leader - Warlord ✅ 
-* Pack Tactics - Soldier
-* Pack Tactics - Myrmidon
-* Pack Tactics - Phalanx
-* Poisonous - Noxious
-* Poisonous - Toxic
-* Poisonous - Venomous
-* Size - Child
-* Size - Huge
-* Size - Infant
-* Size - Large
-* Size - Massive
-* Size - Small
+* Pack Tactics - Soldier ✅ 
+* Pack Tactics - Myrmidon (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Pack Tactics - Phalanx ✅ 
+* Poisonous - Noxious ❌ [#3770](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3770), (https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3754), [#3755](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3755)
+* Poisonous - Toxic ❌ [#3770](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3770)
+* Poisonous - Venomous ❌ [#3770](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3770)
+* Size - Child ✅
+* Size - Huge [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760)
+* Size - Infant ✅
+* Size - Large ✅ 
+* Size - Massive [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760)
+* Size - Small ✅
 * Skeletal - Bony
 * Skeletal - Gaunt
 * Skeletal - Petrified
