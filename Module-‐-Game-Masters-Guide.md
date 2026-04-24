@@ -334,6 +334,7 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Vulnerability to Water [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
 * Vulnerability to Wood [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
 
+## Maneuver
+* ❌ Removed Shocking Touch (now in the Compendium)
+
 ## Actors
-* Manticore
-* 
