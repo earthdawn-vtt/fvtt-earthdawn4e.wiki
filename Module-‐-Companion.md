@@ -368,6 +368,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Searing Lash [#3694](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3694)
 * Setup [#3599](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3599)
 * Shadow Pin [#3718](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3718)
+* Shocking Touch [#2937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2937)
 * Spectral Empathy (Opponent) ✅ 
 * Stagger [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679). [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Steal Breath [#3724](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3724)
