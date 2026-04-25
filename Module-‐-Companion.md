@@ -11,9 +11,9 @@ This module contains:
 * All Creatures and Horror from the Companion
 * All necessary powers
 
-Current version is V13.0.0
+Current version is V13.1.0
 
-## Changes with V13.1.0
+# Changes with V13.1.0
 
 The module now supports the new system ed4e. The old system will not get any further support.
 
@@ -725,3 +725,5 @@ In general all Talents are created and ready to use. If there is a link associat
 * Undead - Putrefied ✅ 
 * Undead - Rancid ✅ 
 * Undead - Rotten ✅ 
+
+# Changes with V13.1.1
