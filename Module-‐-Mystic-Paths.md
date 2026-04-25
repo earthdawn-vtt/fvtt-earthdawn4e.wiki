@@ -40,9 +40,9 @@ Only affecting the ed4e system.
 
 ## Talents
 * Ancient bonds [#3630](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3630)
-* Applied knowledge
-* Bane strike
-* Bear mark
+* Applied knowledge [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Bane strike ✅ 
+* Bear mark [#3777](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3777)
 * Body control
 * Brother of stone
 * Call of harrow
