@@ -43,10 +43,10 @@ Only affecting the ed4e system.
 * Applied knowledge [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Bane strike ✅ 
 * Bear mark [#3777](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3777)
-* Body control
-* Brother of stone
-* Call of harrow
-* Ch’tard dance
+* Body control [#3778](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3778)
+* Brother of stone ✅ 
+* Call of harrow [#2562](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2562)
+* Ch’tard dance [#3779](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3779)
 * Ch’tard pierce
 * Dance partner
 * Deliberate assault
