@@ -49,11 +49,11 @@ Only affecting the ed4e system.
 * Ch’tard dance [#3779](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3779)
 * Ch’tard pierce ✅ 
 * Dance partner [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
-* Deliberate assault
-* Dive attack
-* Earth bond
-* Earth speak
-* Earth walk
+* Deliberate assault [#3782](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3782)
+* Dive attack ✅ 
+* Earth bond [#2597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2597)
+* Earth speak ✅ 
+* Earth walk ✅ 
 * Edo dance
 * Edo sweep
 * Engaging dance
