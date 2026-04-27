@@ -47,8 +47,8 @@ Only affecting the ed4e system.
 * Brother of stone ✅ 
 * Call of harrow [#2562](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2562)
 * Ch’tard dance [#3779](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3779)
-* Ch’tard pierce
-* Dance partner
+* Ch’tard pierce ✅ 
+* Dance partner [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
 * Deliberate assault
 * Dive attack
 * Earth bond
