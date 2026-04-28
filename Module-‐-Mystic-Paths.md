@@ -54,12 +54,12 @@ Only affecting the ed4e system.
 * Earth bond [#2597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2597)
 * Earth speak ✅ 
 * Earth walk ✅ 
-* Edo dance
-* Edo sweep
-* Engaging dance
-* Expansive expertise
-* Fire eater
-* Fires of gahad
+* Edo dance [#3783](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3783)
+* Edo sweep [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Engaging dance [#3786](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3786)
+* Expansive expertise [#3787](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3787)
+* Fire eater ✅ 
+* Fires of gahad [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536)
 * Focused strike
 * Forest sense
 * Gaze into the abyss
