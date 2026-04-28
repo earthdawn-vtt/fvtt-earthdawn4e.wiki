@@ -60,19 +60,19 @@ Only affecting the ed4e system.
 * Expansive expertise [#3787](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3787)
 * Fire eater ✅ 
 * Fires of gahad [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536)
-* Focused strike
-* Forest sense
-* Gaze into the abyss
-* Guardian’s service
-* Horror stalker
-* Journeyman
-* Liberation
-* Liberator
-* Messenger
-* Morphism
-* Outcast
-* Patient resilience
-* Pilot Boat
+* Focused strike [#2326](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2326)
+* Forest sense ✅ 
+* Gaze into the abyss [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Guardian’s service [#3788](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3788)
+* Horror stalker ✅ 
+* Journeyman ✅ 
+* Liberation [#3789](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3789)
+* Liberator ✅ 
+* Messenger ✅ 
+* Morphism [#3790](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3790)
+* Outcast ✅ 
+* Patient resilience [#3791](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3791)
+* Pilot Boat ✅ 
 * Purge karma
 * Purification
 * Purifier
