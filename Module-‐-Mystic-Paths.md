@@ -73,19 +73,19 @@ Only affecting the ed4e system.
 * Outcast ✅ 
 * Patient resilience [#3791](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3791)
 * Pilot Boat ✅ 
-* Purge karma
-* Purification
-* Purifier
-* Read river
-* Rite of kho’pesh
-* Sailing
-* Scholar
-* Sense captive
-* Sense horrorspawn
-* Shatter will
-* Shivoavara dance
-* Shivoavara escalation
-* Shout of justice
+* Purge karma [#3320](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3320)
+* Purification [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
+* Purifier ✅ 
+* Read river ✅ 
+* Rite of kho’pesh [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
+* Sailing ✅
+* Scholar ✅
+* Sense captive ✅
+* Sense horrorspawn ✅
+* Shatter will ✅
+* Shivoavara dance [#3785](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3785), [#3786](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3786), [#3793](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3793)
+* Shivoavara escalation [#2574](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2574), [#3794](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3794)
+* Shout of justice [#3795](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3795)
 * Skora dance
 * Skora slam
 * Spirit covenant [#3629](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3629)
