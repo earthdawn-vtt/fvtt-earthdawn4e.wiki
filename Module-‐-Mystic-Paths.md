@@ -86,12 +86,12 @@ Only affecting the ed4e system.
 * Shivoavara dance [#3785](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3785), [#3786](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3786), [#3793](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3793)
 * Shivoavara escalation [#2574](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2574), [#3794](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3794)
 * Shout of justice [#3795](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3795)
-* Skora dance
-* Skora slam
+* Skora dance [#3785](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3785), [#3786](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3786)
+* Skora slam ✅ 
 * Spirit covenant [#3629](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3629)
-* Studied Counter
+* Studied Counter ✅ 
 * Summon (Beast Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
-* Swimming
+* Swimming [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Tail dance
 * Tail dancer
 * Tail spike
