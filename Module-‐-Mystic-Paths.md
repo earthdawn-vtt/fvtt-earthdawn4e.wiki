@@ -92,7 +92,7 @@ Only affecting the ed4e system.
 * Studied Counter ✅ 
 * Summon (Beast Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Swimming [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
-* Tail dance
+* Tail dance [#3797](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3797)
 * Tail dancer
 * Tail spike
 * Thread Weaving (Gauntlet Weaving) ✅ 
