@@ -93,19 +93,19 @@ Only affecting the ed4e system.
 * Summon (Beast Spirits) [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Swimming [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 * Tail dance [#3797](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3797)
-* Tail dancer
-* Tail spike
+* Tail dancer ✅ 
+* Tail spike ✅ 
 * Thread Weaving (Gauntlet Weaving) ✅ 
 * Thread Weaving (River Weaving) ✅ 
 * Thread Weaving (Sea Weaving) ✅ 
 * Thread Weaving (Shamanism) ✅ 
-* Tyranny’s ruin
-* Windmaster
-* Wing blitz
-* Wisdom of ages
-* Wood speak
-* Wood walk
-* Woodsman
+* Tyranny’s ruin [#3800](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3800)
+* Windmaster ✅ 
+* Wing blitz ✅ 
+* Wisdom of ages [#3801](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3801)
+* Wood speak ✅ 
+* Wood walk ✅ 
+* Woodsman ✅ 
 
 ## Skills
 * Bland Stride
