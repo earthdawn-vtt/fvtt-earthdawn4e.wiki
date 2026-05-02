@@ -134,6 +134,165 @@ Only affecting the ed4e system.
 * 
 * 
 
+## Knacks
+* Speed Kills
+* Speed Freak
+* I’m Not Done with You Yet
+* Can’t Catch Me
+* Sweeping Current
+* Wind Dance
+* Aerial Ace
+* Lector
+* Push Against the Horror
+* Clear View
+* Eavesdrop
+* Voices Carry
+* Expel Horror
+* Flames of Battle
+* Ka’tosh’s Challenge
+* Scorching Breath
+* Bear Corruption
+* Bitter Taste
+* Debilitating Harvest
+* Poisoned Harvest
+* Trace Horror
+* Font of Knowledge
+* Transcribe Document
+* Earth Brother
+* Earth Cloak
+* Earth Elemental Affinity
+* Earth Sense
+* Force of Stone
+* Resilience of Stone
+* Stability of Stone
+* Stone Flesh
+* Burning Strength
+* All Tied Up
+* Beautiful Assault
+* Dispersing Strike
+* Exploit Corruption
+* Lance Bloatform
+* Mold Baggi
+* Never Deceived
+* Pattern Recognition
+* Trap Horror
+* Double Cut
+* Ch’tard Strike
+* Ch’tard Sting
+* Ch’tard Heel Turn
+* Light as a Leaf
+* Race Through the Canopy
+* Cleansing Chill
+* Mending Frost
+* One with the Message
+* Deliberate Spellcasting
+* Disrupt Horror Power
+* Aggravating Assault
+* Buzz
+* Incite
+* Infuriate
+* Mosquito Bite
+* Bluffing Dive
+* Fearsome Dive
+* Connect with Earth’s Pattern
+* Earth Mending
+* Earth Slumber
+* Earth’s Avenger
+* Earth’s Bounty
+* Empower Purify
+* Shared Bond, Shared Blood
+* Wild Growth
+* Earth Armor
+* Stillness of Stone
+* Earth Awareness
+* Earth Dash
+* Earth Excursion
+* Stone Walk
+* Travel Through the Earth
+* Tremorsense
+* Edo Feather Step
+* Edo Trip
+* Inflame Passion
+* Leading the Dance
+* Prehensile Tail
+* Quick Step
+* Slow Dance
+* Inflame Passion
+* Captivity’s Mark
+* Sense Allegiance
+* Sense Manipulation
+* Sense Passion
+* Set Aside Your Bias
+* Slavery’s Mark
+* Take the Lead
+* Augment Ally’s Form
+* Mold Ally’s Form
+* Sculpt Ally’s Form
+* Courtesy Lessons
+* Group Alibi
+* Improvised Alibi
+* Well Connected
+* Investigative Expertise
+* Peer Review
+* Communal Gahad
+* Control Gahad
+* Harmony with Gahad
+* Harness Gahad
+* Restrain Gahad
+* Burning Intimidation
+* Heart Burn
+* Blazing Gahad
+* Burning for You
+* I’m Always Angry
+* Sense Passion
+* Share Gahad
+* Slow Burn
+* Stoking the Flames
+* Towering Inferno
+* Foliage Harassment
+* The Forest is My Sense
+* The Forest’s Grasp
+* Abyss Gazes Back
+* Shared Anger
+* Warming Laughter
+* All Tied Up
+* Beautiful Assault
+* Defend Against the Darkness
+* Dispersing Strike
+* Hunter Hunted
+* Knowledge is Power
+* Lance Bloatform
+* Mold Baggi
+* Never Deceived
+* Pattern Recognition
+* Stab at the Spawn
+* Strike the Darkness
+* Their Weakness is My Strength
+* Fiery Display
+* Altitude Inclined
+* Energy Reserves
+* Exposure Resistance
+* Iron Fortitude
+* Iron Perseverance
+* Tireless Spirit
+* Unflagging Endurance
+* Historian
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+
 ## Spells
 ### Circle 1
 * Alarm [#2879](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2879), [#2880](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2880)
