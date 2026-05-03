@@ -277,6 +277,279 @@ Only affecting the ed4e system.
 * Tireless Spirit
 * Unflagging Endurance
 * Historian
+* Skilled Versatility
+* Practiced Versatility
+* Applied Versatility
+* Free Mind
+* It Starts with a Spark
+* Sowing Dissent
+* Liberator’s Vengeance
+* Liberator’s Reprisal
+* Insurgency
+* Inquisition of Tyrants
+* Freedom Crusade
+* Blending In
+* Dreadsight
+* Lay of the Land
+* Blazing Glory
+* Crewmate’s Courage
+* Fuel My Fire
+* Outcast Stoicism
+* False Shackles
+* Hidden Uprising
+* Unchained Gang
+* Aerial Maneuver
+* Slippery Little Devil
+* Wind Dodge
+* Wind Slash
+* Bland Pleasantries
+* Faceless Messenger
+* Making the Rounds
+* Messenger’s Duty
+* Messenger’s Encouragement
+* Messenger’s Endurance
+* Messenger’s Perseverance
+* See the Message
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
