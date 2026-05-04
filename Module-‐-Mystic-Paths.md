@@ -135,9 +135,9 @@ Only affecting the ed4e system.
 * 
 
 ## Knacks
-* Abyss Gazes Back
-* Adaptive Form
-* Aerial Ace
+* Abyss Gazes Back [#3803](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3803)
+* Adaptive Form [#3804](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3804)
+* Aerial Ace [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805)
 * Aerial Maneuver
 * Aggravating Assault
 * Air Sailing
