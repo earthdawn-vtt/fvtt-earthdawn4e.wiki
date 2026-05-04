@@ -310,260 +310,199 @@ Only affecting the ed4e system.
 * Messenger’s Endurance
 * Messenger’s Perseverance
 * See the Message
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Adaptive Form
+* Divergent Form
+* Metamorphosis
+* Quick Shift
+* Versatile Form
+* Missile Path
+* Trail Blaze
+* Navigate Through the Earth
+* Horror Seeker
+* Orbiting Watcher
+* Outcast’s Honor
+* Outcast’s Redemption
+* Relentless OutcasT
+* Unbent Outcast
+* Unyielding Outcast
+* Brother of Stone
+* Fire Eater
+* Horror Stalker
+* Journeyman
+* Liberator
+* Messenger
+* Outcast
+* Purifier
+* Scholar
+* Tail Dancer
+* Windmaster
+* Woodsman
+* Brother of Stone Spells
+* Channel Fire
+* Learn Improved Spells
+* Liberator Spells
+* Messenger Spells
+* Purifier Spells
+* Scholar Spells
+* Woodsman Spells
+* Streetwise
+* Air Sailing
+* River Legs
+* Sailing
+* Sweeping Current
+* Focused Purification
+* Purifying Touch
+* Purifier’s Auspices
+* Purifier’s Retaliation
+* Purifier’s Touch
+* Purifier’s Vengeance
+* Tear Out the Root
+* Cryptic Cipher
+* Decipher Message
+* Empower Encrypt
+* Evocative Message
+* Hidden Message
+* Unbreakable Cipher
+* Undetectable Cipher
+* Veiled Cipher
+* Navigation
+* Consult with Colleagues
+* Librarian
+* Research Expertise
+* Embody Ka’tosh
+* Embracing Ka’tosh
+* Ka’tosh’s Rebuke
+* Tenacity of Ka’tosh
+* What Ka’tosh Demands
+* Air Sailing
+* Pilot Boat
+* Sea Legs
+* Sweeping Current
+* Critical Thinking
+* Mnemonics Master
+* Practical Learning
+* Sage’s Insight
+* Cast Net
+* Dragging Parry
+* Entangling Cloak
+* Tail Attack
+* Captivity’s Mark
+* Sense Allegiance
+* Sense Chattel
+* Sense Manipulation
+* Slavery’s Mark
+* Sense Corruption
+* Dancing in the Dark
+* Elusive Dancer
+* Shivoavara Spring
+* Shivoavara Strike
+* Shivoavara Swiftness
+* Cutting In
+* Iron Tail
+* Skora Defense
+* Skora Parry
+* Skora Slide
+* Steel Dance
+* Skora Stagger
+* Tail Sweep
+* Doublespeak
+* Doublethink
+* Fire Attunement
+* Lick Wounds
+* Pack Cover
+* Pack Strike
+* Sure-Footed
+* Wriggle
+* Spirit Team
+* Horror Tongue
+* Ambush Tactics
+* Bland Cloak
+* Bland Stride
+* Hidden Allies
+* Harden Heart
+* Binding Secrets
+* Binding Secrets (Ascher)
+* Binding Secrets (Chajakto)
+* Binding Secrets (Channa)
+* Binding Secrets (Cresk)
+* Binding Secrets (Firish)
+* Binding Secrets (Pirsis)
+* Binding Secrets (Pyre)
+* Binding Secrets (Questrel)
+* Binding Secrets (Thorned Maeris)
+* Binding Secrets (Yvns)
+* Quick Tail
+* Deep Diver
+* Improved Gills
+* Balanced Dance
+* Clear the Floor
+* Set the Tempo
+* Unfettered Dance
+* Ch’tard Stab
+* Course of the River
+* Edo Flick
+* River Dance
+* Shivoavara Advance
+* Skora Twist
+* Tail Defense
+* Tail Rush
+* Incite
+* Infuriate
+* Temper Spirit
+* Bribery
+* Craft Poison
+* Detect Spirit
+* Dive Mastery
+* Falling Rocks
+* Shifting Earth
+* Stone Shudder
+* Stone Strike
+* Strength of Bronze
+* Strength of Iron
+* Strength of Steel
+* Tail Defense
+* Wind Mastery
+* Wing Mastery
+* Greased Lightning
+* Hunter’s Strike
+* Track Astral Form
+* Trail Blaze
+* Hoard Blows
+* Shared Pain
+* Backslash
+* Wastelander
+* Annoying Little... 
+* Death From Above
+* Maz-Shyera-tis
+* Never Alone
+* Shyera-tis
+* Windmaster Technique
+* Windmaster Training
+* Windmaster’s Advantage
+* Windmaster’s Dance
+* Windmaster’s Resilience
+* Share Wood Skin
+* Wood Blend
+* Wood Wings
+* Enemy of the Court
+* Leaf on the Wind
+* Light as a Leaf
+* Race Through the Canopy
+* The Forest Knows My Feet
+* The Forest Knows My Friends
+* Traverse Forest
+* Wood Dash
+* Wood Excursion
+* Nordal Defender
+* Resp ke Felyat
+* Resp ke Lavota
+* Resp ke Thiel
+* Resp ke Vardan
+* Retishay
+* Wood Elemental Affinity
+* Woodman’s Hunt
+* Woodsman’s Home
+* Earth Rise
 
 
 ## Spells
