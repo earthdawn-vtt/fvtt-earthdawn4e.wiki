@@ -149,7 +149,7 @@ Only affecting the ed4e system.
 * Augment Ally’s Form [#2154](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2154)
 * Backslash [#3814](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3814), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
 * Balanced Dance [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
-* Bear Corruption
+* Bear Corruption ✅ 
 * Beautiful Assault
 * Binding Secrets
 * Binding Secrets (Ascher)
