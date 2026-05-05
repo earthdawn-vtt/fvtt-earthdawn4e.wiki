@@ -150,32 +150,32 @@ Only affecting the ed4e system.
 * Backslash [#3814](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3814), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
 * Balanced Dance [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Bear Corruption ✅ 
-* Beautiful Assault
-* Binding Secrets
-* Binding Secrets (Ascher)
-* Binding Secrets (Chajakto)
-* Binding Secrets (Channa)
-* Binding Secrets (Cresk)
-* Binding Secrets (Firish)
-* Binding Secrets (Pirsis)
-* Binding Secrets (Pyre)
-* Binding Secrets (Questrel)
-* Binding Secrets (Thorned Maeris)
-* Binding Secrets (Yvns)
-* Bitter Taste
-* Bland Cloak
-* Bland Pleasantries
-* Bland Stride
-* Blazing Gahad
-* Blazing Glory
-* Blending In
-* Bluffing Dive
-* Brother of Stone
-* Brother of Stone Spells
-* Burning for You
-* Burning Intimidation
-* Burning Strength
-* Buzz
+* Beautiful Assault [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Binding Secrets [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Ascher) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Chajakto) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Channa) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Cresk) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Firish) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Pirsis) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Pyre) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Questrel) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Thorned Maeris) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Binding Secrets (Yvns) [#1991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1991)
+* Bitter Taste [#3820](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3820)
+* Bland Cloak [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
+* Bland Pleasantries [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Bland Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
+* Blazing Gahad [#3822](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3822)
+* Blazing Glory [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1851](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1851), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812,[#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
+* Blending In [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Bluffing Dive [#1878](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1878), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
+* Brother of Stone ✅ 
+* Brother of Stone Spells ✅ 
+* Burning for You [#3823](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3823)
+* Burning Intimidation [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920),[#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) 
+* Burning Strength [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
+* Buzz [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Can’t Catch Me
 * Captivity’s Mark
 * Cast Net
