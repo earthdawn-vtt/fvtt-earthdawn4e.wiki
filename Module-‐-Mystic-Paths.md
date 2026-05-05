@@ -135,20 +135,20 @@ Only affecting the ed4e system.
 * 
 
 ## Knacks
-* Abyss Gazes Back [#3803](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3803)
+* Abyss Gazes Back [#3803](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3803), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
 * Adaptive Form [#3804](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3804)
-* Aerial Ace [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805)
-* Aerial Maneuver [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805)
+* Aerial Ace [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Aerial Maneuver [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Aggravating Assault [#3808](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3808)
-* Air Sailing
-* All Tied Up
-* Altitude Inclined
-* Ambush Tactics
-* Annoying Little... 
-* Applied Versatility
-* Augment Ally’s Form
-* Backslash
-* Balanced Dance
+* Air Sailing ✅ 
+* All Tied Up [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Altitude Inclined ✅ 
+* Ambush Tactics [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547), [#3809](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3809), [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632), [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812)
+* Annoying Little... [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Applied Versatility [#701](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/701)
+* Augment Ally’s Form [#2154](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2154)
+* Backslash [#3814](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3814), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Balanced Dance [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Bear Corruption
 * Beautiful Assault
 * Binding Secrets
@@ -198,6 +198,8 @@ Only affecting the ed4e system.
 * Critical Thinking
 * Cryptic Cipher
 * Cutting In
+
+
 * Dancing in the Dark
 * Death From Above
 * Debilitating Harvest
