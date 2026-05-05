@@ -167,7 +167,7 @@ Only affecting the ed4e system.
 * Bland Pleasantries [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Bland Stride [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
 * Blazing Gahad [#3822](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3822)
-* Blazing Glory [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1851](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1851), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812,[#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
+* Blazing Glory [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1851](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1851), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812) ,[#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
 * Blending In [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Bluffing Dive [#1878](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1878), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
 * Brother of Stone ✅ 
@@ -176,7 +176,7 @@ Only affecting the ed4e system.
 * Burning Intimidation [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920),[#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) 
 * Burning Strength [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
 * Buzz [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Can’t Catch Me
+* Can’t Catch Me [#3824](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3824)
 * Captivity’s Mark
 * Cast Net
 * Ch’tard Heel Turn
