@@ -181,23 +181,23 @@ Only affecting the ed4e system.
 * Cast Net [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817), [#3827](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3827)
 * Ch’tard Heel Turn [#3779](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3779)
 * Ch’tard Stab [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Ch’tard Sting (open question at fasa Discord](https://discord.com/channels/328545846935158785/328545930057875457/1501930473650389122)
-* Ch’tard Strike
-* Channel Fire
-* Cleansing Chill
-* Clear the Floor
-* Clear View
-* Communal Gahad
-* Connect with Earth’s Pattern
-* Consult with Colleagues
-* Control Gahad
-* Course of the River
-* Courtesy Lessons
-* Craft Poison
-* Crewmate’s Courage
-* Critical Thinking
-* Cryptic Cipher
-* Cutting In
+* Ch’tard Sting open question at fasa Discord https://discord.com/channels/328545846935158785/328545930057875457/1501930473650389122
+* Ch’tard Strike [#3001](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3001), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Channel Fire [#3828](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3828)
+* Cleansing Chill [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781), [#2679][https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Clear the Floor [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Clear View ✅ 
+* Communal Gahad ✅ this will not be covered by the system to be automatic (manual step bonus is enough)
+* Connect with Earth’s Pattern ✅ 
+* Consult with Colleagues ✅ this will not be covered by the system to be automatic (manual step bonus is enough)
+* Control Gahad [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Course of the River [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Courtesy Lessons ✅ this will not be covered by the system to be automatic
+* Craft Poison [#1137](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1137)
+* Crewmate’s Courage ✅ 
+* Critical Thinking [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Cryptic Cipher ✅ 
+* Cutting In ✅ 
 
 
 * Dancing in the Dark
