@@ -177,11 +177,11 @@ Only affecting the ed4e system.
 * Burning Strength [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
 * Buzz [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Can’t Catch Me [#3824](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3824)
-* Captivity’s Mark
-* Cast Net
-* Ch’tard Heel Turn
-* Ch’tard Stab
-* Ch’tard Sting
+* Captivity’s Mark [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#3086](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3086), [#2576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2576)
+* Cast Net [#2817](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2817), [#3827](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3827)
+* Ch’tard Heel Turn [#3779](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3779)
+* Ch’tard Stab [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Ch’tard Sting (open question at fasa Discord](https://discord.com/channels/328545846935158785/328545930057875457/1501930473650389122)
 * Ch’tard Strike
 * Channel Fire
 * Cleansing Chill
