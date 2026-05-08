@@ -198,16 +198,14 @@ Only affecting the ed4e system.
 * Critical Thinking [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Cryptic Cipher ✅ 
 * Cutting In ✅ 
-
-
-* Dancing in the Dark
-* Death From Above
-* Debilitating Harvest
-* Decipher Message
-* Deep Diver
-* Defend Against the Darkness
-* Deliberate Spellcasting
-* Dispersing Strike
+* Dancing in the Dark [#3829](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3829)
+* Death From Above [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Debilitating Harvest [#3331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3331)
+* Decipher Message [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Deep Diver ✅ 
+* Defend Against the Darkness [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Deliberate Spellcasting  [#3782](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3782)
+* Dispersing Strike [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
 * Disrupt Horror Power
 * Dive Mastery
 * Divergent Form
