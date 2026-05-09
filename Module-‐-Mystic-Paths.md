@@ -212,17 +212,17 @@ Only affecting the ed4e system.
 * Double Cut [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
 * Doublespeak ✅ 
 * Doublethink [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
-* Dragging Parry
-* Dreadsight
-* Earth Armor
-* Earth Awareness
-* Earth Brother
-* Earth Cloak
-* Earth Dash
-* Earth Elemental Affinity
-* Earth Excursion
-* Earth Mending
-* Earth Rise
+* Dragging Parry [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832
+* Dreadsight [#2618](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2618)
+* Earth Armor [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Earth Awareness ✅ 
+* Earth Brother [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Earth Cloak [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Earth Dash ✅ 
+* Earth Elemental Affinity [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Earth Excursion ✅ 
+* Earth Mending [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
+* Earth Rise ✅ 
 * Earth Sense
 * Earth Slumber
 * Earth’s Avenger
