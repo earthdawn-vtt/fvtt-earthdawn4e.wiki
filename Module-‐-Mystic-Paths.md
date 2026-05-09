@@ -206,12 +206,12 @@ Only affecting the ed4e system.
 * Defend Against the Darkness [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Deliberate Spellcasting  [#3782](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3782)
 * Dispersing Strike [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
-* Disrupt Horror Power
-* Dive Mastery
-* Divergent Form
-* Double Cut
-* Doublespeak
-* Doublethink
+* Disrupt Horror Power [#2567](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2567)
+* Dive Mastery [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
+* Divergent Form ✅  (roleplaying)
+* Double Cut [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
+* Doublespeak ✅ 
+* Doublethink [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Dragging Parry
 * Dreadsight
 * Earth Armor
