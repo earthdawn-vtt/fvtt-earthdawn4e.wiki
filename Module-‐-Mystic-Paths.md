@@ -226,7 +226,7 @@ Only affecting the ed4e system.
 * Earth Sense [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Earth Slumber ✅ 
 * Earth’s Avenger [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
-* Earth’s Bounty
+* Earth’s Bounty [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
 * Eavesdrop
 * Edo Feather Step
 * Edo Flick
