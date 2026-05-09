@@ -223,9 +223,9 @@ Only affecting the ed4e system.
 * Earth Excursion ✅ 
 * Earth Mending [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
 * Earth Rise ✅ 
-* Earth Sense
-* Earth Slumber
-* Earth’s Avenger
+* Earth Sense [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Earth Slumber ✅ 
+* Earth’s Avenger [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Earth’s Bounty
 * Eavesdrop
 * Edo Feather Step
