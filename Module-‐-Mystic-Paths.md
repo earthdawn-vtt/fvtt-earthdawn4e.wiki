@@ -227,22 +227,22 @@ Only affecting the ed4e system.
 * Earth Slumber ✅ 
 * Earth’s Avenger [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Earth’s Bounty [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
-* Eavesdrop
-* Edo Feather Step
-* Edo Flick
-* Edo Trip
-* Elusive Dancer
-* Embody Ka’tosh
-* Embracing Ka’tosh
-* Empower Encrypt
-* Empower Purify
-* Enemy of the Court
-* Energy Reserves
-* Entangling Cloak
-* Evocative Message
-* Expel Horror
-* Exploit Corruption
-* Exposure Resistance
+* Eavesdrop ✅ 
+* Edo Feather Step [#3783](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3783)
+* Edo Flick [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Edo Trip [#3783](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3783)
+* Elusive Dancer [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
+* Embody Ka’tosh [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
+* Embracing Ka’tosh [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
+* Empower Encrypt [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Empower Purify [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Enemy of the Court [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#3834](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3834)
+* Energy Reserves [#2597](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2597), [#3835](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3835)
+* Entangling Cloak [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832)
+* Evocative Message ✅ 
+* Expel Horror [#3834](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3834), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Exploit Corruption [#3836](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3836)
+* Exposure Resistance ✅ 
 * Faceless Messenger
 * Falling Rocks
 * False Shackles
