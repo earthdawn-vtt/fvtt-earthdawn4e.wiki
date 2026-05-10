@@ -243,9 +243,9 @@ Only affecting the ed4e system.
 * Expel Horror [#3834](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3834), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Exploit Corruption [#3836](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3836)
 * Exposure Resistance ✅ 
-* Faceless Messenger
-* Falling Rocks
-* False Shackles
+* Faceless Messenger [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Falling Rocks [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#2641](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2641)
+* False Shackles [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Fearsome Dive
 * Fiery Display
 * Fire Attunement
