@@ -251,8 +251,8 @@ Only affecting the ed4e system.
 * Fire Attunement [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Fire Eater ✅ 
 * Flames of Battle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Focused Purification
-* Foliage Harassment
+* Focused Purification [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
+* Foliage Harassment [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Font of Knowledge
 * Force of Stone
 * Free Mind
