@@ -101,7 +101,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Evidence Analysis ✅ 
 * False Sight [#2569](ttps://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2579](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2579)
 * Fast Hand [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564)
-* Fearsome [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
+* Fearsome Charge [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580)
 * Fire Heal [#2581](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2581)
 * Fire Blood  [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
 * First Impression ❗ (GM Guide Link missing) [#2576](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2576), [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
