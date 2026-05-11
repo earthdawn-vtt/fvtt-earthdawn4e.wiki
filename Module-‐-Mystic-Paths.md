@@ -248,9 +248,9 @@ Only affecting the ed4e system.
 * False Shackles [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Fearsome Dive [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919),[#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
 * Fiery Display [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
-* Fire Attunement
-* Fire Eater
-* Flames of Battle
+* Fire Attunement [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Fire Eater ✅ 
+* Flames of Battle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Focused Purification
 * Foliage Harassment
 * Font of Knowledge
