@@ -246,8 +246,8 @@ Only affecting the ed4e system.
 * Faceless Messenger [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Falling Rocks [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#2641](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2641)
 * False Shackles [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Fearsome Dive
-* Fiery Display
+* Fearsome Dive [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075),[#2580](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2580), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919),[#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547)
+* Fiery Display [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Fire Attunement
 * Fire Eater
 * Flames of Battle
