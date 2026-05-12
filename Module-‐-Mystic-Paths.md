@@ -253,15 +253,15 @@ Only affecting the ed4e system.
 * Flames of Battle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Focused Purification [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
 * Foliage Harassment [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
-* Font of Knowledge
-* Force of Stone
-* Free Mind
-* Freedom Crusade
-* Fuel My Fire
-* Greased Lightning
-* Group Alibi
-* Harden Heart
-* Harmony with Gahad
+* Font of Knowledge [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Force of Stone [#2641](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2641)
+* Free Mind [#2617](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2617)
+* Freedom Crusade [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Fuel My Fire [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Greased Lightning [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538),[#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Group Alibi [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Harden Heart [#3839](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3839)
+* Harmony with Gahad [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Harness Gahad
 * Heart Burn
 * Hidden Allies
@@ -287,7 +287,7 @@ Only affecting the ed4e system.
 * Iron Fortitude
 * Iron Perseverance
 * Iron Tail
-* It Starts with a Spark
+* It Starts with a Spark [#2617](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2617)
 * Journeyman
 * Ka’tosh’s Challenge
 * Ka’tosh’s Rebuke
