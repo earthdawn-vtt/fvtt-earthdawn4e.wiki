@@ -262,16 +262,16 @@ Only affecting the ed4e system.
 * Group Alibi [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Harden Heart [#3839](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3839)
 * Harmony with Gahad [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Harness Gahad
-* Heart Burn
-* Hidden Allies
-* Hidden Message
-* Hidden Uprising
-* Historian
-* Hoard Blows
-* Horror Seeker
-* Horror Stalker
-* Horror Tongue
+* Harness Gahad [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Heart Burn [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Hidden Allies [#2556](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2556), [#2569](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2569), [#2564](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2564), [#2632](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2632)
+* Hidden Message ✅ 
+* Hidden Uprising [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832)
+* Historian ✅ 
+* Hoard Blows [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781), [#3800](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3800)
+* Horror Seeker [#2622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2622), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
+* Horror Stalker ✅ 
+* Horror Tongue ✅ 
 * Hunter Hunted
 * Hunter’s Strike
 * I’m Always Angry
