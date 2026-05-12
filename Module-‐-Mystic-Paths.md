@@ -272,8 +272,8 @@ Only affecting the ed4e system.
 * Horror Seeker [#2622](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2622), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Horror Stalker ✅ 
 * Horror Tongue ✅ 
-* Hunter Hunted
-* Hunter’s Strike
+* Hunter Hunted [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Hunter’s Strike [#3814](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3814)
 * I’m Always Angry
 * I’m Not Done with You Yet
 * Improved Gills
