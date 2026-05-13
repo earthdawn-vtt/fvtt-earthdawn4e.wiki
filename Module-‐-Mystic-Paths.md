@@ -274,12 +274,12 @@ Only affecting the ed4e system.
 * Horror Tongue ✅ 
 * Hunter Hunted [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Hunter’s Strike [#3814](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3814)
-* I’m Always Angry
-* I’m Not Done with You Yet
-* Improved Gills
-* Improvised Alibi
-* Incite
-* Inflame Passion
+* I’m Always Angry [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536)
+* I’m Not Done with You Yet ✅ 
+* Improved Gills [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Improvised Alibi [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* Incite ✅ 
+* Inflame Passion [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536)
 * Infuriate
 * Inquisition of Tyrants
 * Insurgency
