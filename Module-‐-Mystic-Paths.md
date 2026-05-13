@@ -288,13 +288,13 @@ Only affecting the ed4e system.
 * Iron Perseverance ✅ 
 * Iron Tail ✅ 
 * It Starts with a Spark [#2617](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2617)
-* Journeyman
-* Ka’tosh’s Challenge
-* Ka’tosh’s Rebuke
-* Knowledge is Power
-* Lance Bloatform
-* Lay of the Land
-* Leading the Dance
+* Journeyman ✅ 
+* Ka’tosh’s Challenge [#2542](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#2551](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2551), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075), [#2552](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2552), [#58](https://github.com/patrickmohrmann/earthdawn4eV2/issues/58)
+* Ka’tosh’s Rebuke [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Knowledge is Power [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Lance Bloatform [#3840](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3840)
+* Lay of the Land ✅ 
+* Leading the Dance [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
 * Leaf on the Wind
 * Learn Improved Spells
 * Lector
