@@ -295,15 +295,15 @@ Only affecting the ed4e system.
 * Lance Bloatform [#3840](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3840)
 * Lay of the Land ✅ 
 * Leading the Dance [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
-* Leaf on the Wind
-* Learn Improved Spells
-* Lector
-* Liberator
-* Liberator Spells
-* Liberator’s Reprisal
-* Liberator’s Vengeance
-* Librarian
-* Lick Wounds
+* Leaf on the Wind [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Learn Improved Spells ✅ 
+* Lector [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Liberator ✅ 
+* Liberator Spells ✅ 
+* Liberator’s Reprisal [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Liberator’s Vengeance [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Librarian ✅ 
+* Lick Wounds [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Light as a Leaf
 * Making the Rounds
 * Maz-Shyera-tis
