@@ -307,19 +307,19 @@ Only affecting the ed4e system.
 * Light as a Leaf [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
 * Making the Rounds [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Maz-Shyera-tis [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Mending Frost
-* Messenger
-* Messenger Spells
-* Messenger’s Duty
-* Messenger’s Encouragement
-* Messenger’s Endurance
-* Messenger’s Perseverance
-* Metamorphosis
-* Missile Path
-* Mnemonics Master
-* Mold Ally’s Form
-* Mold Baggi
-* Mosquito Bite
+* Mending Frost ✅ 
+* Messenger ✅ 
+* Messenger Spells ✅ 
+* Messenger’s Duty [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Messenger’s Encouragement [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),  [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Messenger’s Endurance [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Messenger’s Perseverance [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),  [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Metamorphosis ✅ 
+* Missile Path ✅ 
+* Mnemonics Master [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),  [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Mold Ally’s Form ❌ add restiction Shaman 9 (companion)
+* Mold Baggi [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518) [#3846](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3846)
+* Mosquito Bite [#3847](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3847)
 * Navigate Through the Earth
 * Navigation
 * Never Alone
@@ -366,7 +366,7 @@ Only affecting the ed4e system.
 * Scholar
 * Scholar Spells
 * Scorching Breath
-* Sculpt Ally’s Form
+* Sculpt Ally’s Form ❌ add restiction Shaman 13 (companion)
 * Sea Legs
 * See the Message
 * Sense Allegiance
