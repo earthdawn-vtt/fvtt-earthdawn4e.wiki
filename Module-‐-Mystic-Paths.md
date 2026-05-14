@@ -304,9 +304,9 @@ Only affecting the ed4e system.
 * Liberator’s Vengeance [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Librarian ✅ 
 * Lick Wounds [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Light as a Leaf
-* Making the Rounds
-* Maz-Shyera-tis
+* Light as a Leaf [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Making the Rounds [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Maz-Shyera-tis [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Mending Frost
 * Messenger
 * Messenger Spells
