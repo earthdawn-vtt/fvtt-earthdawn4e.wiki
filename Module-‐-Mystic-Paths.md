@@ -350,18 +350,18 @@ Only affecting the ed4e system.
 * Quick Shift ✅ 
 * Quick Step [#3783](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3783)
 * Quick Tail [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Race Through the Canopy
-* Relentless OutcasT
-* Research Expertise
-* Resilience of Stone
-* Resp ke Felyat
-* Resp ke Lavota
-* Resp ke Thiel
-* Resp ke Vardan
-* Restrain Gahad
-* Retishay
-* River Dance
-* River Legs
+* Race Through the Canopy [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Relentless Outcast [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845, [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Research Expertise [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Resilience of Stone [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Resp ke Felyat [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Resp ke Lavota [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Resp ke Thiel  [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Resp ke Vardan [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Restrain Gahad [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Retishay [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* River Dance [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* River Legs [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 
 
 * Sage’s Insight
