@@ -320,11 +320,11 @@ Only affecting the ed4e system.
 * Mold Ally’s Form ❌ add restiction Shaman 9 (companion)
 * Mold Baggi [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518) [#3846](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3846)
 * Mosquito Bite [#3847](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3847)
-* Navigate Through the Earth
-* Navigation
-* Never Alone
-* Never Deceived
-* Nordal Defender
+* Navigate Through the Earth ✅ 
+* Navigation [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Never Alone [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Never Deceived [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Nordal Defender [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * One with the Message
 * Orbiting Watcher
 * Outcast
