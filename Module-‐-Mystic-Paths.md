@@ -331,27 +331,25 @@ Only affecting the ed4e system.
 * Outcast Stoicism [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812), [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
 * Outcast’s Honor [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Outcast’s Redemption [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Pack Cover
-* Pack Strike
-* Pattern Recognition
-* Peer Review
-* Poisoned Harvest
-* Practical Learning
-* Practiced Versatility
-* Prehensile Tail
-* Purifier
-* Purifier Spells
-* Purifier’s Auspices
-* Purifier’s Retaliation
-* Purifier’s Touch
-* Purifier’s Vengeance
-* Purifying Touch
-* Push Against the Horror
-* Quick Shift
-* Quick Step
-* Quick Tail
-
-
+* Pack Cover [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Pack Strike [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Pattern Recognition [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812), [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679),[#3848](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3848)
+* Peer Review [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Poisoned Harvest [#3331](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3331)
+* Practical Learning [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Practiced Versatility [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Prehensile Tail ✅ 
+* Purifier ✅ 
+* Purifier Spells ✅ 
+* Purifier’s Auspices [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Purifier’s Retaliation [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Purifier’s Touch [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Purifier’s Vengeance [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Purifying Touch [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Push Against the Horror ❌ add Restriction Horror Stalker 5 (companion)
+* Quick Shift ✅ 
+* Quick Step [#3783](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3783)
+* Quick Tail [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Race Through the Canopy
 * Relentless OutcasT
 * Research Expertise
@@ -364,6 +362,8 @@ Only affecting the ed4e system.
 * Retishay
 * River Dance
 * River Legs
+
+
 * Sage’s Insight
 * Scholar
 * Scholar Spells
