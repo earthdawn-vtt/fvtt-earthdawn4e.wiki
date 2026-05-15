@@ -325,12 +325,12 @@ Only affecting the ed4e system.
 * Never Alone [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
 * Never Deceived [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Nordal Defender [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* One with the Message
-* Orbiting Watcher
-* Outcast
-* Outcast Stoicism
-* Outcast’s Honor
-* Outcast’s Redemption
+* One with the Message [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Orbiting Watcher [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Outcast ✅ 
+* Outcast Stoicism [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812), [#3811](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3811)
+* Outcast’s Honor [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Outcast’s Redemption [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Pack Cover
 * Pack Strike
 * Pattern Recognition
@@ -350,6 +350,8 @@ Only affecting the ed4e system.
 * Quick Shift
 * Quick Step
 * Quick Tail
+
+
 * Race Through the Canopy
 * Relentless OutcasT
 * Research Expertise
