@@ -370,10 +370,10 @@ Only affecting the ed4e system.
 * Sea Legs ✅ 
 * See the Message [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),[#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Sense Allegiance [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Sense Chattel
-* Sense Corruption
-* Sense Manipulation
-* Sense Passion
+* Sense Chattel [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Sense Corruption ✅ 
+* Sense Manipulation [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Sense Passion [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Set Aside Your Bias
 * Set the Tempo
 * Share Gahad
