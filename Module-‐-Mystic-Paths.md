@@ -362,16 +362,14 @@ Only affecting the ed4e system.
 * Retishay [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * River Dance [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * River Legs [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-
-
-* Sage’s Insight
-* Scholar
-* Scholar Spells
-* Scorching Breath
+* Sage’s Insight [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),[#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Scholar ✅ 
+* Scholar Spells ✅ 
+* Scorching Breath [#3849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3849),[#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919
 * Sculpt Ally’s Form ❌ add restiction Shaman 13 (companion)
-* Sea Legs
-* See the Message
-* Sense Allegiance
+* Sea Legs ✅ 
+* See the Message [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),[#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Sense Allegiance [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Sense Chattel
 * Sense Corruption
 * Sense Manipulation
@@ -415,6 +413,9 @@ Only affecting the ed4e system.
 * Strike the Darkness
 * Sure-Footed
 * Sweeping Current
+
+
+
 * Tail Attack
 * Tail Dancer
 * Tail Defense
