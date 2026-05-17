@@ -374,19 +374,19 @@ Only affecting the ed4e system.
 * Sense Corruption ✅ 
 * Sense Manipulation [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Sense Passion [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Set Aside Your Bias
-* Set the Tempo
-* Share Gahad
-* Share Wood Skin
-* Shared Anger
-* Shared Bond, Shared Blood
-* Shared Pain
-* Shifting Earth
-* Shivoavara Advance
-* Shivoavara Spring
-* Shivoavara Strike
-* Shivoavara Swiftness
-* Shyera-tis
+* Set Aside Your Bias [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Set the Tempo [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Share Gahad [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919),[#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
+* Share Wood Skin [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919),[#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
+* Shared Anger [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Shared Bond, Shared Blood [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Shared Pain [#3851](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3851)
+* Shifting Earth [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Shivoavara Advance [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Shivoavara Spring [#3852](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3852)
+* Shivoavara Strike [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Shivoavara Swiftness [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Shyera-tis [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),[#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Skilled Versatility
 * Skora Defense
 * Skora Parry
