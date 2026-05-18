@@ -393,8 +393,8 @@ Only affecting the ed4e system.
 * Skora Slide [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832)
 * Skora Stagger [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Skora Twist [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Slavery’s Mark
-* Slippery Little Devil
+* Slavery’s Mark [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Slippery Little Devil [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Slow Burn
 * Slow Dance
 * Sowing Dissent
