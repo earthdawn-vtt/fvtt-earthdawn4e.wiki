@@ -387,12 +387,12 @@ Only affecting the ed4e system.
 * Shivoavara Strike [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Shivoavara Swiftness [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Shyera-tis [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845),[#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
-* Skilled Versatility
-* Skora Defense
-* Skora Parry
-* Skora Slide
-* Skora Stagger
-* Skora Twist
+* Skilled Versatility [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Skora Defense [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Skora Parry [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Skora Slide [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832)
+* Skora Stagger [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Skora Twist [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Slavery’s Mark
 * Slippery Little Devil
 * Slow Burn
