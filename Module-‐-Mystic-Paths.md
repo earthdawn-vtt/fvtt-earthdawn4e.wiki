@@ -416,31 +416,27 @@ Only affecting the ed4e system.
 * Tail Attack [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Tail Dancer ✅ 
 * Tail Defense [#3854](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3854)
-* Tail Rush
-* Tail Sweep
-* Take the Lead
-* Tear Out the Root
-* Temper Spirit
-* Tenacity of Ka’tosh
-* The Forest is My Sense
-* The Forest Knows My Feet
-* The Forest Knows My Friends
-* The Forest’s Grasp
-* Their Weakness is My Strength
-* Tireless Spirit
-* Towering Inferno
-* Trace Horror
-* Track Astral Form
-* Trail Blaze
-* Transcribe Document
-* Trap Horror
-* Travel Through the Earth
-* Traverse Forest
-* Tremorsense
-
-
-
-
+* Tail Rush [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Tail Sweep [#3417](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3417)
+* Take the Lead ✅ 
+* Tear Out the Root [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726),[#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Temper Spirit [#3547](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3547),[#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Tenacity of Ka’tosh [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
+* The Forest is My Sense [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* The Forest Knows My Feet [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* The Forest Knows My Friends [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* The Forest’s Grasp [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Their Weakness is My Strength [#3855](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3855)
+* Tireless Spirit ✅ 
+* Towering Inferno [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
+* Trace Horror [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Track Astral Form [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Trail Blaze [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Transcribe Document [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
+* Trap Horror [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Travel Through the Earth ✅ 
+* Traverse Forest [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Tremorsense [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981),[#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Unbent Outcast
 * Unbreakable Cipher
 * Unchained Gang
