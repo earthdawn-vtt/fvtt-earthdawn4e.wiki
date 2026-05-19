@@ -395,27 +395,24 @@ Only affecting the ed4e system.
 * Skora Twist [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Slavery’s Mark [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Slippery Little Devil [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Slow Burn
-* Slow Dance
-* Sowing Dissent
-* Speed Freak
-* Speed Kills
-* Spirit Team
-* Stab at the Spawn
-* Stability of Stone
-* Steel Dance
-* Stillness of Stone
-* Stoking the Flames
-* Stone Flesh
-* Stone Shudder
-* Stone Strike
-* Stone Walk
-* Strike the Darkness
-* Sure-Footed
-* Sweeping Current
-
-
-
+* Slow Burn [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
+* Slow Dance [#3783](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3783)
+* Sowing Dissent [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Speed Freak [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Speed Kills [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
+* Spirit Team ✅ 
+* Stab at the Spawn [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Stability of Stone [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Steel Dance [#3853](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3853)
+* Stillness of Stone [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Stoking the Flames [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
+* Stone Flesh [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726), [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Stone Shudder [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Stone Strike [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
+* Stone Walk ✅ 
+* Strike the Darkness [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Sure-Footed [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Sweeping Current [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Tail Attack
 * Tail Dancer
 * Tail Defense
@@ -440,6 +437,10 @@ Only affecting the ed4e system.
 * Travel Through the Earth
 * Traverse Forest
 * Tremorsense
+
+
+
+
 * Unbent Outcast
 * Unbreakable Cipher
 * Unchained Gang
@@ -459,6 +460,9 @@ Only affecting the ed4e system.
 * Wind Dodge
 * Wind Mastery
 * Wind Slash
+
+
+
 * Windmaster
 * Windmaster Technique
 * Windmaster Training
