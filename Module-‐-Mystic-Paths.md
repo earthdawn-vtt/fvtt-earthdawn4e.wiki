@@ -413,9 +413,9 @@ Only affecting the ed4e system.
 * Strike the Darkness [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Sure-Footed [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Sweeping Current [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Tail Attack
-* Tail Dancer
-* Tail Defense
+* Tail Attack [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Tail Dancer ✅ 
+* Tail Defense [#3854](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3854)
 * Tail Rush
 * Tail Sweep
 * Take the Lead
