@@ -437,16 +437,16 @@ Only affecting the ed4e system.
 * Travel Through the Earth ✅ 
 * Traverse Forest [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Tremorsense [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981),[#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Unbent Outcast
-* Unbreakable Cipher
-* Unchained Gang
-* Undetectable Cipher
-* Unfettered Dance
-* Unflagging Endurance
-* Unyielding Outcast
-* Veiled Cipher
-* Versatile Form
-* Voices Carry
+* Unbent Outcast [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Unbreakable Cipher [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Unchained Gang [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Undetectable Cipher  [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Unfettered Dance [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
+* Unflagging Endurance [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Unyielding Outcast [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Veiled Cipher [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Versatile Form [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Voices Carry [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Warming Laughter
 * Wastelander
 * Well Connected
