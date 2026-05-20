@@ -447,10 +447,10 @@ Only affecting the ed4e system.
 * Veiled Cipher [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Versatile Form [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 * Voices Carry [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
-* Warming Laughter
-* Wastelander
-* Well Connected
-* What Ka’tosh Demands
+* Warming Laughter [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Wastelander [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Well Connected [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
+* What Ka’tosh Demands [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
 * Wild Growth
 * Wind Dance
 * Wind Dodge
