@@ -13,7 +13,10 @@ This module contains:
 Current version is V14.0.0
 
 
-# Changelog
+# Changelog (newest version first)
+
+## Changes with V14.0.0
+
 
 ## Changes with V13.1.0
 
@@ -607,5 +610,3 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Karma Cancel [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#3019](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3019)
 * Spell Cage [#3020](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3020)
 * Spell Snatcher [#3021](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3021)
-
-## Changes with V14.0.0
