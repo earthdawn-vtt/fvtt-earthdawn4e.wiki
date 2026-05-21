@@ -15,16 +15,18 @@ This module contains:
 * All new thread items form Mystic Paths
 
 Current version is V13.0.0
-# Changes with V13.1.0
-Only affecting the ed4e system.
 
-## Disciplines
+# Changelog
+
+## Changes with V14.0.0
+
+### Disciplines
 * Boatman
 * Gauntlet
 * Sailor
 * Shaman ✅ 
 
-# Paths
+## Paths
 * Brother of Stone
 * Fire Eater
 * Horror Stalker
@@ -38,7 +40,7 @@ Only affecting the ed4e system.
 * Windmaster
 * Woodsman
 
-## Talents
+### Talents
 * Ancient bonds [#3630](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3630)
 * Applied knowledge [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Bane strike ✅ 
@@ -107,7 +109,7 @@ Only affecting the ed4e system.
 * Wood walk ✅ 
 * Woodsman ✅ 
 
-## Skills
+### Skills
 * Bland Stride
 * Cast Net
 * Deep Diver
@@ -118,7 +120,7 @@ Only affecting the ed4e system.
 * Tail dance
 * Wind Dance
 
-## Special Abilities
+### Special Abilities
 * Karma on Spirit Handling
 * Karma to increase Pack Spells
 * Karma to increase Spirit Bindings
@@ -134,7 +136,7 @@ Only affecting the ed4e system.
 * 
 * 
 
-## Knacks
+### Knacks
 * Abyss Gazes Back [#3803](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3803), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
 * Adaptive Form [#3804](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3804)
 * Aerial Ace [#3805](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3805), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
@@ -475,8 +477,8 @@ Only affecting the ed4e system.
 * Wriggle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 
 
-## Spells
-### Circle 1
+### Spells
+#### Circle 1
 * Alarm [#2879](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2879), [#2880](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2880)
 * Hunter’s Sense [#3634](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3634)
 * Insect Repellent [#1849](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1849)
@@ -488,35 +490,35 @@ Only affecting the ed4e system.
 * Prey Senses [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
 * Weather Cloak [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 
-### Circle 2
+#### Circle 2
 * Ferocity [#3637](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3637)
 * Hero’s Feast [#3638](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3638)
 * Mark of the Boar [#3639](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3639), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
 * Mountain Goat Leap [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
 * Soothe the Savage Beast ✅ 
 
-### Circle 3
+#### Circle 3
 * Catwalk [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
 * Invoke Lion’s Pride ✅ 
 * Mark of the Wolf [#3643](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3643)
 * Polecat Resilience [#3337](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3337)
 * Sunlight [#3635](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3635), [#3644](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3644)
 
-### Circle 4
+#### Circle 4
 * Ferret Reflex ✅ 
 * Gills ✅ 
 * Invoke Shark Rend [#3649](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3649)
 * Mark of the Bear [#3650](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3650)
 * Repel Animal [#3651](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3651)
 
-### Circle 5
+#### Circle 5
 * Falcon’s Cloak [#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 * Gathering of Souls [#3670](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3670)
 * Invoke Boar Charge ✅ 
 * Mark of the Badger [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271), [#3576](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3576)
 * Path Home ✅ 
 
-### Circle 6
+#### Circle 6
 * Life Patterns ✅ 
 * Mark of the Snake [#3671](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3671)
 * Pangolin Armor ✅
@@ -525,27 +527,31 @@ Only affecting the ed4e system.
 * Predator Senses (Seeing) [#1680](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1680), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679), [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
 * Storm Wolf Call [#3088 ](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3088)
 
-### Circle 7
+#### Circle 7
 * Beastform [#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 * Earth Q’wril ✅ 
 * Invoke Unicorn Charge [#3673](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3673)
 * Premonition of Victory [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Wolf Run [#3674](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3674),[#2991](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2991)
 
-### Circle 8
+#### Circle 8
 * Invoke Espagra Frenzy [#3675](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3675)
 * Lifesense [#3676](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3676)
 * Mark of the Eagle [#3677](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3677)
 * Salamander Regeneration [#3678](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3678)
 * War Party [#3679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3679)
 
-## Powers
-### Attacks
+### Powers
+#### Attacks
 * 
 * 
 
-### Powers
+#### Powers
 * Aid Ally ❌  special
 * 
+
+### Actor
+
+### Example Character
 
 
