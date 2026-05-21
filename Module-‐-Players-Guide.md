@@ -10,13 +10,15 @@ This module contains:
 * All Skills of the Players Guide
 * All Spells of the Players Guide
 
-Current version is V13.0.0
+Current version is V14.0.0
+
+# Changelog
 
 ## Changes with V13.1.0
 
 The module now supports the new system ed4e. The old system will not get any further support.
 
-## Namegiver
+### Namegiver
 
 * all boni are created as effects and will be calculated on the owning Actor
 * Other abilities or talents will b added to the owning actor (Gahad, Flight, Astralsight, Versatility and Semi-Aquatic)
@@ -26,7 +28,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Living armor limitation for Obsidimen
 * Tail attack for T'skrang
 
-### Open namegiver Topics
+#### Open namegiver Topics
 
 * Gahad workflow [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536)
 * swim workflow [#2538](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2538)
@@ -35,7 +37,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Heat Sight [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
 * Versatility ranks do not enable the adding of new talents [#1949](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1949)
 
-## Talents
+### Talents
 
 In general all Talents are created and ready to use. If there is a link associated to a talent, this means there are still some features in the backlog to improve the usability. 
 
@@ -192,7 +194,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wood Skin [#2583](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2583)
 * Wound Balance ✅ 
 
-## Skills
+### Skills
 
 skills which are also talents will not be listed here
 
@@ -215,7 +217,7 @@ skills which are also talents will not be listed here
 * Streetwise ✅ 
 * Swimming ❗ (GM Guide needed for Drowning and Suffocation reference), [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
-## Goods
+### Goods
 
 only Goods which require some more attention, are listed here, the rest is considered to be working as intended
 
@@ -295,7 +297,7 @@ only Goods which require some more attention, are listed here, the rest is consi
 * Windling net [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810)
 * Windling  Spear (Throwing) [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
 
-## Spells
+### Spells
 all spells have some issues in common which are not done yet:
 * [#2823](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2823)
 * [#2832](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2832)
@@ -303,13 +305,13 @@ all spells have some issues in common which are not done yet:
 
 check all effect durations and add @extras if the extrasuccesses extend the duration.
 
-### Elementalism Spells
+#### Elementalism Spells
 
 2881 is done - redo spells with the link
 
 --> all elementalist spells have to be checked for extra thread and extra success of Effect if it has to be Active effect instead.
 
-#### Circle 1
+##### Circle 1
 * Air Armor ✅ 
 * Crunch Climb [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2825](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2825)
 * Earth Dart [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868)
@@ -326,7 +328,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Snuff [#2873](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2873), [#2876](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2876)
 * Waterproof ✅ (rest is roleplaying)
 
-#### Circle 2
+##### Circle 2
 * Air Mattress ✅ 
 * Finger of Wind ✅ 
 * Icy Surface [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
@@ -334,7 +336,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Shield Willow [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Slow Weapon [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#2900](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2900)
 
-#### Circle 3
+##### Circle 3
 * Ice Mace and Chain [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868)
 * Lightning Bolt [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2868](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2868), [#2904](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2904)
 * Mantle of the Reflecting Pool [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2905](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2905)
@@ -342,7 +344,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Thrive ✅ 
 * Winds of Deflection [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2906](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2906)
 
-#### Circle 4
+##### Circle 4
 * Air Blast [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Blizzard Sphere [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
 * Air Spear [#2907](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2907)
@@ -354,7 +356,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Lightning Step [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
 * Uneven Ground [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2543](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2543)
 
-#### Circle 5
+##### Circle 5
 * Earth Staff [#2908](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2908)
 * Fireball [#2909](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2909), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760)
 * Heat Armor [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
@@ -362,7 +364,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Ride the Lightning [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2910](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2910)
 * Shattering Stone [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760), [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 
-#### Circle 6
+##### Circle 6
 * Drastic Temperature [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2911](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2911), [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
 * Fireweave [#2913](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2913)
 * Mantle of the Fire Marauder [#2913](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2913), [#2917](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2917)
@@ -370,7 +372,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Stone Rain [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
 * Tossing Earth [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865), [#2918](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2918)
 
-#### Circle 7
+##### Circle 7
 * Cloud Summon [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
 * Death Rain [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881), [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [2923](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2923)
 * Earth Surfing ✅ 
@@ -378,7 +380,7 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Thunderclap ✅ 
 * Whirlwind [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877), [#2925](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2925)
 
-#### Circle 8
+##### Circle 8
 * Crushing Hand of Earth [#2926](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2926)
 * Earth Wall [#2927](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2927)
 * Ironskin [#2881](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2881)
@@ -386,11 +388,11 @@ check all effect durations and add @extras if the extrasuccesses extend the dura
 * Venomous Fury [#2929](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2929)
 * Vital Springs [#2930](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2930)
 
-### Illusionist Spells
+#### Illusionist Spells
 
 regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2970) and [#2971](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2971)
 
-#### Circle 1
+##### Circle 1
 * Assuring Touch [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
 * Best Face [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271),[#2938](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2938)
 * Cloak [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961), [#2942](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2942)
@@ -404,7 +406,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Trust [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Unseen Voices ✅ 
 
-#### Circle 2
+##### Circle 2
 * Blindness [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Displace image [#2968](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2968)
 * Innocent Activity ✅ 
@@ -412,14 +414,14 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Phantom Flame [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286)
 * See the unseen [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578)
 
-#### Circle 3
+##### Circle 3
 * And Then I woke up ✅ 
 * Blinding Glare [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Fog of Jeer [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Nobody Here [#2877](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2877)
 * Phantom Warrior [#2972](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2972)
 
-#### Circle 4
+##### Circle 4
 * Clarion Call [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575)
 * Great Weapon [#2668](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2668)
 * Notice Not ✅ 
@@ -428,7 +430,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Suffocation [#286](https://github.com/patrickmohrmann/earthdawn4eV2/issues/286), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Unmask [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539)
 
-#### Circle 5
+##### Circle 5
 * Bond of Silence ✅ roleplaying
 * Eye of Truth [#2971](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2971)
 * Illusion ✅ 
@@ -436,7 +438,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Presto! ✅ 
 * Switch ✅ 
 
-#### Circle 6
+##### Circle 6
 * Astral Shadow ❗ update with horror mark power from GM compendium ✅ 
 * Chosen Path ✅ 
 * Flying Carpet [#2973](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2973)
@@ -445,7 +447,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * True Missiles [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * True Switch ✅ 
 
-#### Circle 7
+##### Circle 7
 * Dancing Dragon [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625),[#2977](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2977)
 * Silent Stampede [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
 * Stampede [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
@@ -453,7 +455,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Vertigo ✅ 
 * Walk Through ✅ [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
 
-#### Circle 8
+##### Circle 8
 * Face Lift [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Form Exchange ✅ 
 * Other Place [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
@@ -461,9 +463,9 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Shadow Spell [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2982](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2982)
 * Stench [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#760](https://github.com/patrickmohrmann/earthdawn4eV2/issues/760), [#2983](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2983)
 
-### Nethermancer
+#### Nethermancer
 
-#### Circle 1
+##### Circle 1
 * Astral Spear ✅ 
 * Bone Circle [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * Dark Messenger [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
@@ -476,7 +478,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Spirit Dart ✅ 
 * Spirit Grip ✅ 
 
-#### Circle 2
+##### Circle 2
 * Aspect of the Fog Ghost [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * Chilling Circle [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
 * Death's Head [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
@@ -485,7 +487,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Shield Mist [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Summon Fog Ghost [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#2986](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2986), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 
-#### Circle 3
+##### Circle 3
 * Arrow of Night [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Aspect of the Bone Spirit [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 * Aspect of the Cowardly Skulk [#2578](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2578) [#2961](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2961)
@@ -494,7 +496,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Pain [#2987](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2987)
 * Summon Bone Spirit [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625), [#1680](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1680)
 
-#### Circle 4
+##### Circle 4
 * Aspect of the Menacing Tyrant [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565), [#1878](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1878)
 * Dark Spy [#2865](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2865)
 * Evil Eye [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574),[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
@@ -502,7 +504,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Nightflyer's Cloak [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2991](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2991)
 * Viewpoint [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
 
-#### Circle 5
+##### Circle 5
 * Aspect of the Cruel Physician [#2668](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2668)
 * Blind [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Circle of Astral Protection [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
@@ -510,7 +512,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Reverse Withering ✅ 
 * Wither Limb [#2993](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2993)
 
-#### Circle 6
+##### Circle 6
 * Astral Maw [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#2998](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2998)
 * Bone Shatter [#2999](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2999)
 * Debilitating Gloom [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880)
@@ -518,7 +520,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Recovery ✅ 
 * Step Through Shadow [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 
-#### Circle 7
+##### Circle 7
 * Aspect of the Casual Murderer [#3000](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3000)
 * Astral Beacon [#3003](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3003)
 * Bone Pudding ✅ 
@@ -526,7 +528,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Foul Vapors [#2880](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2880), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996), [#3004](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3004)
 * Restrain Entity --> create an effect and find an icon for it. its mostly roleplaying though.
 
-#### Circle 8
+##### Circle 8
 * Aspect of the Astral Savant [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Horror Call [#2449](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2449), [#2625](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2625)
 * Netherblade [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866), [#3006](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3006)
@@ -534,9 +536,9 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Spirit Portal ✅ 
 * Wither Away ✅ (its nothing to track game mechanics wise, its just evil)
 
-### Wizard
+#### Wizard
 
-#### Circle 1
+##### Circle 1
 * Astral Sense [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) ,[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271)
 * Bedazzling Display of Logic [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
 * Catseyes [#976](https://github.com/patrickmohrmann/earthdawn4eV2/issues/976)
@@ -549,7 +551,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Speed Reading [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574) ,[#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
 * Wall Walker [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
 
-#### Circle 2
+##### Circle 2
 * Astral Shield ✅ 
 * Baseline Subtraction [#3008](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3008)
 * Crushing Will ✅ 
@@ -557,7 +559,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Rope Ladder ✅ 
 * Seeking Sight ✅ 
 
-#### Circle 3
+##### Circle 3
 * Astral Targeting [#2883](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2883), [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 * Aura Strike ✅ 
 * Combat Fury ✅ 
@@ -565,7 +567,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Levitate ✅ 
 * Wizard Mark ✅ 
 
-#### Circle 4
+##### Circle 4
 * Ball of String ✅ 
 * Binding Threads [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Evolved Consciousness [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
@@ -573,7 +575,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Lighten Load ✅ 
 * Wizard's Cloak [#3009](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3009)
 
-#### Circle 5
+##### Circle 5
 * Flight [#3010](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3010)
 * Giant Size [#2883](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2883)
 * Mystic Shock ✅ 
@@ -581,7 +583,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Slow [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937)
 * Weapon Back [#3012](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3012)
 
-#### Circle 6
+##### Circle 6
 * Displace Self [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574)
 * Energy Shield [#2863](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2863)
 * Loan Spell [#3013](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3013)
@@ -589,7 +591,7 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Razor Orb [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Sleep ✅ 
 
-#### Circle 7
+##### Circle 7
 * Call ✅ 
 * Confusing Weave [#3014](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3014)
 * Dislodge Spell [#3015](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3015)
@@ -597,10 +599,12 @@ regarding sensing Illusions. [#2970](https://github.com/patrickmohrmann/earthdaw
 * Mystic Net [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#2966](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2966)
 * Spellstore [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981), [#3016](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3016)
 
-#### Circle 8
+##### Circle 8
 * Astral Catastrophe [#2996](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2996)
 * Catch Spell [#2574](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2574), [#3017](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3017)
 * Compression Bubble [#3018](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3018)
 * Karma Cancel [#2575](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2575), [#3019](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3019)
 * Spell Cage [#3020](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3020)
 * Spell Snatcher [#3021](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3021)
+
+## Changes with V14.0.0
