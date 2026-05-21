@@ -7,11 +7,30 @@ This module contains:
 * All necessary powers
 * All Thread items from the Game Masters Guide
 
-# Changes with V13.1.0
+# Changelog 
+
+## Changes with V14.0.0
+
+## Changes with V13.1.1
+
+### Powers
+* Spellcasting ✅ 
+* Vulnerability to Air [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Earth [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Fire [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Water [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+* Vulnerability to Wood [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
+
+### Maneuver
+* ❌ Removed Shocking Touch (now in the Compendium)
+
+### Actors
+
+## Changes with V13.1.0
 The module now supports the new system ed4e. The old system will not get any further support.
 
-## Powers
-### Attacks
+### Powers
+#### Attacks
 * (attack) 
 * Bite
 * Claws
@@ -19,7 +38,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Unarmed
 * Acid Breath [#3203](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3203)
 
-### Powers
+#### Powers
 * Absolute Awareness [#3255](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3255)
 * Acid Armor ✅ 
 * Adaptability [#3233](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3233); [#3234](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3234); [#3246](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3246)
@@ -205,7 +224,7 @@ The module now supports the new system ed4e. The old system will not get any fur
 * Wingbeat [#3378](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3378)
 * Wood Spear ✅ 
 
-### Maneuver
+#### Maneuver
 base for all maneuvers are the following Requirements [#3382](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3382); [#3199](https://github.com/patrickmohrmann/fvtt-earthdawne4e/issues/3199)
 * Armor Cutter [#2866](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2866)
 * Back Attack [#3386](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3386)
@@ -284,10 +303,10 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Wing Buffet (Creature) [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * You Won’t Be Needing That (Opponent) ✅
 
-### Actors
+#### Actors
 * several actors are immune to knockdown, this is currently set to a step 99 but has to be enhanced
 
-### Thread items
+#### Thread items
 * All thread item effects have to be assigned to the ranks after adding them to the world/actor (this will be addressed in Foundry V14)
 * Band of the Elements [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)
 * Bracers of Aras Rank 5 [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679) 
@@ -324,17 +343,3 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * Thread crystal Ringlet ✅ 
 * Thread Sword --> attack bonus with this weapon
 
-# Changes with V13.1.1
-
-## Powers
-* Spellcasting ✅ 
-* Vulnerability to Air [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
-* Vulnerability to Earth [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
-* Vulnerability to Fire [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
-* Vulnerability to Water [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
-* Vulnerability to Wood [#3374](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3374); [#3376](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3376)
-
-## Maneuver
-* ❌ Removed Shocking Touch (now in the Compendium)
-
-## Actors
