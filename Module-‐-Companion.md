@@ -13,11 +13,15 @@ This module contains:
 
 Current version is V13.1.0
 
-# Changes with V13.1.0
+# Changelog 
+
+## Changes with V14.0.0
+
+## Changes with V13.1.0
 
 The module now supports the new system ed4e. The old system will not get any further support.
 
-## Talents
+### Talents
 
 In general all Talents are created and ready to use. If there is a link associated to a talent, this means there are still some features in the backlog to improve the usability.
 
@@ -111,7 +115,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Witty Repartee [#2623](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2623)
 * World Pulse [#981](https://github.com/patrickmohrmann/earthdawn4eV2/issues/981)
 
-## Skills
+### Skills
 * Aggressive Maneuver [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539) @IconMissing
 * Feint [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#3485](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3485) @IconMissing 
 * Intimidating Bellow @IconMissing
@@ -120,7 +124,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Setup @IconMissing
 * Swing Attack [#3487](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3487) 
 
-## Knacks (restrictions and further requirements have to be done for all knacks)
+### Knacks (restrictions and further requirements have to be done for all knacks)
 * Acrobatic Recovery ✅ 
 * Acrobatic Strike [#1867](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1867), [#2539](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2539), [#1075](https://github.com/patrickmohrmann/earthdawn4eV2/issues/1075)
 * Control the Tempo [#3488](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3488)
@@ -258,7 +262,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Flirting  ✅
 * Seduction  ✅
 
-## Thread Items
+### Thread Items
 * Aetrin [#1864](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/1864)
 * Amulet of Agamon ✅ 
 * Astral Sextant [#3553](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3553)
@@ -309,7 +313,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Twilight Staff [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271), [#3502](https://github.com/patrickmohrmann/earthdawn4eV2/issues/3502)
 * Venna's Armor [#3558](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3558)
 
-## Maneuver
+### Maneuver
 * Absorbing Strike [#3589](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3589)
 * Agonizing Wound ✅ 
 * Agony [#3691](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3691)
@@ -385,7 +389,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Whisker Trim [#3603](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3603)
 * Zapped! [#3604](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3604)
 
-## Powers
+### Powers
 * Already Blind [#3255](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3255)
 * Aquatic Nature ✅ 
 * Astral Attack [#3605](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3605)
@@ -548,7 +552,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wither Away ✅ 
 * Zap [#3203](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3203)
 
-## Actors
+### Actors
 * Afanc ✅ 
 * Antlion, Badlands ✅ 
 * Ape, Dread [#3439](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3439)
@@ -653,7 +657,7 @@ In general all Talents are created and ready to use. If there is a link associat
 * Wingflayer, Greater ✅ 
 * Wormskull, Greater ✅ 
 
-## Masks
+### Masks
 * Astral - Awakened ✅ 
 * Astral - Empyrean ✅ 
 * Astral - Ethereal ✅ 
@@ -725,5 +729,3 @@ In general all Talents are created and ready to use. If there is a link associat
 * Undead - Putrefied ✅ 
 * Undead - Rancid ✅ 
 * Undead - Rotten ✅ 
-
-# Changes with V13.1.1
