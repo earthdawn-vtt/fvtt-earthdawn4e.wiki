@@ -451,31 +451,28 @@ Only affecting the ed4e system.
 * Wastelander [#2536](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2536), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
 * Well Connected [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * What Ka’tosh Demands [#3792](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3792)
-* Wild Growth
-* Wind Dance
-* Wind Dodge
-* Wind Mastery
-* Wind Slash
-
-
-
-* Windmaster
-* Windmaster Technique
-* Windmaster Training
-* Windmaster’s Advantage
-* Windmaster’s Dance
-* Windmaster’s Resilience
-* Wing Mastery
-* Wood Blend
-* Wood Dash
-* Wood Elemental Affinity
-* Wood Excursion
-* Wood Wings
-* Woodman’s Hunt
-* Woodsman
-* Woodsman Spells
-* Woodsman’s Home
-* Wriggle
+* Wild Growth [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Wind Dance [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Wind Dodge [#3857](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3857), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Wind Mastery ✅ 
+* Wind Slash [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Windmaster ✅ 
+* Windmaster Technique [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Windmaster Training [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Windmaster’s Advantage [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Windmaster’s Dance [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Windmaster’s Resilience [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Wing Mastery [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845)
+* Wood Blend [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
+* Wood Dash ✅ 
+* Wood Elemental Affinity [#3845](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3845), [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Wood Excursion ✅ 
+* Wood Wings [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+* Woodman’s Hunt [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Woodsman ✅ 
+* Woodsman Spells ✅ 
+* Woodsman’s Home [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
+* Wriggle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 
 
 ## Spells
