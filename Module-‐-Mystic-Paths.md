@@ -127,14 +127,6 @@ Current version is V13.0.0
 * Pack Leadership
 * Spirit Fuse
 * Spirit Pact
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
 
 ### Knacks
 * Abyss Gazes Back [#3803](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3803), [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
@@ -475,6 +467,56 @@ Current version is V13.0.0
 * Woodsman Spells ✅ 
 * Woodsman’s Home [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Wriggle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
+
+### Spellknacks
+* Cleansing Force
+* Extended Resist Earth
+* Extended Resist Wood
+* Mountain Climb
+* Natural Formation
+* Potent Filtration
+* Entangling Shield
+* Bountiful Harvest
+* Explosive Growth
+* Cultivated Renewal
+* Fortified Renewal
+* Shattering Spear
+* Treacherous Ground
+* Wyrm Wood Spear
+* Contained Blast
+* Earth’s Renewal
+* Selective Tremors
+* Earth’s Passage
+* Crushing Hand of Stone
+* Deadly Venom
+* Stone Wall
+* The Queen’s Kiss
+* Venomous Missile
+* Blood Encryption
+* Encoded Communique
+* Extend Encryption
+* Innocuous Text
+* Part of the Crowd
+* Remove Doubt
+* Temporary Tattoo
+* Unassuming Face
+* Innocent Bustle
+* Nobody There
+* Chango!
+* Days of Silence
+* Hours of Silence
+* Nothing Up My Sleeves
+* Name Bone Circle
+* Share Bone Circle
+* Shadow Box
+* Named Grave Message
+* Transcribe Grave Message
+* Piercing Surveillance
+* Ranged Surveillance
+* Cram Session
+* Monitor Emotions
+* Overland Travel
+* Uplifted Cognizance
 
 
 ### Spells
