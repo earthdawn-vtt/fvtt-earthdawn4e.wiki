@@ -109,16 +109,16 @@ Current version is V13.0.0
 * Wood walk ✅ 
 * Woodsman ✅ 
 
-### Skills
-* Bland Stride
-* Cast Net
-* Deep Diver
-* Dive Attack
-* Peer Review
-* Read river
-* Studied Counter
-* Tail dance
-* Wind Dance
+### Skills (see talents or knacks)
+* Bland Stride  (see talents or knacks)
+* Cast Net (see talents or knacks)
+* Deep Diver (see talents or knacks)
+* Dive Attack (see talents or knacks)
+* Peer Review (see talents or knacks)
+* Read river (see talents or knacks)
+* Studied Counter (see talents or knacks)
+* Tail dance (see talents or knacks)
+* Wind Dance (see talents or knacks)
 
 ### Special Abilities
 * Karma on Spirit Handling
