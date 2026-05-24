@@ -589,8 +589,25 @@ Current version is V13.0.0
 * 
 
 #### Powers
-* Aid Ally ❌  special
-* 
+* Aid Ally [#3870](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3870)
+* Danger Sense [#2563](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2563)
+* Disarm Trap [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Down Strike [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Eagle Eye [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Enhance Ally [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242), [#3871](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3871)
+* Haggle [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Knowledge ✅ 
+* Lock Picking [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Pack Call [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Picking Pockets [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Sprint [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Tiger Spring [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Trace [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+
+
+#### Maneuver
+* Gentle Resistance
+
 
 ### Actor
 
