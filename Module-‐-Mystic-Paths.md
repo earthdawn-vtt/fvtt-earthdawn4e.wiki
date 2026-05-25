@@ -596,6 +596,7 @@ Current version is V13.0.0
 * Eagle Eye [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Enhance Ally [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242), [#3871](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3871)
 * Haggle [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Howl ✅ 
 * Knowledge ✅ 
 * Lock Picking [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Pack Call [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
