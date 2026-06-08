@@ -27,7 +27,7 @@ Current version is V13.0.0
 * Shaman  ✅ 
 
 ## Paths
-* Brother of Stone
+* Brother of Stone ✅ 
 * Fire Eater
 * Horror Stalker
 * Journeyman
