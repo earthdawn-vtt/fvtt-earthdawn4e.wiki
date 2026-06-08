@@ -21,10 +21,10 @@ Current version is V13.0.0
 ## Changes with V14.0.0
 
 ### Disciplines
-* Boatman
+* Boatman ✅ 
 * Gauntlet ✅ 
-* Sailor
-* Shaman 
+* Sailor ✅ 
+* Shaman  ✅ 
 
 ## Paths
 * Brother of Stone
