@@ -206,7 +206,7 @@ Current version is V13.0.0
 * Double Cut [#3518](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3518)
 * Doublespeak ✅ 
 * Doublethink [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
-* Dragging Parry [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832
+* Dragging Parry [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), [#3832](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3832)
 * Dreadsight [#2618](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2618)
 * Earth Armor [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920)
 * Earth Awareness ✅ 
