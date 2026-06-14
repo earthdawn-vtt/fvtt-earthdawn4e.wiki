@@ -178,7 +178,7 @@ Current version is V13.0.0
 * Ch’tard Sting open question at fasa Discord https://discord.com/channels/328545846935158785/328545930057875457/1501930473650389122
 * Ch’tard Strike [#3001](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3001), [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538)
 * Channel Fire [#3828](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3828)
-* Cleansing Chill [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781), [#2679][https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Cleansing Chill [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781), [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Clear the Floor [#2557](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2557)
 * Clear View ✅ 
 * Communal Gahad ✅ this will not be covered by the system to be automatic (manual step bonus is enough)
