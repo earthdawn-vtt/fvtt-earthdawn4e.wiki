@@ -274,7 +274,7 @@ Current version is V13.0.0
 * Improvised Alibi [#2565](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2565)
 * Incite ✅ 
 * Inflame Passion [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919), [#2536](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2536)
-* Infuriate [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385
+* Infuriate [#3538](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3538), [#3385](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3385)
 * Inquisition of Tyrants [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Insurgency [#2726](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2726)
 * Investigative Expertise [#2920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2920), [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
