@@ -28,17 +28,17 @@ Current version is V13.0.0
 
 ## Paths
 * Brother of Stone ✅ 
-* Fire Eater
-* Horror Stalker
-* Journeyman
-* Liberator
-* Messenger
-* Outcast
-* Purifier
-* Scholar
-* Tail Dancer
-* Windmaster
-* Woodsman
+* Fire Eater ✅
+* Horror Stalker ✅
+* Journeyman ✅
+* Liberator ✅
+* Messenger ✅
+* Outcast ✅
+* Purifier ✅
+* Scholar ✅
+* Tail Dancer ✅
+* Windmaster ✅
+* Woodsman ✅
 
 ### Talents
 * Ancient bonds [#3630](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3630)
@@ -474,49 +474,49 @@ Current version is V13.0.0
 * Extended Resist Wood [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
 * Mountain Climb [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
 * Natural Formation ✅ 
-* Potent Filtration 
+* Potent Filtration [#3896](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3896)
 * Entangling Shield [#3892](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3892)
-* Bountiful Harvest
-* Explosive Growth
-* Cultivated Renewal
-* Fortified Renewal
-* Shattering Spear
-* Treacherous Ground
-* Wyrm Wood Spear
-* Contained Blast
-* Earth’s Renewal
-* Selective Tremors
-* Earth’s Passage
-* Crushing Hand of Stone
-* Deadly Venom
-* Stone Wall
-* The Queen’s Kiss
-* Venomous Missile
-* Blood Encryption
-* Encoded Communique
-* Extend Encryption
-* Innocuous Text
-* Part of the Crowd
-* Remove Doubt
-* Temporary Tattoo
-* Unassuming Face
-* Innocent Bustle
-* Nobody There
-* Chango!
-* Days of Silence
-* Hours of Silence
-* Nothing Up My Sleeves
-* Name Bone Circle
-* Share Bone Circle
-* Shadow Box
-* Named Grave Message
-* Transcribe Grave Message
-* Piercing Surveillance
-* Ranged Surveillance
-* Cram Session
-* Monitor Emotions
-* Overland Travel
-* Uplifted Cognizance
+* Bountiful Harvest ✅ 
+* Explosive Growth [#3897](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3897)
+* Cultivated Renewal ✅ 
+* Fortified Renewal [#3898](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3898)
+* Shattering Spear [#3899](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3899)
+* Treacherous Ground ✅ 
+* Wyrm Wood Spear [#3900](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3900)
+* Contained Blast ✅ 
+* Earth’s Renewal ✅ 
+* Selective Tremors ✅
+* Earth’s Passage [#3901](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3901)
+* Crushing Hand of Stone [#3902](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3902), [#3903](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3903)
+* Deadly Venom [#3904](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3904)
+* Stone Wall [#2927](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2927)
+* The Queen’s Kiss  [#3904](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3904)
+* Venomous Missile ✅ 
+* Blood Encryption ✅ 
+* Encoded Communique ✅ 
+* Extend Encryption ✅ 
+* Innocuous Text ✅ 
+* Part of the Crowd ✅ 
+* Remove Doubt ✅ 
+* Temporary Tattoo ✅ 
+* Unassuming Face [#2937](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2937), [#2271](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2271),[#2938](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2938)
+* Innocent Bustle ✅ 
+* Nobody There ✅ 
+* Chango! ✅ 
+* Days of Silence ✅ 
+* Hours of Silence ✅ 
+* Nothing Up My Sleeves ✅ 
+* Name Bone Circle ✅ 
+* Share Bone Circle ✅ 
+* Shadow Box  ✅ 
+* Named Grave Message  ✅ 
+* Transcribe Grave Message  ✅ 
+* Piercing Surveillance ✅ 
+* Ranged Surveillance [#2980](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2980)
+* Cram Session ✅
+* Monitor Emotions [#3905](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3905)
+* Overland Travel [#3906](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3906)
+* Uplifted Cognizance ✅
 
 
 ### Spells
