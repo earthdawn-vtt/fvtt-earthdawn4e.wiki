@@ -469,13 +469,13 @@ Current version is V13.0.0
 * Wriggle [#2919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2919)
 
 ### Spellknacks
-* Cleansing Force
-* Extended Resist Earth
-* Extended Resist Wood
-* Mountain Climb
-* Natural Formation
-* Potent Filtration
-* Entangling Shield
+* Cleansing Force [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Extended Resist Earth [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Extended Resist Wood [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Mountain Climb [#3781](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3781)
+* Natural Formation ✅ 
+* Potent Filtration 
+* Entangling Shield [#3892](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3892)
 * Bountiful Harvest
 * Explosive Growth
 * Cultivated Renewal
@@ -584,19 +584,22 @@ Current version is V13.0.0
 * War Party [#3679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3679)
 
 ### Powers
-#### Attacks
-* 
-* 
-
 #### Powers
 * Aid Ally [#3870](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3870)
+* Astral Pocket (See Talent)
+* Chameleon (See Talent)
+* Connected Like a Bartender ✅ 
 * Danger Sense [#2563](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2563)
 * Disarm Trap [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Down Strike [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Dream Thief (See Talent)
 * Eagle Eye [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
+* Echolocation (See Talent)
 * Enhance Ally [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242), [#3871](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3871)
+* Escape Plan (See Talent)
 * Haggle [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Howl ✅ 
+* Impossible Hide (See Talent)
 * Knowledge ✅ 
 * Lock Picking [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Pack Call [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
@@ -605,10 +608,8 @@ Current version is V13.0.0
 * Tiger Spring [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 * Trace [#3242](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3242)
 
-
 #### Maneuver
 * Gentle Resistance
-
 
 ### Actor
 
