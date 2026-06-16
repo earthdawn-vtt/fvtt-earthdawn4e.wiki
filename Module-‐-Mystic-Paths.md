@@ -611,6 +611,19 @@ Current version is V13.0.0
 #### Maneuver
 * Gentle Resistance
 
+### Goods
+#### Armor
+* Bark
+* Crystalweave
+* Skora Mail [#3909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3909)
+* Stone Disk
+* Stone Net
+* Trim Wood
+* Wood Tile
+
+#### Weapons
+#### Common Magic Items
+
 ### Actor
 
 ### Example Character
