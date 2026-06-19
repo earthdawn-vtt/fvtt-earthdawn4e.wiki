@@ -613,16 +613,82 @@ Current version is V13.0.0
 
 ### Goods
 #### Armor
-* Bark
-* Crystalweave
+* Bark ✅ 
+* Crystalweave ✅ 
 * Skora Mail [#3909](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3909)
-* Stone Disk
-* Stone Net
-* Trim Wood
-* Wood Tile
+* Stone Disk ✅ 
+* Stone Net ✅ 
+* Trim Wood ✅ 
+* Wood Tile ✅ 
+* all Partial Armor ✅ 
+
+#### Common Magic Items
+* Nordaltres ✅ 
+
+#### Shields
+* Stone Shield
+* Bark Shield
 
 #### Weapons
-#### Common Magic Items
+* Barbed Nets [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810),  [#2817](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2817)
+* Casting Nets [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810),  [#2817](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2817)
+* Ch’tard Thorn ✅ 
+* Raid Spear✅ 
+* Stone Maul [#2641](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2641)
+* Tail Dancer Blade ✅ 
+* Troll Battle Axe ✅ 
+* Troll Dagger [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* Troll Flail ✅ 
+* Troll Mace ✅ 
+* Troll Pole Axe ✅
+* Troll Quarterstaff [#2815](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2815)
+* Troll Spear [#2814](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2814), [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* Troll Throwing Axe [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* Troll Two-handed Sword ✅
+* Troll Warhammer ✅
+* Windling Dagger ✅
+* Windling Quarterstaff [#2815](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2815)
+* Windling Short Sword ✅
+* Windling Two-handed Sword ✅
+* Barbed Throwing Nets  [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810),  [#2817](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2817)
+* Throwing Nets [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807),  [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810),  [#2817](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2817)
+* Troll Bola  [#2810](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2810),  [#2817](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2817)
+* Troll Dagger (Throwing) [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* Troll Spear (Throwing) [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* Troll Throwing Axe [#2807](https://github.com/patrickmohrmann/earthdawn4eV2/issues/2807)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
 
 ### Actor
 
