@@ -8,4 +8,108 @@ Das Module enthält:
 * Zwei Szenen von Barsaive, eine mit allem Markierungen und eine ohne.
 * Ein Journal das den Textinhalt des Spielleiterhandbuches beinhaltet.
 
-Aktuelle Version ist V13.0.0
+Aktuelle Version ist V14.0.0
+
+## Änderungen mit V14.0.0
+
+Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
+
+Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das System earthdawn4e
+
+# Powers
+* Raserei vom Brithan --> In die Enge Getriebene Raserei
+* Versetzen vom Oger Zwilling --> Zwilling Versetzen
+
+
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+
