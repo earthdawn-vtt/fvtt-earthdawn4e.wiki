@@ -31,15 +31,15 @@ Only affecting the ed4e system.
 * Animal Bond ✔️ (see PG)
 * Animal Leadership ✔️ (see Companion)
 * Animal Talk ✔️ (see PG)
-* Armor of Thystonius
+* Armor of Thystonius [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#3812](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3812)
 * Artisan ✔️ (see PG)
 * Artist ✔️ (see PG)
 * Assess Intentions ✔️ (see Companion)
-* Astendar’s Muse
-* Astendar’s Voice
+* Astendar’s Muse ✅ 
+* Astendar’s Voice [#3086](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3086)
 * Astral Sight ✔️ (see PG)
 * Avoid Blow ✔️ (see PG)
-* Awaken the Wood
+* Awaken the Wood [#3916](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3916)
 * Awareness ✔️ (see PG)
 * Bardic Voice ✔️ (see Companion)
 * Battle Bellow ✔️ (see PG)
@@ -47,12 +47,12 @@ Only affecting the ed4e system.
 * Beast Summons ✔️ (see Companion)
 * Bloom and Flourish ✅ 
 * Book Memory ✔️ (see PG)
-* Break Shackles
+* Break Shackles ✅ 
 * Bribery ✔️ (see PG)
-* Buttress Armor
+* Buttress Armor [#3917](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3917)
 * Call Animal Companion ✔️ (see PG)
-* Chains of Obedience
-* Challenge of Dis
+* Chains of Obedience [#3918](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3918)
+* Challenge of Dis [#3919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3919)
 * Cold Reminder
 * Compel ✔️ (see PG)
 * Conceal Object ✔️ (see PG)
