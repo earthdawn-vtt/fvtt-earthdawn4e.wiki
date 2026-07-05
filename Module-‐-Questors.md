@@ -53,7 +53,7 @@ Only affecting the ed4e system.
 * Call Animal Companion ✔️ (see PG)
 * Chains of Obedience [#3918](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3918)
 * Challenge of Dis [#3919](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3919)
-* Cold Reminder
+* Cold Reminder [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Compel ✔️ (see PG)
 * Conceal Object ✔️ (see PG)
 * Conversation ✔️ (see PG)
@@ -61,20 +61,20 @@ Only affecting the ed4e system.
 * Creature Analysis ✔️ (see PG)
 * Danger Sense ✔️ (see PG)
 * Defiant Shout ✔️ (see Companion)
-* Desolate
-* Detail Oriented
+* Desolate [#3920](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3920), [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660)
+* Detail Oriented [#3922](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3922)
 * Diplomacy ✔️ (see PG)
 * Disarming Smile ✔️ (see Companion)
 * Disguise Self ✔️ (see PG)
 * Dominate Beast ✔️ (see PG)
-* Durability 5
+* Durability 5 ✅ 
 * Eidetic Memory ✔️ (see Companion)
 * Emotion Song ✔️ (see PG)
 * Empathic Command ✔️ (see Companion)
 * Empathic Sense ✔️ (see PG)
-* Enchanted Gift
-* Encouraging Oratory
-* Energy in Motion
+* Enchanted Gift  [#3923](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3923)
+* Encouraging Oratory [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660)
+* Energy in Motion [#3924](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3924)
 * Entertainer ✔️ (see PG)
 * Etiquette ✔️ (see PG)
 * Evaluate ✔️ (see Companion)
