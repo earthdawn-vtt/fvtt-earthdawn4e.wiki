@@ -83,8 +83,8 @@ Only affecting the ed4e system.
 * Fertility’s Season ✅ 
 * First Impression ✔️ (see PG)
 * Forgery ✔️ (see PG)
-* Fortify
-* Friend of the Land
+* Fortify [#3926](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3926)
+* Friend of the Land [#2271](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2271)
 * Frighten ✔️ (see PG)
 * Garlen’s Relief [#3654](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3654)
 * Garlen’s Solace [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
@@ -92,8 +92,8 @@ Only affecting the ed4e system.
 * Gift of Life [#3668](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3668)
 * Gliding Stride ✔️ (see PG)
 * Graceful Exit ✔️ (see PG)
-* Grave Commands
-* Grave Empowerment
+* Grave Commands ✅ 
+* Grave Empowerment ✅ 
 * Great Leap ✔️ (see PG)
 * Grip of Chorrolis
 * Haggle ✔️ (see PG)
