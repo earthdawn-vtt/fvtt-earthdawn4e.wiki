@@ -24,6 +24,7 @@ Only affecting the ed4e system.
 * Vestrial (Mad Passion)
 
 ## Devotions
+in general for a lot of devotions this epic is important [#3930](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3930)
 * Acrobatic Defense ✔️ (see PG)
 * Acting ✔️ (see PG)
 * Air Speaking ✔️ (see PG)
@@ -95,36 +96,36 @@ Only affecting the ed4e system.
 * Grave Commands ✅ 
 * Grave Empowerment ✅ 
 * Great Leap ✔️ (see PG)
-* Grip of Chorrolis
+* Grip of Chorrolis [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Haggle ✔️ (see PG)
 * Heal Animal Companion ✔️ (see Companion)
-* Heart’s Wish
+* Heart’s Wish ✅ 
 * Heartening Laugh ✔️ (see PG)
-* Hone Weapon
+* Hone Weapon [#3927](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3927)
 * Impossible Hide ✔️ (see Companion)
 * Impressive Display ✔️ (see PG)
-* Incite Obsession
-* Incite Rage
-* Incite Rebellion
-* Inspired Endurance
-* Inspired Might
+* Incite Obsession [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Incite Rage [#2575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2575)
+* Incite Rebellion  [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Inspired Endurance [#3928](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3928)
+* Inspired Might [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Intimidating Bellow ✔️ (see Companion)
-* Inspired Tenacity
-* Invigorate
-* Jaspree’s Solace
-* Jury-Rig
+* Inspired Tenacity [#3929](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3929)
+* Invigorate ✅ 
+* Jaspree’s Solace [#3933](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3933)
+* Jury-Rig ✅ 
 * Lasting Impression ✔️ (see PG)
 * Leadership ✔️ (see PG)
 * Let’s Make a Deal
 * Lifesight ✔️ (see PG)
 * Lion Heart ✔️ (see PG)
 * Lip Reading ✔️ (see Companion)
-* Living Death
-* Love in Bloom
+* Living Death [#2575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2575)
+* Love in Bloom [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Melee Weapons ✔️ (see PG)
 * Mimic Voice ✔️ (see PG)
-* Mynbruje’s Eye
-* Open Mind
+* Mynbruje’s Eye [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
+* Open Mind [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Passion’s Comfort [#3661](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3661), [#3660](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3660), [#2542](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2542)
 * Passion’s Empowerment [#3662](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3662)
 * Passion’s Insight ✅ 
@@ -132,12 +133,12 @@ Only affecting the ed4e system.
 * Perfect Focus ✔️ (see Companion)
 * Photographic Memory ✔️ (see Companion)
 * Physician ✔️ (see PG)
-* Pidgin
+* Pidgin [#981](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/981)
 * Plant Talk ✔️ (see Companion)
 * Poisoned Influence ✔️ (see Companion)
-* Project Management
+* Project Management ✅ 
 * Psychometry ✔️ (see Companion)
-* Questor
+* Questor ✅ 
 * Rally ✔️ (see Companion)
 * Remember Conversation ✔️ (see Companion)
 * Research ✔️ (see PG)
@@ -154,22 +155,22 @@ Only affecting the ed4e system.
 * Stealthy Stride ✔️ (see PG)
 * Steel Thought ✔️ (see PG)
 * Steely Stare ✔️ (see PG)
-* Stride of Floranuus
+* Stride of Floranuus ✅ 
 * Streetwise ✔️ (see PG)
-* Submit
+* Submit [#2575](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2575), [#3934](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3934)
 * Surprise Strike ✔️ (see PG)
 * Tactics ✔️ (see PG)
-* Taste of Power
-* Telling the Tale
+* Taste of Power [#3935](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3935)
+* Telling the Tale (see companion)
 * Thought Link ✔️ (see PG)
-* Torment
+* Torment [#3936](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3936)
 * Touching the Past ✔️ (see Companion)
 * Tracking ✔️ (see PG)
 * True Sight ✔️ (see PG)
 * Undermine ✔️ (see Companion)
-* Upandal’s Armory
-* Upandal’s Palisade
-* Vestrial’s Tongue
+* Upandal’s Armory ✅ 
+* Upandal’s Palisade [#3937](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3937)
+* Vestrial’s Tongue [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679)
 * Vicious Wound ✔️ (see Companion)
 * Vital Strike ✔️ (see Companion)
 * Wilderness Survival ✔️ (see PG)
