@@ -10,8 +10,8 @@ Current version is V13.0.0
 Only affecting the ed4e system.
 
 ## Questors
-* Astendar
-* Chorrolis
+* Astendar ✅ 
+* Chorrolis ✅ 
 * Dis (Mad Passion)
 * Floranuus
 * Garlen ✅ 
