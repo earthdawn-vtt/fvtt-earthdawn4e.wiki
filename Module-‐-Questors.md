@@ -13,15 +13,15 @@ Only affecting the ed4e system.
 * Astendar ✅ 
 * Chorrolis ✅ 
 * Dis (Mad Passion) ✅ 
-* Floranuus
+* Floranuus ✅ 
 * Garlen ✅ 
-* Jaspree
-* Lochost
-* Mynbruje
-* Raggok (Mad Passion)
-* Thystonius
-* Upandal
-* Vestrial (Mad Passion)
+* Jaspree ✅ 
+* Lochost ✅
+* Mynbruje ✅
+* Raggok (Mad Passion) ✅
+* Thystonius ✅
+* Upandal ✅
+* Vestrial (Mad Passion) ✅
 
 ## Devotions
 in general for a lot of devotions this epic is important [#3930](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3930)
