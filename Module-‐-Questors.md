@@ -12,7 +12,7 @@ Only affecting the ed4e system.
 ## Questors
 * Astendar ✅ 
 * Chorrolis ✅ 
-* Dis (Mad Passion)
+* Dis (Mad Passion) ✅ 
 * Floranuus
 * Garlen ✅ 
 * Jaspree
