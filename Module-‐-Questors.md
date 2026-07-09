@@ -6,7 +6,7 @@ This module contains:
 * All devotions
 
 Current version is V13.0.0
-# Changes with V13.1.0
+# Changes with V14.0.0
 Only affecting the ed4e system.
 
 ## Questors
