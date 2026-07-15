@@ -16,6 +16,8 @@ Current version is V14.0.0
 # Changelog (newest version first)
 
 ## Changes with V14.0.0
+- added active effect compendium pack for discipline effects.
+- updated all disciplines with compendium active effects.
 
 
 ## Changes with V13.1.0
