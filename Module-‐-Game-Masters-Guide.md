@@ -10,6 +10,7 @@ This module contains:
 # Changelog 
 
 ## Changes with V14.0.0
+Update to Foundry VTT V14 compatibility
 
 ## Changes with V13.1.1
 
