@@ -63,16 +63,165 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Blutadern
 * Blutrausch
 * Brennende Aura
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Dämonenfaden
+* Dämonenmal
+* Dämonenmal Unterdrücken
+* Degenerierung
+* Dornen
+* Drachenodem
+* Drachensicht
+* Drachensprache
+* Eigensinnig
+* Einschnüren
+* Eisennetz
+* Eisfesseln
+* Eisige Berührung
+* Element Beeinflussen
+* Element Entfernen
+* Elementare Aura
+* Empathienetz
+* Empathische Wahrnehmung
+* Energie Ernten
+* Entsetzen
+* Erzürnender Geruch
+* Falle Reparieren
+* Falle Schmieden
+* Falltür
+* Falsche Gestalt
+* Finden
+* Fluch
+* Flügelschlag
+* Furcht
+* Gedanken der Verzweiflung
+* Gedankenspiegel
+* Gefrierende Aura
+* Gehärtete Rüstung
+* Gepanzerte Schuppen
+* Gestalt Wechseln
+* Gestaltwandlung
+* Gift
+* Gift Entdecken
+* Grausiges Antlitz
+* Hammerschlag
+* Harte Verhandlung
+* Heilender Regen
+* Heimlicher Schritt
+* Heulende Herausforderung
+* Hinterhalt
+* Hortgespür
+* Illusionäre Welt
+* Immun gegen Elektrizität
+* Immun gegen Feuer
+* Immun gegen Furcht
+* Immun gegen Kälte
+* Immun gegen Krankheiten
+* In die Enge Getriebene Raserei
+* Kampfgebrüll
+* Kampfrausch
+* Karma
+* Karma Verderben
+* Karmablockade
+* Karmaentzug
+* Karmaschub
+* Karmasenke
+* Klebriger Körper
+* Klebriges Sekret
+* Klettern
+* Konstrukt Schmieden
+* Körperlos
+* Krankheit
+* Kürbisgefängnis
+* Larven
+* Lasttier
+* Lebensblick
+* Leiche Beherrschen
+* Leiche Beleben
+* Leichengift
+* Löwenherz
+* Magie Neutralisieren
+* Magie Unterdrücken
+* Magieentzug
+* Magiewandlung
+* Manifestation
+* Manifestationsbeschränkung (Feuer)
+* Manifestationsbeschränkung (Erde)
+* Manifestationsbeschränkung (Holz)
+* Manifestationsbeschränkung (Wasser)
+* Mentaler Angriff
+* Netz
+* Netzfalle
+* Phantomtanz
+* Pheromone
+* Quälende Albträume
+* Quälende Stimme
+* Raserei
+* Realität Verderben
+* Regeneration
+* Reizspray
+* Resistenz
+* Rüstung Schinden
+* Rüstung Zerstören
+* Säurepanzer
+* Schadenstransfer
+* Schicksalswandlung
+* Schmerzen Widerstehen
+* Schwer zu Treffen
+* Schwimmen
+* Selbstmord Begehen
+* Semi-Aquatisch
+* Seuche Verursachen
+* Speer
+* Spruchzauberei
+* Spurenlesen
+* Stacheln
+* Sturmangriff
+* Sturmruf
+* Sturmspeer
+* Sturzangriff
+* Sturzflug
+* Temperatur
+* Tiere Bändigen
+* Todesfluch
+* Übereinkunft Korrumpieren
+* Überraschungsschlag
+* Überrumpelung
+* Ultraschallschrei
+* Unsichtbarkeit
+* Verängstigen
+* Verfluchtes Glück
+* Versetzen
+* Verspotten
+* Verstärkter Sinn [Gehör]
+* Verstärkter Sinn [Geruch]
+* Verstärkter Sinn [Geschmack]
+* Verstärkter Sinn [Sicht]
+* Verstärkter Sinn [Sicht]: Nachtsicht
+* Verstärkter Sinn [Sicht]: Wärmesicht
+* Verstärkter Sinn [Sonstiger]
+* Verstärkter Sinn [Tastsinn]
+* Verstärkter Sinn: Astralsicht
+* Verwandeln
+* Verwirrung
+* Verwundbarkeit gegen Erde
+* Verwundbarkeit gegen Feuer
+* Verwundbarkeit gegen Holz
+* Verwundbarkeit gegen Luft
+* Verwundbarkeit gegen Wasser
+* Verzückung
+* Vollkommene Aufmerksamkeit
+* Waffe Zerstören
+* Wahre Erde Entdecken
+* Wahres Element Entdecken
+* Wasserfallschlag
+* Weitsprung
+* Widernatürliches Leben
+* Wissen Teilen
+* Zorn
+* Zwilling Versetzen
+
+
+
+
 * 
 * 
 * 
