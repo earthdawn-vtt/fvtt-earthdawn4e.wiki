@@ -20,48 +20,49 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Raserei vom Brithan --> In die Enge Getriebene Raserei
 * Versetzen vom Oger Zwilling --> Zwilling Versetzen
 
-
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+## Angriffe
+* (Angriff)
+* Bissangriff
+* Blitz
+* Blitzschlag
+* Feueratem
+* Frostnetz
+* Häuten
+* Klauenangriff
+* Knochenformung
+* Lähmender Atem
+* Säureatem
+* Speigift
+* Todesblick
+* Todesdornen
+* Trampeln
+* Waffenlos
+* Zwillingsblitze
+## Kräfte
+* Affinität zu Geisterbeschwörern
+* Andere Beruhigen
+* Anpassungsfähigkeit
+* Aquatisch
+* Astrale Interferenz
+* Astrale Projektion
+* Astrale Tarnung
+* Astralportal
+* Aufmerksamkeit
+* Aura der Ehrfurcht
+* Aus dem Blickfeld gleiten
+* Beruhigen
+* Besänftigen
+* Beschwören
+* Beschwörer Stärken
+* Beschwörer Unterstützen
+* Bewegung in Erde
+* Bewegung in Wasser
+* Blendender Blick
+* Blitzrüstung
+* Blitzstart
+* Blutadern
+* Blutrausch
+* Brennende Aura
 * 
 * 
 * 
