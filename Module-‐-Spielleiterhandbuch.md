@@ -220,44 +220,84 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zwilling Versetzen
 
 ## Manöver
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Abwürgen
+* Anspringen
+* Auf die Augen!
+* Aufschlitzen
+* Aufspießen
+* Befleckung Bereinigen
+* Block den Strahl
+* Blutsauger
+* Bresche
+* Das Brauchst Du Nicht
+* Den Gefallen Erwidern
+* Desensitivieren
+* Einwickeln
+* Ernste Gefahr
+* Erzürnen
+* Fehlleiten
+* Feste Zudrücken
+* Feuer mit Feuer
+* Fleisch Schinden
+* Flügelschlag
+* Furchterregende Macht
+* Geerdeter Schlag
+* Gezackter Schwanz
+* Giftstachel
+* Graben
+* Greif- und Bissangriff
+* Haftloser Schlag
+* Hornfeger
+* Impulsvernichter
+* Ins Auge
+* K.O.-Schlag
+* Kälteschaden
+* Katzenkampf
+* Kein Entzug
+* Kettenblitz
+* Knack den Panzer
+* Krampfanfälle Verursachen
+* Loseisen
+* Mächtiger Sturzflug
+* Madenangriff
+* Phantomempathie
+* Präziser Schlag
+* Provozieren
+* Reizspray
+* Rückenangriff
+* Rüstungsschnitter
+* Schädel Eindrücken
+* Schattenpflock
+* Schattenschrei
+* Schlucken
+* Schmerzhafte Extraktion
+* Schwanzfeger
+* Sehnenbiss
+* Seuchenträger
+* Steigende Moral
+* Stutz den Flügel
+* Tentakel Abtrennen
+* Thoraxschlag
+* Todeskralle
+* Todesrolle
+* Überwältigen
+* Umfaller
+* Umrennen
+* Unschädlich Machen
+* Verdrehtes Metall
+* Verfluchen
+* Verschlingen
+* Verwirrender Schrei
+* Weggeweht
+* Weicher Unterbauch
+* Weltbewegender Kopfschmerz
+* Willkommen in meinem Salon
+* Wütender Fokus
+* Zerschmettern
+* Zieh den Stachel
+* Zu Langsam
+* Zu viele Köpfe
+
 
 
 
