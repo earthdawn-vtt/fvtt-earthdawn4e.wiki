@@ -311,7 +311,7 @@ base for all maneuvers are the following Requirements [#3382](https://github.com
 * All thread item effects have to be assigned to the ranks after adding them to the world/actor (this will be addressed in Foundry V14)
 * Band of the Elements [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274)
 * Bracers of Aras Rank 5 [#2679](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2679) 
-* Bracers of Obsidiman Strength ✅ 
+* Bracers of Obsidiman Strength [#3945](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3945)
 * Conspicuous Smuggler Rank 1 [#2274](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/2274) 
 * Elemental Long Spear Rank 5 --> Write Macro for extra damage
 * Espagra Saddle [#3506](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3506)
