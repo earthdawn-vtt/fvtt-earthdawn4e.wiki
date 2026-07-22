@@ -303,7 +303,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Armschützer der obsidianischen Stärke ✔️ 
 * Armschützer der Wildheit ✔️ 
 * Auffälliger Schmuggler ✔️ 
-* 
+* Band der Elemente ✔️ 
 * 
 * 
 * 
