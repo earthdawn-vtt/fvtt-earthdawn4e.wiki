@@ -298,6 +298,51 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zu Langsam
 * Zu viele Köpfe
 
+## Fadengegenstände
+* Aras-Armschützer ✔️ 
+* Armschützer der obsidianischen Stärke ✔️ 
+* Armschützer der Wildheit ✔️ 
+* Auffälliger Schmuggler ✔️ 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 
 
