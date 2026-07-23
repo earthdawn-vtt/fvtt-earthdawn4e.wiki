@@ -305,14 +305,16 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Auffälliger Schmuggler ✔️ 
 * Band der Elemente ✔️ 
 * Blitzohrring ✔️ 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Dornenbogen ✔️
+* Dornenmenschenspeer ✔️
+* Espagrasattel ✔️
+* Espagrastiefel ✔️
+* Faden-Axt ✔️
+* Faden-Instrument ✔️
+* Faden-Kriegsbogen ✔️
+* Faden Zauberstab ✔️
+* Fastoons Sehr Beeindruckender Stab ✔️
+* Feenrüstung ✔️
 * 
 * 
 * 
