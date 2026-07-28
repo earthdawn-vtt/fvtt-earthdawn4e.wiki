@@ -114,6 +114,38 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Üble wunde ✔️
 
 ## Fertigkeiten
+* Absichten einschätzen ✔️
+* Aggressives Manövrieren ✔️
+* Einschüchternder Ruf ✔️
+* Finte ✔️
+* Fluss lesen ✔️
+* Geduldiges manövrieren ✔️
+* Geschichten Erzählen ✔️
+* In die Falle locken ✔️
+* Kritischer Treffer ✔️
+* Lippenlesen ✔️
+* Orichalkum Läutern ✔️
+* Schätzen ✔️
+* Schildniederschlag ✔️
+* Schlagfertige Erwiderung ✔️
+* Schmerzen Widerstehen ✔️
+* Schwingende Bewegung ✔️
+* Schwungangriff ✔️
+* Üble Wunde ✔️
+* Vergifteter Einfluss ✔️
+* Verteidigungshaltung ✔️
+* Verzauberungsstruktur entwerfen ✔️
+* Waffenbruch ✔️
+* Wahres Element ernten - Erde ✔️
+* Wahres Element ernten - Feuer ✔️
+* Wahres Element ernten - Holz ✔️
+* Wahres Element ernten - Luft ✔️
+* Wahres Element ernten - Wasser ✔️
+* Wares Element entdecken - Erde ✔️
+* Wares Element entdecken - Feuer ✔️
+* Wares Element entdecken - Holz ✔️
+* Wares Element entdecken - Luft ✔️
+* Wares Element entdecken - Wasser ✔️
 
 ## Kniffe
 * Tierbeherrschung
