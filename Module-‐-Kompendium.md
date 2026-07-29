@@ -155,47 +155,43 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Tempo Kontrollieren ✔️
 * Arkane Flüche ✔️
 * Verhexen ✔️
-* Psychometrie
-* Vergangenheitsberührung
-* Dämoneninterferenz
-* Mobile interferenz
-* Lippenlesen
-* Astrale Untersuchung
-* Ungeklärter Fall
-* Fotografisches Gedächtnis
-* Unterhaltungsgedächtnis
-* Absichten Einschätzen
-* Vergifteter Einfluss
-* Zauber Absorbieren
-* Das Ist Für Mich
-* Grossartiger Auftritt
-* Geist Entdecken (Elementarismus)
-* Geist Entdecken (Geisterbeschwörung)
-* Geist Entdecken (Kundschafterweben)
+* Psychometrie ✔️
+* Vergangenheitsberührung ✔️
+* Dämoneninterferenz ✔️
+* Mobile interferenz ✔️
+* Lippenlesen ✔️
+* Astrale Untersuchung ✔️
+* Ungeklärter Fall ✔️
+* Fotografisches Gedächtnis ✔️
+* Unterhaltungsgedächtnis ✔️
+* Absichten Einschätzen ✔️
+* Vergifteter Einfluss ✔️
+* Zauber Absorbieren ✔️
+* Das Ist Für Mich ✔️
+* Grossartiger Auftritt ✔️
+* Geist Entdecken ✔️
 * Geistrüstung ✔️ 
-* Ritual des Lehrergeistes
-* Stärke der Bronze
-* Stärke des Eisens
-* Stärke des Stahls
-* Wahres Element Entdecken (Elementarismus)
-* Wahres Element Entdecken (Fadenschmieden)
-* Wahres Element Entdecken (Kundschafterweben)
-* Wahres Element Ernten
-* Schätzen
-* Gift Entdecken
-* Waffen Entdecken
-* Begleitmusik
-* Geschichten Erzählen
-* Flirten
-* Verführen
-* Astrale Heimlichkeit
-* Heimlicher Zauber
-* Spurloser Schritt
-* Angriff Umlenken
-* Einstecken
-* Pfeil Zerteilen
-* Herausforderndes Gebrüll
-* Zerstörendes Gebrüll
+* Ritual des Lehrergeistes ✔️
+* Stärke der Bronze ✔️
+* Stärke des Eisens ✔️
+* Stärke des Stahls ✔️
+* Wahres Element Entdecken  ✔️
+* Wahres Element Ernten ✔️
+* Schätzen ✔️
+* Gift Entdecken ✔️
+* Waffen Entdecken ✔️
+* Begleitmusik ✔️
+* Geschichten Erzählen ✔️
+* Flirten ✔️
+* Verführen ✔️
+* Astrale Heimlichkeit ✔️
+* Heimlicher Zauber ✔️
+* Spurloser Schritt ✔️
+* Angriff Umlenken ✔️
+* Einstecken ✔️
+* Pfeil Zerteilen ✔️
+* Herausforderndes Gebrüll ✔️
+* Zerstörendes Gebrüll ✔️
 * Aggression Vorhersehen
 * Bewegung Vorhersehen
 * Treffer Auffangen
