@@ -148,13 +148,13 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Wares Element entdecken - Wasser ✔️
 
 ## Kniffe
-* Tierbeherrschung
-* Akrobatische Erholung
-* Akrobatischer Angriff
-* Gelände Verweigern
-* Tempo Kontrollieren
-* Arkane Flüche
-* Verhexen
+* Tierbeherrschung  ✔️
+* Akrobatische Erholung  ✔️
+* Akrobatischer Angriff  ✔️
+* Gelände Verweigern ✔️
+* Tempo Kontrollieren ✔️
+* Arkane Flüche ✔️
+* Verhexen ✔️
 * Psychometrie
 * Vergangenheitsberührung
 * Dämoneninterferenz
