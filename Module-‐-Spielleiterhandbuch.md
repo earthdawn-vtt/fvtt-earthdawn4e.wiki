@@ -207,6 +207,8 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Verwundbarkeit gegen Holz
 * Verwundbarkeit gegen Luft
 * Verwundbarkeit gegen Wasser
+* Verwundbarkeit gegen Sonnenlicht
+* Verwundbarkeit gegen Salz
 * Verzückung
 * Vollkommene Aufmerksamkeit
 * Waffe Zerstören
