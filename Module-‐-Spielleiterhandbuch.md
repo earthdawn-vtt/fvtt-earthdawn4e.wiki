@@ -78,6 +78,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Eisige Berührung
 * Element Beeinflussen
 * Element Entfernen
+* Element Erzürnen
 * Elementare Aura
 * Empathienetz
 * Empathische Wahrnehmung
