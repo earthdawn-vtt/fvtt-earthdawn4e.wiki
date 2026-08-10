@@ -352,19 +352,19 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 ## Akteure:
 * Adler
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Affe
+* Bär
+* Bär, Gross
+* Basiliks
+* Behemoth
+* Blitzechse
+* Blutbiene
+* Blutrabe
+* Botenfledermaus
+* Brithan
+* Chaktavogel
+* Crojen
+* Donnervogel
 * 
 * 
 * 
