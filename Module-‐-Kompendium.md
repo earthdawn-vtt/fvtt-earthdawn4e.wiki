@@ -311,57 +311,45 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Blutige Bänder ✔️
 * Blutverschworenes Gitter ✔️
 * Dennas Brosche ✔️
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
-
+* Dornenschwert ✔️
+* Dornenstab ✔️
+* Drachenrüstung ✔️
+* Dreiaxt ✔️
+* Eisklinge des Omifan ✔️
+* Erdzertrümmerer ✔️
+* Farliss Dolch ✔️
+* Foliant der Erinnerung ✔️
+* Graaneels Panzerhandschuhe - Ebenholz ✔️
+* Graaneels Panzerhandschuhe - Elfenbein ✔️
+* Granaks Socke ✔️
+* Harlekinbogen ✔️
+* Helm des kleinen Trolls ✔️
+* Kegels Schwert ✔️
+* Kellimars Rosenblüten-Rüstung ✔️
+* Klinge des Schnitters ✔️
+* Klinge von Alemvor ✔️
+* Kolldars Handschuhe ✔️
+* Kristallschutzwehr ✔️
+* KristallSpeer ✔️
+* Lorms Axt ✔️
+* Nachtnarbe ✔️
+* Niemalsbrand ✔️
+* Pfadfinder ✔️
+* Regenkeule ✔️
+* Seelenschützer ✔️
+* Speer der Verwüstung ✔️
+* Spinnenumhang ✔️
+* Stab von Vylir ✔️
+* Talismane von Dianuus - Amulett von Dianuus ✔️
+* Talismane von Dianuus - Dolch von Dianuus ✔️
+* Talismane von Dianuus - Robe von Dianuus ✔️
+* Tisch des Verzauberers ✔️
+* Tuchfetzen des Sieges ✔️
+* Vennas Rüstung ✔️
+* Wahrzahn ✔️
+* Waldroben ✔️
+* Zauberschnitter ✔️
+* Zwielichtstab ✔️
 
 ## Manöver
 
