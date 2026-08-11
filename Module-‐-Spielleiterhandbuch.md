@@ -365,29 +365,30 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Chaktavogel
 * Crojen
 * Donnervogel
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Dorrzahn
+* Dschungelgreif
+* Dyre
+* Echse
+* Egelratte
+* Einhorn - Nach der Plage
+* Einhorn - Vor der Plage
+* Eisflieger
+* Elefant
+* Erdq'wril
+* Falke
+* Felswurm
+* Felswurm, Gross
+* Felux
+* Feuervogel
+* Finsterrochen
+* Gargyl
+* Genhis, Ausgewachsen
+* Genhis, Baby
+* Gepard
+* Ghulechse
+* Globberog
+* Halbgeist
+* Wolf, Ethandrille
 * 
 * 
 * 
