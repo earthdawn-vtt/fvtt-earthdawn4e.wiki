@@ -21,285 +21,286 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Versetzen vom Oger Zwilling --> Zwilling Versetzen
 
 ## Angriffe
-* (Angriff)
-* Bissangriff
-* Blitz
-* Blitzschlag
-* Feueratem
-* Frostnetz
-* Häuten
-* Klauenangriff
-* Knochenformung
-* Lähmender Atem
-* Säureatem
-* Speigift
-* Todesblick
-* Todesdornen
-* Trampeln
-* Waffenlos
-* Zwillingsblitze
+* (Angriff) ✔️
+* Bissangriff ✔️
+* Blitz ✔️
+* Blitzschlag ✔️
+* Feueratem ✔️
+* Frostnetz ✔️
+* Häuten ✔️
+* Klauenangriff ✔️
+* Knochenformung ✔️
+* Lähmender Atem ✔️
+* Säureatem ✔️
+* Speigift ✔️
+* Todesblick ✔️
+* Todesdornen ✔️
+* Trampeln ✔️
+* Waffenlos ✔️
+* Zwillingsblitze ✔️
+
 ## Kräfte
-* Affinität zu Geisterbeschwörern
-* Andere Beruhigen
-* Anpassungsfähigkeit
-* Aquatisch
-* Astrale Interferenz
-* Astrale Projektion
-* Astrale Tarnung
-* Astralportal
-* Aufmerksamkeit
-* Aura der Ehrfurcht
-* Aus dem Blickfeld gleiten
-* Beruhigen
-* Besänftigen
-* Beschwören
-* Beschwörer Stärken
-* Beschwörer Unterstützen
-* Bewegung in Erde
-* Bewegung in Wasser
-* Blendender Blick
-* Blitzrüstung
-* Blitzstart
-* Blutadern
-* Blutrausch
-* Brennende Aura
-* Dämonenfaden
-* Dämonenmal
-* Dämonenmal Unterdrücken
-* Degenerierung
-* Dornen
-* Drachenodem
-* Drachensicht
-* Drachensprache
-* Eigensinnig
-* Einschnüren
-* Eisennetz
-* Eisfesseln
-* Eisige Berührung
-* Element Beeinflussen
-* Element Entfernen
-* Element Erzürnen
-* Elementare Aura
-* Empathienetz
-* Empathische Wahrnehmung
-* Energie Ernten
-* Entsetzen
-* Erzürnender Geruch
-* Falle Reparieren
-* Falle Schmieden
-* Falltür
-* Falsche Gestalt
-* Finden
-* Fluch
-* Flügelschlag
-* Furcht
-* Gedanken der Verzweiflung
-* Gedankenspiegel
-* Gefrierende Aura
-* Gehärtete Rüstung
-* Gepanzerte Schuppen
-* Gestalt Wechseln
-* Gestaltwandlung
-* Gift
-* Gift Entdecken
-* Grausiges Antlitz
-* Hammerschlag
-* Harte Verhandlung
-* Heilender Regen
-* Heimlicher Schritt
-* Heulende Herausforderung
-* Hinterhalt
-* Hortgespür
-* Illusionäre Welt
-* Immun gegen Elektrizität
-* Immun gegen Feuer
-* Immun gegen Furcht
-* Immun gegen Kälte
-* Immun gegen Krankheiten
-* In die Enge Getriebene Raserei
-* Kampfgebrüll
-* Kampfrausch
-* Karma
-* Karma Verderben
-* Karmablockade
-* Karmaentzug
-* Karmaschub
-* Karmasenke
-* Klebriger Körper
-* Klebriges Sekret
-* Klettern
-* Konstrukt Schmieden
-* Körperlos
-* Krankheit
-* Kürbisgefängnis
-* Larven
-* Lasttier
-* Lebensblick
-* Leiche Beherrschen
-* Leiche Beleben
-* Leichengift
-* Löwenherz
-* Magie Neutralisieren
-* Magie Unterdrücken
-* Magieentzug
-* Magiewandlung
-* Manifestation
-* Manifestationsbeschränkung (Feuer)
-* Manifestationsbeschränkung (Erde)
-* Manifestationsbeschränkung (Holz)
-* Manifestationsbeschränkung (Wasser)
-* Mentaler Angriff
-* Netz
-* Netzfalle
-* Phantomtanz
-* Pheromone
-* Quälende Albträume
-* Quälende Stimme
-* Raserei
-* Realität Verderben
-* Regeneration
-* Reizspray
-* Resistenz
-* Rüstung Schinden
-* Rüstung Zerstören
-* Säurepanzer
-* Schadenstransfer
-* Schicksalswandlung
-* Schmerzen Widerstehen
-* Schwer zu Treffen
-* Schwimmen
-* Selbstmord Begehen
-* Semi-Aquatisch
-* Seuche Verursachen
-* Speer
-* Spruchzauberei
-* Spurenlesen
-* Stacheln
-* Sturmangriff
-* Sturmruf
-* Sturmspeer
-* Sturzangriff
-* Sturzflug
-* Temperatur
-* Tiere Bändigen
-* Todesfluch
-* Übereinkunft Korrumpieren
-* Überraschungsschlag
-* Überrumpelung
-* Ultraschallschrei
-* Unsichtbarkeit
-* Verängstigen
-* Verfluchtes Glück
-* Versetzen
-* Verspotten
-* Verstärkter Sinn [Gehör]
-* Verstärkter Sinn [Geruch]
-* Verstärkter Sinn [Geschmack]
-* Verstärkter Sinn [Sicht]
-* Verstärkter Sinn [Sicht]: Nachtsicht
-* Verstärkter Sinn [Sicht]: Wärmesicht
-* Verstärkter Sinn [Sonstiger]
-* Verstärkter Sinn [Tastsinn]
-* Verstärkter Sinn: Astralsicht
-* Verwandeln
-* Verwirrung
-* Verwundbarkeit gegen Erde
-* Verwundbarkeit gegen Feuer
-* Verwundbarkeit gegen Holz
-* Verwundbarkeit gegen Luft
-* Verwundbarkeit gegen Wasser
-* Verwundbarkeit gegen Sonnenlicht
-* Verwundbarkeit gegen Salz
-* Verzückung
-* Vollkommene Aufmerksamkeit
-* Waffe Zerstören
-* Wahre Erde Entdecken
-* Wahres Element Entdecken
-* Wasserfallschlag
-* Weitsprung
-* Widernatürliches Leben
-* Wissen Teilen
-* Zorn
-* Zwilling Versetzen
+* Affinität zu Geisterbeschwörern ✔️
+* Andere Beruhigen ✔️
+* Anpassungsfähigkeit ✔️
+* Aquatisch ✔️
+* Astrale Interferenz ✔️
+* Astrale Projektion ✔️
+* Astrale Tarnung ✔️
+* Astralportal ✔️
+* Aufmerksamkeit ✔️
+* Aura der Ehrfurcht ✔️
+* Aus dem Blickfeld gleiten ✔️
+* Beruhigen ✔️
+* Besänftigen ✔️
+* Beschwören ✔️
+* Beschwörer Stärken ✔️
+* Beschwörer Unterstützen ✔️
+* Bewegung in Erde ✔️
+* Bewegung in Wasser ✔️
+* Blendender Blick ✔️
+* Blitzrüstung ✔️
+* Blitzstart ✔️
+* Blutadern ✔️
+* Blutrausch ✔️
+* Brennende Aura ✔️
+* Dämonenfaden ✔️
+* Dämonenmal ✔️
+* Dämonenmal Unterdrücken ✔️
+* Degenerierung ✔️
+* Dornen ✔️
+* Drachenodem ✔️
+* Drachensicht ✔️
+* Drachensprache ✔️
+* Eigensinnig ✔️
+* Einschnüren ✔️
+* Eisennetz ✔️
+* Eisfesseln ✔️
+* Eisige Berührung ✔️
+* Element Beeinflussen ✔️
+* Element Entfernen ✔️
+* Element Erzürnen ✔️
+* Elementare Aura ✔️
+* Empathienetz ✔️
+* Empathische Wahrnehmung ✔️
+* Energie Ernten ✔️
+* Entsetzen ✔️
+* Erzürnender Geruch ✔️
+* Falle Reparieren ✔️
+* Falle Schmieden ✔️
+* Falltür ✔️
+* Falsche Gestalt ✔️
+* Finden ✔️
+* Fluch ✔️
+* Flügelschlag ✔️
+* Furcht ✔️
+* Gedanken der Verzweiflung ✔️
+* Gedankenspiegel ✔️
+* Gefrierende Aura ✔️
+* Gehärtete Rüstung ✔️
+* Gepanzerte Schuppen ✔️
+* Gestalt Wechseln ✔️
+* Gestaltwandlung ✔️
+* Gift ✔️
+* Gift Entdecken ✔️
+* Grausiges Antlitz ✔️
+* Hammerschlag ✔️
+* Harte Verhandlung ✔️
+* Heilender Regen ✔️
+* Heimlicher Schritt ✔️
+* Heulende Herausforderung ✔️
+* Hinterhalt ✔️
+* Hortgespür ✔️
+* Illusionäre Welt ✔️
+* Immun gegen Elektrizität ✔️
+* Immun gegen Feuer ✔️
+* Immun gegen Furcht ✔️
+* Immun gegen Kälte ✔️
+* Immun gegen Krankheiten ✔️
+* In die Enge Getriebene Raserei ✔️
+* Kampfgebrüll ✔️
+* Kampfrausch ✔️
+* Karma ✔️
+* Karma Verderben ✔️
+* Karmablockade ✔️
+* Karmaentzug ✔️
+* Karmaschub ✔️
+* Karmasenke ✔️
+* Klebriger Körper ✔️
+* Klebriges Sekret ✔️
+* Klettern ✔️
+* Konstrukt Schmieden ✔️
+* Körperlos ✔️
+* Krankheit ✔️
+* Kürbisgefängnis ✔️
+* Larven ✔️
+* Lasttier ✔️
+* Lebensblick ✔️
+* Leiche Beherrschen ✔️
+* Leiche Beleben ✔️
+* Leichengift ✔️
+* Löwenherz ✔️
+* Magie Neutralisieren ✔️
+* Magie Unterdrücken ✔️
+* Magieentzug ✔️
+* Magiewandlung ✔️
+* Manifestation ✔️
+* Manifestationsbeschränkung (Feuer) ✔️
+* Manifestationsbeschränkung (Erde) ✔️
+* Manifestationsbeschränkung (Holz) ✔️
+* Manifestationsbeschränkung (Wasser) ✔️
+* Mentaler Angriff ✔️
+* Netz ✔️
+* Netzfalle ✔️
+* Phantomtanz ✔️
+* Pheromone ✔️
+* Quälende Albträume ✔️
+* Quälende Stimme ✔️
+* Raserei ✔️
+* Realität Verderben ✔️
+* Regeneration ✔️
+* Reizspray ✔️
+* Resistenz ✔️
+* Rüstung Schinden ✔️
+* Rüstung Zerstören ✔️
+* Säurepanzer ✔️
+* Schadenstransfer ✔️
+* Schicksalswandlung ✔️
+* Schmerzen Widerstehen ✔️
+* Schwer zu Treffen ✔️
+* Schwimmen ✔️
+* Selbstmord Begehen ✔️
+* Semi-Aquatisch ✔️
+* Seuche Verursachen ✔️
+* Speer ✔️
+* Spruchzauberei ✔️
+* Spurenlesen ✔️
+* Stacheln ✔️
+* Sturmangriff ✔️
+* Sturmruf ✔️
+* Sturmspeer ✔️
+* Sturzangriff ✔️
+* Sturzflug ✔️
+* Temperatur ✔️
+* Tiere Bändigen ✔️
+* Todesfluch ✔️
+* Übereinkunft Korrumpieren ✔️
+* Überraschungsschlag ✔️
+* Überrumpelung ✔️
+* Ultraschallschrei ✔️
+* Unsichtbarkeit ✔️
+* Verängstigen ✔️
+* Verfluchtes Glück ✔️
+* Versetzen ✔️
+* Verspotten ✔️
+* Verstärkter Sinn [Gehör] ✔️
+* Verstärkter Sinn [Geruch] ✔️
+* Verstärkter Sinn [Geschmack] ✔️
+* Verstärkter Sinn [Sicht] ✔️
+* Verstärkter Sinn [Sicht]: Nachtsicht ✔️
+* Verstärkter Sinn [Sicht]: Wärmesicht ✔️
+* Verstärkter Sinn [Sonstiger] ✔️
+* Verstärkter Sinn [Tastsinn] ✔️
+* Verstärkter Sinn: Astralsicht ✔️
+* Verwandeln ✔️
+* Verwirrung ✔️
+* Verwundbarkeit gegen Erde ✔️
+* Verwundbarkeit gegen Feuer ✔️
+* Verwundbarkeit gegen Holz ✔️
+* Verwundbarkeit gegen Luft ✔️
+* Verwundbarkeit gegen Wasser ✔️
+* Verwundbarkeit gegen Sonnenlicht ✔️
+* Verwundbarkeit gegen Salz ✔️
+* Verzückung ✔️
+* Vollkommene Aufmerksamkeit ✔️
+* Waffe Zerstören ✔️
+* Wahre Erde Entdecken ✔️
+* Wahres Element Entdecken ✔️
+* Wasserfallschlag ✔️
+* Weitsprung ✔️
+* Widernatürliches Leben ✔️
+* Wissen Teilen ✔️
+* Zorn ✔️
+* Zwilling Versetzen ✔️
 
 ## Manöver
-* Abwürgen
-* Anspringen
-* Auf die Augen!
-* Aufschlitzen
-* Aufspießen
-* Befleckung Bereinigen
-* Block den Strahl
-* Blutsauger
-* Bresche
-* Das Brauchst Du Nicht
-* Den Gefallen Erwidern
-* Desensitivieren
-* Einwickeln
-* Ernste Gefahr
-* Erzürnen
-* Fehlleiten
-* Feste Zudrücken
-* Feuer mit Feuer
-* Fleisch Schinden
-* Flügelschlag
-* Furchterregende Macht
-* Geerdeter Schlag
-* Gezackter Schwanz
-* Giftstachel
-* Graben
-* Greif- und Bissangriff
-* Haftloser Schlag
-* Hornfeger
-* Impulsvernichter
-* Ins Auge
-* K.O.-Schlag
-* Kälteschaden
-* Katzenkampf
-* Kein Entzug
-* Kettenblitz
-* Knack den Panzer
-* Krampfanfälle Verursachen
-* Loseisen
-* Mächtiger Sturzflug
-* Madenangriff
-* Phantomempathie
-* Präziser Schlag
-* Provozieren
-* Reizspray
-* Rückenangriff
-* Rüstungsschnitter
-* Schädel Eindrücken
-* Schattenpflock
-* Schattenschrei
-* Schlucken
-* Schmerzhafte Extraktion
-* Schwanzfeger
-* Sehnenbiss
-* Seuchenträger
-* Steigende Moral
-* Stutz den Flügel
-* Tentakel Abtrennen
-* Thoraxschlag
-* Todeskralle
-* Todesrolle
-* Überwältigen
-* Umfaller
-* Umrennen
-* Unschädlich Machen
-* Verdrehtes Metall
-* Verfluchen
-* Verschlingen
-* Verwirrender Schrei
-* Weggeweht
-* Weicher Unterbauch
-* Weltbewegender Kopfschmerz
-* Willkommen in meinem Salon
-* Wütender Fokus
-* Zerschmettern
-* Zieh den Stachel
-* Zu Langsam
-* Zu viele Köpfe
+* Abwürgen ✔️
+* Anspringen ✔️
+* Auf die Augen! ✔️
+* Aufschlitzen ✔️
+* Aufspießen ✔️
+* Befleckung Bereinigen ✔️
+* Block den Strahl ✔️
+* Blutsauger ✔️
+* Bresche ✔️
+* Das Brauchst Du Nicht ✔️
+* Den Gefallen Erwidern ✔️
+* Desensitivieren ✔️
+* Einwickeln ✔️
+* Ernste Gefahr ✔️
+* Erzürnen ✔️
+* Fehlleiten ✔️
+* Feste Zudrücken ✔️
+* Feuer mit Feuer ✔️
+* Fleisch Schinden ✔️
+* Flügelschlag ✔️
+* Furchterregende Macht ✔️
+* Geerdeter Schlag ✔️
+* Gezackter Schwanz ✔️
+* Giftstachel ✔️
+* Graben ✔️
+* Greif- und Bissangriff ✔️
+* Haftloser Schlag ✔️
+* Hornfeger ✔️
+* Impulsvernichter ✔️
+* Ins Auge ✔️
+* K.O.-Schlag ✔️
+* Kälteschaden ✔️
+* Katzenkampf ✔️
+* Kein Entzug ✔️
+* Kettenblitz ✔️
+* Knack den Panzer ✔️
+* Krampfanfälle Verursachen ✔️
+* Loseisen ✔️
+* Mächtiger Sturzflug ✔️
+* Madenangriff ✔️
+* Phantomempathie ✔️
+* Präziser Schlag ✔️
+* Provozieren ✔️
+* Reizspray ✔️
+* Rückenangriff ✔️
+* Rüstungsschnitter ✔️
+* Schädel Eindrücken ✔️
+* Schattenpflock ✔️
+* Schattenschrei ✔️
+* Schlucken ✔️
+* Schmerzhafte Extraktion ✔️
+* Schwanzfeger ✔️
+* Sehnenbiss ✔️
+* Seuchenträger ✔️
+* Steigende Moral ✔️
+* Stutz den Flügel ✔️
+* Tentakel Abtrennen ✔️
+* Thoraxschlag ✔️
+* Todeskralle ✔️
+* Todesrolle ✔️
+* Überwältigen ✔️
+* Umfaller ✔️
+* Umrennen ✔️
+* Unschädlich Machen ✔️
+* Verdrehtes Metall ✔️
+* Verfluchen ✔️
+* Verschlingen ✔️
+* Verwirrender Schrei ✔️
+* Weggeweht ✔️
+* Weicher Unterbauch ✔️
+* Weltbewegender Kopfschmerz ✔️
+* Willkommen in meinem Salon ✔️
+* Wütender Fokus ✔️
+* Zerschmettern ✔️
+* Zieh den Stachel ✔️
+* Zu Langsam ✔️
+* Zu viele Köpfe ✔️
 
 ## Fadengegenstände
 * Aras-Armschützer ✔️ 
@@ -318,37 +319,29 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Faden Zauberstab ✔️
 * Fastoons Sehr Beeindruckender Stab ✔️
 * Feenrüstung ✔️
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Fell der Bestie ✔️
+* Frostbeutel ✔️
+* Giftefeu ✔️
+* Halsband der Redekunst ✔️
+* Kraguks Zwischenruf ✔️
+* Kriegshelm von Landis ✔️
+* Läuterer ✔️
+* Matrisgegenstände ✔️
+* Metall Inquisitor ✔️
+* Nagaschuppen-Brosche ✔️
+* Niokus Bogen ✔️
+* Orichalkumschild ✔️
+* Rapier der Schlagfertigkeit ✔️
+* Rauch ✔️
+* Siebenmeilenstiefel ✔️
+* Spiegel ✔️
+* Stachelbombe ✔️
+* Stossspeer der Elemente ✔️
+* Talismanstatue ✔️
+* Unerwiderte Welle ✔️
+* Versilberter Schild ✔️
+* Wyvernhaut ✔️
+* Zauberschwert ✔️ 
 
 ## Akteure:
 * Adler
