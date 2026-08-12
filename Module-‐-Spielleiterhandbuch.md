@@ -388,62 +388,62 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Ghulechse
 * Globberog
 * Halbgeist
+* Harpyie
+* Höhlenkrabbe
+* Höhlentroll
+* Höllenhund
+* Hund, Jagdhund
+* Hund, Kriegshund
+* Hund, Wachhund
+* Huttawa
+* Inshalata
+* Irrlicht
+* Jub Jub
+* Katze
+* Knackschnabel
+* Kresichfledermaus
+* Krillra
+* Krillwurm
+* Krokodil
+* Kue
+* Leopard
+* Löwe
+* Löwin
+* Mantikor
+* Menschenaffe
+* Menschenaffe - Silberrücken
+* Molgrim
+* Naga
+* Nashorn
+* Oger
+* Ogerzwilling
+* Pangolus
+* Pferd, Esel
+* Pferd, Granlain
+* Pferd, Kriegspferd
+* Pferd, Pony
+* Pferd, Reitpferd
+* Pferd, Zugpferd
+* Preces
+* Prisma, Ausgewachsen
+* Prisma, Larve
+* Relan
+* Riesentermite
+* Sandhummer
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * Wolf, Ethandrille
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
 * 
 * 
 * 
