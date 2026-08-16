@@ -12,6 +12,10 @@ Das Module enthält:
 
 Aktuelle Version ist V13.0.0
 
+## Änderungen mit V14.0.0
+
+Anpassung aller Discziplinen. Die Effekte sind jetzt an den Kreis gebunden und werden automatisch beim Aufstieg übertragen.
+
 ## Änderungen mit V13.1.0
 
 Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
