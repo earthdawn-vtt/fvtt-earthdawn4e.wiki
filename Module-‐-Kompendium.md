@@ -351,8 +351,34 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zauberschnitter ✔️
 * Zwielichtstab ✔️
 
-## Manöver
+## Kreaturenkräfte
 
-## Kräfte
+### Angriffe
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+### Manöver
+
+### Kräfte
+
 
 ## Akteure
