@@ -354,29 +354,98 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 ## Kreaturenkräfte
 
 ### Angriffe
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Blut, Schweiß und Tränen
+* Dahinsiechen
+* Elektrische Entladung
+* Energieschlag
+* Erbrühender Dampf
+* Feueratem
+* Feuerpeitsche
+* Frostatem
+* Herzbeklemmung
+* Kristallsplitter
+* Mentales Zerfleischen
+* Scheindämon
+* Strahl der Verderbnis
+* Taifun der Schädel
 
 ### Manöver
+* Absorbierender Schlag
+* Agonie
+* Anstacheln
+* Atem Stehlen
+* Ätherischer Angriff
+* Auf die Augen!
+* Ausbluten
+* Baumspieß
+* Benommenheit
+* Blasen Werfende Wunden
+* Bleib Weg von den Spitzen Stellen
+* Blick auf den Wahnsinn
+* Blut in die Augen
+* Den Angriff Führen
+* Die Strahlen Kreuzen
+* Dunkel War’s
+* Einfach zum Wahnsinnig Werden
+* Einfrieren
+* Eisiger Schlag
+* Elektrischer Schlag
+* Endloser Tränenstrom
+* Energieschlag Versetzen
+* Entflammen
+* Entsetzliche Verbrennungen
+* Explosion!
+* Fleisch Schinden
+* Freischneiden
+* Fühle Das Brennen
+* Gebranntes Kind
+* Gebrochenes Herz
+* Gespenstischer Angriff
+* Gift Injizieren
+* Greifen und Abflug
+* Greifen und Schlucken
+* Ihren Atem Nehmen
+* Im Stück Verschlucken
+* Im Traum Gefangen
+* In die Falle Locken
+* Ins Wanken Bringen
+* Kadaverfleisch
+* Kampf oder Flucht
+* Kieferzwinge
+* Klingenhauer
+* Klingenschmettern
+* Korrumpiere Verzauberung
+* Kristall Ausreißen
+* Lebensabsaugung
+* Magie Bersten Lassen
+* Nachtmahr Gefangen Nehmen
+* Nebelschlag
+* Neutralisierungsschlag
+* Niederkämpfen
+* Nur ein Kleiner Bissen
+* Oh, Du Siehst Hungrig Aus
+* Panzerbrechend
+* Phantomempathie
+* Qualvolle Wunde
+* Schatten Verankern
+* Schnurrhaare Abschneiden
+* Schweifwirbel
+* Spröde
+* Stolpern
+* Struktur Befallen
+* Struktur Verwunden
+* Sturz ins Dunkel
+* Tausch
+* Verderbte Wunde
+* Versengender Peitschenhieb
+* Verseuche Matrix
+* Vorschießende Angriffe
+* Vorsicht, heiß
+* Zauberrückschlag
+* Zermalmen
+* Zersteche Blase
+* Zerstöre Gegenstand
+* Zu viel Aufwand
 
 ### Kräfte
 
