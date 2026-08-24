@@ -354,195 +354,247 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 ## Kreaturenkräfte
 
 ### Angriffe
-* Blut, Schweiß und Tränen
-* Dahinsiechen
-* Elektrische Entladung
-* Energieschlag
-* Erbrühender Dampf
-* Feueratem
-* Feuerpeitsche
-* Frostatem
-* Herzbeklemmung
-* Kristallsplitter
-* Mentales Zerfleischen
-* Scheindämon
-* Strahl der Verderbnis
-* Taifun der Schädel
+* Blut, Schweiß und Tränen ✔️
+* Dahinsiechen ✔️
+* Elektrische Entladung ✔️
+* Energieschlag ✔️
+* Erbrühender Dampf ✔️
+* Feueratem ✔️
+* Feuerpeitsche ✔️
+* Frostatem ✔️
+* Herzbeklemmung ✔️
+* Kristallsplitter ✔️
+* Mentales Zerfleischen ✔️
+* Scheindämon ✔️
+* Strahl der Verderbnis ✔️
+* Taifun der Schädel ✔️
 
 ### Manöver
-* Absorbierender Schlag
-* Agonie
-* Anstacheln
-* Atem Stehlen
-* Ätherischer Angriff
-* Auf die Augen!
-* Ausbluten
-* Baumspieß
-* Benommenheit
-* Blasen Werfende Wunden
-* Bleib Weg von den Spitzen Stellen
-* Blick auf den Wahnsinn
-* Blut in die Augen
-* Den Angriff Führen
-* Die Strahlen Kreuzen
-* Dunkel War’s
-* Einfach zum Wahnsinnig Werden
-* Einfrieren
-* Eisiger Schlag
-* Elektrischer Schlag
-* Endloser Tränenstrom
-* Energieschlag Versetzen
-* Entflammen
-* Entsetzliche Verbrennungen
-* Explosion!
-* Fleisch Schinden
-* Freischneiden
-* Fühle Das Brennen
-* Gebranntes Kind
-* Gebrochenes Herz
-* Gespenstischer Angriff
-* Gift Injizieren
-* Greifen und Abflug
-* Greifen und Schlucken
-* Ihren Atem Nehmen
-* Im Stück Verschlucken
-* Im Traum Gefangen
-* In die Falle Locken
-* Ins Wanken Bringen
-* Kadaverfleisch
-* Kampf oder Flucht
-* Kieferzwinge
-* Klingenhauer
-* Klingenschmettern
-* Korrumpiere Verzauberung
-* Kristall Ausreißen
-* Lebensabsaugung
-* Magie Bersten Lassen
-* Nachtmahr Gefangen Nehmen
-* Nebelschlag
-* Neutralisierungsschlag
-* Niederkämpfen
-* Nur ein Kleiner Bissen
-* Oh, Du Siehst Hungrig Aus
-* Panzerbrechend
-* Phantomempathie
-* Qualvolle Wunde
-* Schatten Verankern
-* Schnurrhaare Abschneiden
-* Schweifwirbel
-* Spröde
-* Stolpern
-* Struktur Befallen
-* Struktur Verwunden
-* Sturz ins Dunkel
-* Tausch
-* Verderbte Wunde
-* Versengender Peitschenhieb
-* Verseuche Matrix
-* Vorschießende Angriffe
-* Vorsicht, heiß
-* Zauberrückschlag
-* Zermalmen
-* Zersteche Blase
-* Zerstöre Gegenstand
-* Zu viel Aufwand
+* Absorbierender Schlag ✔️
+* Agonie ✔️
+* Anstacheln ✔️
+* Atem Stehlen ✔️
+* Ätherischer Angriff ✔️
+* Auf die Augen! ✔️
+* Ausbluten ✔️
+* Baumspieß ✔️
+* Benommenheit ✔️
+* Blasen Werfende Wunden ✔️
+* Bleib Weg von den Spitzen Stellen ✔️
+* Blick auf den Wahnsinn ✔️
+* Blut in die Augen ✔️
+* Den Angriff Führen ✔️
+* Die Strahlen Kreuzen ✔️
+* Dunkel War’s ✔️
+* Einfach zum Wahnsinnig Werden ✔️
+* Einfrieren ✔️
+* Eisiger Schlag ✔️
+* Elektrischer Schlag ✔️
+* Endloser Tränenstrom ✔️
+* Energieschlag Versetzen ✔️
+* Entflammen ✔️
+* Entsetzliche Verbrennungen ✔️
+* Explosion! ✔️
+* Fleisch Schinden ✔️
+* Freischneiden ✔️
+* Fühle Das Brennen ✔️
+* Gebranntes Kind ✔️
+* Gebrochenes Herz ✔️
+* Gespenstischer Angriff ✔️
+* Gift Injizieren ✔️
+* Greifen und Abflug ✔️
+* Greifen und Schlucken ✔️
+* Ihren Atem Nehmen ✔️
+* Im Stück Verschlucken ✔️
+* Im Traum Gefangen ✔️
+* In die Falle Locken ✔️
+* Ins Wanken Bringen ✔️
+* Kadaverfleisch ✔️
+* Kampf oder Flucht ✔️
+* Kieferzwinge ✔️
+* Klingenhauer ✔️
+* Klingenschmettern ✔️
+* Korrumpiere Verzauberung ✔️
+* Kristall Ausreißen ✔️
+* Lebensabsaugung ✔️
+* Magie Bersten Lassen ✔️
+* Nachtmahr Gefangen Nehmen ✔️
+* Nebelschlag ✔️
+* Neutralisierungsschlag ✔️
+* Niederkämpfen ✔️
+* Nur ein Kleiner Bissen ✔️
+* Oh, Du Siehst Hungrig Aus ✔️
+* Panzerbrechend ✔️
+* Phantomempathie ✔️
+* Qualvolle Wunde ✔️
+* Schatten Verankern ✔️
+* Schnurrhaare Abschneiden ✔️
+* Schweifwirbel ✔️
+* Spröde ✔️
+* Stolpern ✔️
+* Struktur Befallen ✔️
+* Struktur Verwunden ✔️
+* Sturz ins Dunkel ✔️
+* Tausch ✔️
+* Verderbte Wunde ✔️
+* Versengender Peitschenhieb ✔️
+* Verseuche Matrix ✔️
+* Vorschießende Angriffe ✔️
+* Vorsicht, heiß ✔️
+* Zauberrückschlag ✔️
+* Zermalmen ✔️
+* Zersteche Blase ✔️
+* Zerstöre Gegenstand ✔️
+* Zu viel Aufwand ✔️
 
 ### Kräfte
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Ablenken
+* Abscheulicher Atem
+* Ach, Halt Doch die Klappe!
+* Aquatischer Natur
+* Astralnatur
+* Astralschlag
+* Astralsinn
+* Astralsog
+* Ätherische Finsternis
+* Ätzende Flüssigkeit
+* Augen im Hinterkopf
+* Aura der Schwermut
+* Baumverschmelzung
+* Beißender Wind
+* Bereits Blind
+* Beschützer der Natur
+* Besessenheit
+* Beunruhigende Anzahl von Augen und Tentakeln
+* Blenden
+* Blendende Spucke
+* Blitzstart
+* Blut des Todesmeers
+* Blut Verderben
+* Blutformung
+* Bluttränen
+* Dämonenkreatur
+* Doppelschlag
+* Dornen
+* Dreschbiss
+* Durchdringende Kakophonie
+* Empathische Bindung
+* Erde Widerstehen
+* Erzitternde Erde
+* Explosiver Feueratem
+* Faden Kristallisieren
+* Faden Verderben
+* Feind im Innern
+* Fest des Leidens
+* Feuer Widerstehen
+* Feuerschweif
+* Fließende Bewegung
+* Flügelstoß
+* Frostwinde
+* Furcht Widerstehen
+* Gefräßig
+* Gefrorener Boden
+* Geistwandeln
+* Gestohlene Lebenskraft
+* Giftfilm
+* Greifende Gliedmaßen
+* Greifende Tentakel
+* Heilende Dämpfe
+* Herz der Reinheit
+* Hitzestacheln
+* Hitzewelle
+* Holz Widerstehen
+* Hypnotisches Summen
+* Immunität gegen Gift
+* Interferenzausgleich
+* Kälte Widerstehen
+* Klingenhaut
+* Klingenwildschweinrausch
+* Kochendes Blut
+* Korrumpierender Gegenschlag
+* Kraft aus Blut
+* Kreuzfeuer
+* Lange Greifende Gliedmaßen
+* Leicht Entmutigt
+* Leiden Auferlegen
+* Luft Widerstehen
+* Magie Neutralisieren
+* Magische Umkehrung
+* Mahlende Zähne
+* Marternder Hagel
+* Miasma der Verderbnis
+* Mit Dem Strom Schwimmen
+* Mystische Verfolgung
+* Nächtliches Entsetzen
+* Nachtwurmseide
+* Nebelform
+* Nebelstrudel
+* Nebelwolke
+* Netz Weben
+* Neues Wachstum
+* Ohrenbetäubender Schrei
+* Orale Fixierung
+* Physische Natur
+* Präziser Schlag
+* Quell der Verderbnis
+* Rasiermesserscharfe Krallen
+* Rudeltaktik
+* Schattenkrallen
+* Schlachtruf
+* Schlackehaut
+* Schlundloch
+* Schneesturm
+* Schreckenerregender Schrei
+* Schwäche gegen xxx
+* Schwächende Kälte
+* Schwieriges Terrain
+* Seelenmal
+* Seelenwitterung
+* Seide Spucken
+* Silbergestalt
+* Silberphantome
+* Silberschatten
+* Speigift
+* Spucke Gift
+* Statische Entladung
+* Sternensegen
+* Summen
+* Taktik
+* Todeszone
+* Totstellen
+* Triplizieren
+* Tröstende Umarmung
+* Übelriechendes Fleisch
+* Übler Widerhaken
+* Ultraschallseufzen
+* Unbegrenzte Empathische Wahrnehmung
+* Unnatürliche Fortbewegungsweise
+* Untote Unterstützen
+* Untoter Puppenspieler
+* Untotes Dämonenkonstrukt
+* Unvergänglich
+* Verdauen
+* Verformbare Gestalt
+* Versammlung der Schatten
+* Versteinernder Blick
+* Verwirrendes Erscheinungsbild
+* Verwundbarkeit gegen Licht
+* Verzerrter Wille
+* Viele Bisse
+* Vom Donner Gerührt
+* Wasser Widerstehen
+* Wasserläufer
+* Widerstandsfähig gegen Dämonen
+* Widerwillige Geister
+* Windfinger
+* Wirbelnde Mandibeln
+* Wirbelnder Angriff
+* Zauberrückschlag
+* Zermahlen und Zerstoßen
+* Zorn der Natur
+* Zusammenarbeit
+* Zweidimensional
+* Zweifel Streuen
+* Zwielichtgestalt
 
 ## Akteure
