@@ -363,6 +363,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Feuerpeitsche ✔️
 * Frostatem ✔️
 * Herzbeklemmung ✔️
+* Holzspeer ✔️ 
 * Kristallsplitter ✔️
 * Mentales Zerfleischen ✔️
 * Scheindämon ✔️
