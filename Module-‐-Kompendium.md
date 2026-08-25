@@ -518,6 +518,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Lange Greifende Gliedmaßen
 * Leicht Entmutigt
 * Leiden Auferlegen
+* Lichtempfindlichkeit
 * Luft Widerstehen
 * Magie Neutralisieren
 * Magische Umkehrung
