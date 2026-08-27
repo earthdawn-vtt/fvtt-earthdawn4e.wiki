@@ -45,99 +45,99 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 ## Talente
 * Alte Bande ✔️ 
-* Angewandtes Wissen
-* Ausgestossener
-* Bannschlag
-* Befreier
-* Befreiung
+* Angewandtes Wissen ✔️
+* Ausgestossener ✔️
+* Bannschlag ✔️
+* Befreier ✔️
+* Befreiung ✔️
 * Beschwören (Tiergeister) ✔️ 
-* Blick in den Abgrund
-* Boot Steuern
-* Bote
-* Bruder des Steins
-* Ch’tard-Stoss
-* Ch’tard-Tanz
-* Dämonengezücht Spüren
-* Dämonenjäger
-* Dienst des Wächters
-* Durchdachter Konter
-* Edo-Feger
-* Edo-Tanz
-* Erdsprache
-* Erdverbindung
-* Erdwandeln
+* Blick in den Abgrund ✔️
+* Boot Steuern ✔️
+* Bote ✔️
+* Bruder des Steins ✔️
+* Ch’tard-Stoss ✔️
+* Ch’tard-Tanz ✔️
+* Dämonengezücht Spüren ✔️
+* Dämonenjäger ✔️
+* Dienst des Wächters ✔️
+* Durchdachter Konter ✔️
+* Edo-Feger ✔️
+* Edo-Tanz ✔️
+* Erdsprache ✔️
+* Erdverbindung ✔️
+* Erdwandeln ✔️
 * Fadenweben (Beschützerweben) ✔️ 
 * Fadenweben (Flussweben) ✔️ 
 * Fadenweben (Meeresweben) ✔️ 
 * Fadenweben (Schamanismus) ✔️ 
-* Feuer des Gahad
-* Feueresser
-* Flügelblitz
-* Fluss Lesen
-* Geduldige Widerstandskraft
-* Gefangenen Spüren
+* Feuer des Gahad ✔️
+* Feueresser ✔️
+* Flügelblitz ✔️
+* Fluss Lesen ✔️
+* Geduldige Widerstandskraft ✔️
+* Gefangenen Spüren ✔️
 * Geisterbund  ✔️ 
-* Gelehrter
-* Geselle
-* Holzsprache
-* Karma Reinigen
-* Klingentanz
-* Körperkontrolle
-* Läuterer
-* Läuterung
-* Mal Tragen
-* Ritus des Kho’pesh
-* Ruf der Gerechtigkeit
-* Ruf der Qual
-* Schwanzstachel
-* Schwanztanz
-* Schwanztänzer
-* Schwimmen
-* Segeln
-* Shivoavara-Eskalation
-* Shivoavara-Tanz
-* Skora-Schlag
-* Skora-Tanz
-* Sturzflug
-* Tanzpartner
-* Umfassende Expertise
-* Verderben der Tyrannei
-* Vernichtender Schlag
-* Waldläufer
-* Waldsinn
-* Waldwandeln
-* Wandelbarkeit
-* Weisheit der Zeitalter
-* Willen Brechen
-* Windmeister
-* Wohlüberlegter Angriff
+* Gelehrter ✔️
+* Geselle ✔️
+* Holzsprache ✔️
+* Karma Reinigen ✔️
+* Klingentanz ✔️
+* Körperkontrolle ✔️
+* Läuterer ✔️
+* Läuterung ✔️
+* Mal Tragen ✔️
+* Ritus des Kho’pesh ✔️
+* Ruf der Gerechtigkeit ✔️
+* Ruf der Qual ✔️
+* Schwanzstachel ✔️
+* Schwanztanz ✔️
+* Schwanztänzer ✔️
+* Schwimmen ✔️
+* Segeln ✔️
+* Shivoavara-Eskalation ✔️
+* Shivoavara-Tanz ✔️
+* Skora-Schlag ✔️
+* Skora-Tanz ✔️
+* Sturzflug ✔️
+* Tanzpartner ✔️
+* Umfassende Expertise ✔️
+* Verderben der Tyrannei ✔️
+* Vernichtender Schlag ✔️
+* Waldläufer ✔️
+* Waldsinn ✔️
+* Waldwandeln ✔️
+* Wandelbarkeit ✔️
+* Weisheit der Zeitalter ✔️
+* Willen Brechen ✔️
+* Windmeister ✔️
+* Wohlüberlegter Angriff ✔️
 
 ## Fertigkeiten
-* Durchdachter Konter
-* Fluss Lesen
-* Netz Werfen
-* Peer-Review
-* Schwanztanz
-* Sturzflug
-* Tieftaucher
-* Unauffälliger Schritt
-* Windtanz
+* Durchdachter Konter ✔️
+* Fluss Lesen ✔️
+* Netz Werfen ✔️
+* Peer-Review ✔️
+* Schwanztanz ✔️
+* Sturzflug ✔️
+* Tieftaucher ✔️
+* Unauffälliger Schritt ✔️
+* Windtanz ✔️
 
 ## Besondere Fähigkeiten
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Elementare Haltung
+* Geisterpakt
+* Geistverschmelzung
+* Geschwindigkeit der Meere
+* Geschwindigkeit des Flusses
+* Karma an Deck
+* Karma für aktive Verteidigung
+* Karma für Interaktionen mit Geistern
+* Karma für Waffenlose Angriffe
+* Karma um Bindungszauber zu verbessern
+* Karma um Rudelzauber zu verbessern
+* Rudelführung
+* Strukturmanifestation
+* Strukturverstärkung
 
 ## Zauber
 ### Kreis 1
