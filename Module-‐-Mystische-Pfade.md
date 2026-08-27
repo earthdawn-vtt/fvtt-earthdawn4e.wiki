@@ -24,10 +24,10 @@ Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
 
 Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das System earthdawn4e
 ## Disziplinen
-* Beschützer
-* Bootsmann
+* Beschützer ✔️ 
+* Bootsmann ✔️ 
 * Schamane ✔️ 
-* Segler
+* Segler ✔️ 
 
 ## Pfade
 * Ausgestoßener
@@ -124,20 +124,20 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Windtanz ✔️
 
 ## Besondere Fähigkeiten
-* Elementare Haltung
-* Geisterpakt
-* Geistverschmelzung
-* Geschwindigkeit der Meere
-* Geschwindigkeit des Flusses
-* Karma an Deck
-* Karma für aktive Verteidigung
-* Karma für Interaktionen mit Geistern
-* Karma für Waffenlose Angriffe
-* Karma um Bindungszauber zu verbessern
-* Karma um Rudelzauber zu verbessern
-* Rudelführung
-* Strukturmanifestation
-* Strukturverstärkung
+* Elementare Haltung ✔️
+* Geisterpakt ✔️
+* Geistverschmelzung ✔️
+* Geschwindigkeit der Meere ✔️
+* Geschwindigkeit des Flusses ✔️
+* Karma an Deck ✔️
+* Karma für aktive Verteidigung ✔️
+* Karma für Interaktionen mit Geistern ✔️
+* Karma für Waffenlose Angriffe ✔️
+* Karma um Bindungszauber zu verbessern ✔️
+* Karma um Rudelzauber zu verbessern ✔️
+* Rudelführung ✔️
+* Strukturmanifestation ✔️
+* Strukturverstärkung ✔️
 
 ## Zauber
 ### Kreis 1
