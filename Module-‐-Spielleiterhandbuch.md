@@ -16,10 +16,6 @@ Für fehlende Funktionen bitte den Englischen Players Guide referenzieren.
 
 Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das System earthdawn4e
 
-# Powers
-* Raserei vom Brithan --> In die Enge Getriebene Raserei
-* Versetzen vom Oger Zwilling --> Zwilling Versetzen
-
 ## Angriffe
 * (Angriff) ✔️
 * Bissangriff ✔️
@@ -40,6 +36,9 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zwillingsblitze ✔️
 
 ## Kräfte
+* Raserei vom Brithan --> In die Enge Getriebene Raserei
+* Versetzen vom Oger Zwilling --> Zwilling Versetzen
+
 * Affinität zu Geisterbeschwörern ✔️
 * Andere Beruhigen ✔️
 * Anpassungsfähigkeit ✔️
@@ -344,113 +343,178 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zauberschwert ✔️ 
 
 ## Akteure:
-* Adler
-* Affe
-* Bär
-* Bär, Gross
-* Basiliks
-* Behemoth
-* Blitzechse
-* Blutbiene
-* Blutrabe
-* Botenfledermaus
-* Brithan
-* Chaktavogel
-* Crojen
-* Donnervogel
-* Dorrzahn
-* Dschungelgreif
-* Dyre
-* Echse
-* Egelratte
-* Einhorn - Nach der Plage
-* Einhorn - Vor der Plage
-* Eisflieger
-* Elefant
-* Erdq'wril
-* Falke
-* Felswurm
-* Felswurm, Gross
-* Felux
-* Feuervogel
-* Finsterrochen
-* Gargyl
-* Genhis, Ausgewachsen
-* Genhis, Baby
-* Gepard
-* Ghulechse
-* Globberog
-* Halbgeist
-* Harpyie
-* Höhlenkrabbe
-* Höhlentroll
-* Höllenhund
-* Hund, Jagdhund
-* Hund, Kriegshund
-* Hund, Wachhund
-* Huttawa
-* Inshalata
-* Irrlicht
-* Jub Jub
-* Katze
-* Knackschnabel
-* Kresichfledermaus
-* Krillra
-* Krillwurm
-* Krokodil
-* Kue
-* Leopard
-* Löwe
-* Löwin
-* Mantikor
-* Menschenaffe
-* Menschenaffe - Silberrücken
-* Molgrim
-* Naga
-* Nashorn
-* Oger
-* Ogerzwilling
-* Pangolus
-* Pferd, Esel
-* Pferd, Granlain
-* Pferd, Kriegspferd
-* Pferd, Pony
-* Pferd, Reitpferd
-* Pferd, Zugpferd
-* Preces
-* Prisma, Ausgewachsen
-* Prisma, Larve
-* Relan
-* Riesentermite
-* Sandhummer
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* Wolf, Ethandrille
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Adler ✔️ 
+* Affe ✔️ 
+* Bär ✔️ 
+* Bär, Gross ✔️ 
+* Basiliks ✔️ 
+* Behemoth ✔️ 
+* Blitzechse ✔️ 
+* Blutbiene ✔️ 
+* Blutrabe ✔️ 
+* Botenfledermaus ✔️ 
+* Brithan ✔️ 
+* Chaktavogel ✔️ 
+* Crojen ✔️ 
+* Donnervogel ✔️ 
+* Dorrzahn ✔️ 
+* Dschungelgreif ✔️ 
+* Dyre ✔️ 
+* Echse ✔️ 
+* Egelratte ✔️ 
+* Einhorn - Nach der Plage ✔️ 
+* Einhorn - Vor der Plage ✔️ 
+* Eisflieger ✔️ 
+* Elefant ✔️ 
+* Erdq'wril ✔️ 
+* Falke ✔️ 
+* Felswurm ✔️ 
+* Felswurm, Gross ✔️ 
+* Felux ✔️ 
+* Feuervogel ✔️ 
+* Finsterrochen ✔️ 
+* Gargyl ✔️ 
+* Genhis, Ausgewachsen ✔️ 
+* Genhis, Baby ✔️ 
+* Gepard ✔️ 
+* Ghulechse ✔️ 
+* Globberog ✔️ 
+* Halbgeist ✔️ 
+* Harpyie ✔️ 
+* Höhlenkrabbe ✔️ 
+* Höhlentroll ✔️ 
+* Höllenhund ✔️ 
+* Hund, Jagdhund ✔️ 
+* Hund, Kriegshund ✔️ 
+* Hund, Wachhund ✔️ 
+* Huttawa ✔️ 
+* Inshalata ✔️ 
+* Irrlicht ✔️ 
+* Jub Jub ✔️ 
+* Katze ✔️ 
+* Knackschnabel ✔️ 
+* Kresichfledermaus ✔️ 
+* Krillra ✔️ 
+* Krillwurm ✔️ 
+* Krokodil ✔️ 
+* Kue ✔️ 
+* Leopard ✔️ 
+* Löwe ✔️ 
+* Löwin ✔️ 
+* Mantikor ✔️ 
+* Menschenaffe ✔️ 
+* Menschenaffe - Silberrücken ✔️ 
+* Molgrim ✔️ 
+* Naga ✔️ 
+* Nashorn ✔️ 
+* Oger ✔️ 
+* Ogerzwilling ✔️ 
+* Pangolus ✔️ 
+* Pferd, Esel ✔️ 
+* Pferd, Granlain ✔️ 
+* Pferd, Kriegspferd ✔️ 
+* Pferd, Pony ✔️ 
+* Pferd, Reitpferd ✔️ 
+* Pferd, Zugpferd ✔️ 
+* Preces ✔️ 
+* Prisma, Ausgewachsen ✔️ 
+* Prisma, Larve ✔️ 
+* Relan ✔️ 
+* Riesentermite ✔️ 
+* Sandhummer ✔️ 
+* Saural ✔️ 
+* Schlange, Giftschlange ✔️ 
+* Schlange, Seeschlange ✔️ 
+* Schlange, Stachelschweinschlange ✔️ 
+* Schlange, Trollschlange ✔️ 
+* Schneedachs ✔️ 
+* Schreckhahn ✔️ 
+* Seuchenechse ✔️ 
+* Skeorx ✔️ 
+* Spinne, Riesenfalltürspinne ✔️ 
+* Spinne, Riesenwebspinne ✔️ 
+* Stachler ✔️ 
+* Stajian ✔️ 
+* Sturmkrähe ✔️ 
+* Sumpfgob ✔️ 
+* Tiger ✔️ 
+* Todesmotte ✔️ 
+* Torhund ✔️ 
+* Troajin ✔️ 
+* Tundrabestie ✔️ 
+* Velos ✔️ 
+* Volus ✔️ 
+* Wasserläufer ✔️ 
+* Wechselbalg ✔️ 
+* Wildschwein ✔️ 
+* Wolf ✔️ 
+* Wolf, Alphatier ✔️ 
+* Wolf, Ethandrille ✔️ 
+* Wolf, Sturmwolf ✔️ 
+* Ziege ✔️ 
+* Ziege, Reitziege ✔️ 
+* Zoak ✔️ 
+* Erdgeister GS 1-12 ✔️ 
+* Feuergeister GS 1-12 ✔️ 
+* Holzgeister GS 1-12 ✔️ 
+* Ameisengeister GS 1-12 ✔️ 
+* Luftgeister GS 1-12 ✔️ 
+* Verbündetengeister GS 1-12 ✔️ 
+* Wassergeister GS 1-12 ✔️ 
+* Ethrys ✔️ 
+* Gnom ✔️ 
+* Hasapik ✔️ 
+* Agni ✔️ 
+* ignis ✔️ 
+* Salamander ✔️ 
+* Dryade ✔️ 
+* Dornenmensch ✔️ 
+* Kürbiskönig ✔️ 
+* Gargan ✔️ 
+* Mistral ✔️ 
+* Nymphe ✔️ 
+* Musen ✔️ 
+* Schwindler ✔️ 
+* Wehrknappe ✔️ 
+* Aquans ✔️ 
+* Sturzbach ✔️ 
+* Undine ✔️ 
+* Asante ✔️ 
+* Cathay Drache ✔️ 
+* Drako ✔️ 
+* Drako, Minderer ✔️ 
+* Gefiederter Drache ✔️ 
+* Gewöhnlicher Drache ✔️ 
+* Hydra ✔️ 
+* Kohlengrien ✔️ 
+* Leviathane ✔️ 
+* Nachthimmel ✔️ 
+* Wyvern ✔️ 
+* Flaschmenschen (Stroh, Wachs, Stein und Stahl) ✔️ 
+* Geissel ✔️ 
+* Ghul ✔️ 
+* Ghul Anführer ✔️ 
+* Jehuthra ✔️ 
+* Kadavermensch ✔️ 
+* Knochentrokler ✔️ 
+* Phantomtänzer ✔️ 
+* Quarl'lotectica ✔️ 
+* Schwarze Gottesanbeterin ✔️ 
+* Sturmgeist ✔️ 
+* Baggi ✔️ 
+* Blähform ✔️ 
+* Doppler ✔️ 
+* Gharmek ✔️ 
+* Gleitschatten ✔️ 
+* Hirnschnecke ✔️ 
+* Huscher ✔️ 
+* Knirscher ✔️ 
+* Kreescra ✔️ 
+* Kristallwesen ✔️ 
+* Peitschenschingen ✔️ 
+* Schreckensiota ✔️ 
+* Täuscher ✔️ 
+* Verzweifler ✔️ 
+* Wurmschädel ✔️ 
 
 
