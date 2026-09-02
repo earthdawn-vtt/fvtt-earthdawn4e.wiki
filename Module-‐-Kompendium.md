@@ -600,135 +600,111 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zwielichtgestalt ✔️
 
 ## Akteure
+### Kreaturen
 * Adler, Feuer
 * Afanc
 * Alraune
+* Affe, Schrecken
 * Azijin
 * Brachen-Ameisenlöwe
 * Bär, Honig
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* Schreckensaffe
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Broccha
+* Broccha
+* Egel, Titan
+* Elch, Tundra
+* Eloko
+* Espagra, Berg
+* Espagra, Brachen
+* Espagra, Dschungel
+* Espagra, Sumpf
+* Espagra, Todesmeer
+* Falke, Silber
+* Falke, Wach
+* Feuerschuppe
+* Gelteckin
+* Gorgone
+* Hundertfüsser, Schreckens
+* Jacoti
+* Jacoti, Albino
+* Käfer, Präriegräber
+* Käfer, Tundra
+* Kalmar, Sumpf
+* Kharefya
+* Koloss
+* Kotiili
+* Kranich, Nebel
+* Krokodil, Dschungel
+* Kröte, Dornen
+* Magmabestie
+* Mamont
+* Mastrylith
+* Oger, Sumpf
+* Ogerzwilling, Sumpf
+* Panther, Zwielicht
+* Salamander, Todesmeer
+* Schildkröte, Inferno
+* Schleicher
+* Schneevogel
+* Simargl
+* Skorpion, Knochenknacker - Ausgewachsen
+* Skorpion, Knochenknacker - Jungtier
+* Skorpion, Knochenknacker - Larve
+* Skorpion, Nachtschreck
+* Spinne, Kaer
+* Strakkonya
+* Sumpfdrescher
+* Triplikant
+* Troll, Wald
+* Ufghant, Ausgewachsen
+* Ufghant, Bulle
+* Viraas
+* Wildschwein, Blut
+* Wildschwein, Klingen
+* Wolf, Schatten
+* Wolf, Winter
+* Wolkenvogel, Ausgewachsen
+* Wolkenvogel, Junges
+* Zentaur, Carad
+
+### Dämonen
+* Dil‘kava
+* Düsterschwingen
+* Ehrlgren, Robiech
+* Erhlgren, Draamf
+* Erhlgren, Kaschrek
+* Erhlgren, Kruhz
+* Feuergeist
+* Fleischbestie
+* Ghul, Pest
+* Groteske
+* Kaerkriecher
+* Knochenlose
+* Nachtmahr
+* Nightworm
+* Norikot
+* Phantomkind
+* Schädelfurie
+* Schatten
+* Schemenpirscher
+* Todloser Plünderer
+* Trauerwächter
+* Träumer
+* Untier
+* Verruchter Wicht
+* Windvettel
+
+### Häufige Dämonen
+* Blähform, Grössere
+* Blutformer
+* Elendswurm
+* Flügelschinder, Grösserer
+* Gharmek, Grösserer
+* Gleitschatten, Grösserer
+* Knirscher, Grabschwanz
+* Knirscher, Kieferbrecher
+* Knirscher, Schlitzhorn
+* Knirscher, Stachelpirsch
+* Knirscher, Tiefenkriecher
+* Knirscher, Wirbel
+* Kristallwesen, Grösseres
+* Wurmschädel, Grösserer
