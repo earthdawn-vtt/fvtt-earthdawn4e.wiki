@@ -601,110 +601,167 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 ## Akteure
 ### Kreaturen
-* Adler, Feuer
-* Afanc
-* Alraune
-* Affe, Schrecken
-* Azijin
-* Brachen-Ameisenlöwe
-* Bär, Honig
-* Broccha
-* Broccha
-* Egel, Titan
-* Elch, Tundra
-* Eloko
-* Espagra, Berg
-* Espagra, Brachen
-* Espagra, Dschungel
-* Espagra, Sumpf
-* Espagra, Todesmeer
-* Falke, Silber
-* Falke, Wach
-* Feuerschuppe
-* Gelteckin
-* Gorgone
-* Hundertfüsser, Schreckens
-* Jacoti
-* Jacoti, Albino
-* Käfer, Präriegräber
-* Käfer, Tundra
-* Kalmar, Sumpf
-* Kharefya
-* Koloss
-* Kotiili
-* Kranich, Nebel
-* Krokodil, Dschungel
-* Kröte, Dornen
-* Magmabestie
-* Mamont
-* Mastrylith
-* Oger, Sumpf
-* Ogerzwilling, Sumpf
-* Panther, Zwielicht
-* Salamander, Todesmeer
-* Schildkröte, Inferno
-* Schleicher
-* Schneevogel
-* Simargl
-* Skorpion, Knochenknacker - Ausgewachsen
-* Skorpion, Knochenknacker - Jungtier
-* Skorpion, Knochenknacker - Larve
-* Skorpion, Nachtschreck
-* Spinne, Kaer
-* Strakkonya
-* Sumpfdrescher
-* Triplikant
-* Troll, Wald
-* Ufghant, Ausgewachsen
-* Ufghant, Bulle
-* Viraas
-* Wildschwein, Blut
-* Wildschwein, Klingen
-* Wolf, Schatten
-* Wolf, Winter
-* Wolkenvogel, Ausgewachsen
-* Wolkenvogel, Junges
-* Zentaur, Carad
+* Adler, Feuer ✔️ 
+* Afanc ✔️ 
+* Alraune ✔️ 
+* Affe, Schrecken ✔️ 
+* Azijin ✔️ 
+* Brachen-Ameisenlöwe ✔️ 
+* Bär, Honig ✔️ 
+* Broccha ✔️ 
+* Broccha ✔️ 
+* Egel, Titan ✔️ 
+* Elch, Tundra ✔️ 
+* Eloko ✔️ 
+* Espagra, Berg ✔️ 
+* Espagra, Brachen ✔️ 
+* Espagra, Dschungel ✔️ 
+* Espagra, Sumpf ✔️ 
+* Espagra, Todesmeer ✔️ 
+* Falke, Silber ✔️ 
+* Falke, Wach ✔️ 
+* Feuerschuppe ✔️ 
+* Gelteckin ✔️ 
+* Gorgone ✔️ 
+* Hundertfüsser, Schreckens ✔️ 
+* Jacoti ✔️ 
+* Jacoti, Albino ✔️ 
+* Käfer, Präriegräber ✔️ 
+* Käfer, Tundra ✔️ 
+* Kalmar, Sumpf ✔️ 
+* Kharefya ✔️ 
+* Koloss ✔️ 
+* Kotiili ✔️ 
+* Kranich, Nebel ✔️ 
+* Krokodil, Dschungel ✔️ 
+* Kröte, Dornen ✔️ 
+* Magmabestie ✔️ 
+* Mamont ✔️ 
+* Mastrylith ✔️ 
+* Oger, Sumpf ✔️ 
+* Ogerzwilling, Sumpf ✔️ 
+* Panther, Zwielicht ✔️ 
+* Salamander, Todesmeer ✔️ 
+* Schildkröte, Inferno ✔️ 
+* Schleicher ✔️ 
+* Schneevogel ✔️ 
+* Simargl ✔️ 
+* Skorpion, Knochenknacker - Ausgewachsen ✔️ 
+* Skorpion, Knochenknacker - Jungtier ✔️ 
+* Skorpion, Knochenknacker - Larve ✔️ 
+* Skorpion, Nachtschreck ✔️ 
+* Spinne, Kaer ✔️ 
+* Strakkonya ✔️ 
+* Sumpfdrescher ✔️ 
+* Triplikant ✔️ 
+* Troll, Wald ✔️ 
+* Ufghant, Ausgewachsen ✔️ 
+* Ufghant, Bulle ✔️ 
+* Viraas ✔️ 
+* Wildschwein, Blut ✔️ 
+* Wildschwein, Klingen ✔️ 
+* Wolf, Schatten ✔️ 
+* Wolf, Winter ✔️ 
+* Wolkenvogel, Ausgewachsen ✔️ 
+* Wolkenvogel, Junges ✔️ 
+* Zentaur, Carad ✔️ 
 
 ### Dämonen
-* Dil‘kava
-* Düsterschwingen
-* Ehrlgren, Robiech
-* Erhlgren, Draamf
-* Erhlgren, Kaschrek
-* Erhlgren, Kruhz
-* Feuergeist
-* Fleischbestie
-* Ghul, Pest
-* Groteske
-* Kaerkriecher
-* Knochenlose
-* Nachtmahr
-* Nightworm
-* Norikot
-* Phantomkind
-* Schädelfurie
-* Schatten
-* Schemenpirscher
-* Todloser Plünderer
-* Trauerwächter
-* Träumer
-* Untier
-* Verruchter Wicht
-* Windvettel
+* Dil‘kava ✔️ 
+* Düsterschwingen ✔️ 
+* Ehrlgren, Robiech ✔️ 
+* Erhlgren, Draamf ✔️ 
+* Erhlgren, Kaschrek ✔️ 
+* Erhlgren, Kruhz ✔️ 
+* Feuergeist ✔️ 
+* Fleischbestie ✔️ 
+* Ghul, Pest ✔️ 
+* Groteske ✔️ 
+* Kaerkriecher ✔️ 
+* Knochenlose ✔️ 
+* Nachtmahr ✔️ 
+* Nightworm ✔️ 
+* Norikot ✔️ 
+* Phantomkind ✔️ 
+* Schädelfurie ✔️ 
+* Schatten ✔️ 
+* Schemenpirscher ✔️ 
+* Todloser Plünderer ✔️ 
+* Trauerwächter ✔️ 
+* Träumer ✔️ 
+* Untier ✔️ 
+* Verruchter Wicht ✔️ 
+* Windvettel ✔️ 
 
 ### Häufige Dämonen
-* Blähform, Grössere
-* Blutformer
-* Elendswurm
-* Flügelschinder, Grösserer
-* Gharmek, Grösserer
-* Gleitschatten, Grösserer
-* Knirscher, Grabschwanz
-* Knirscher, Kieferbrecher
-* Knirscher, Schlitzhorn
-* Knirscher, Stachelpirsch
-* Knirscher, Tiefenkriecher
-* Knirscher, Wirbel
-* Kristallwesen, Grösseres
-* Wurmschädel, Grösserer
+* Blähform, Grössere ✔️ 
+* Blutformer ✔️ 
+* Elendswurm ✔️ 
+* Flügelschinder, Grösserer ✔️ 
+* Gharmek, Grösserer ✔️ 
+* Gleitschatten, Grösserer ✔️ 
+* Knirscher, Grabschwanz ✔️ 
+* Knirscher, Kieferbrecher ✔️ 
+* Knirscher, Schlitzhorn ✔️ 
+* Knirscher, Stachelpirsch ✔️
+* Knirscher, Tiefenkriecher ✔️ 
+* Knirscher, Wirbel ✔️ 
+* Kristallwesen, Grösseres ✔️ 
+* Wurmschädel, Grösserer ✔️ 
+
+## Masken
+Aktuell können Masken noch nicht auf Akteure gezogen werden um automatisch neue zu generieren, das folgt in kürze
+* Anführer - Häuptling
+* Anführer - Kriegsherr
+* Astral - Ätherisch
+* Astral - Empyreisch
+* Astral - Erwacht
+* Elementar - Auf Erde Eingestimmt
+* Elementar - Auf Feuer Eingestimmt
+* Elementar - Auf Holz Erfüllt
+* Elementar - Auf Kälte Eingestimmt
+* Elementar - Auf Kristall Eingestimmt
+* Elementar - Auf Luft Eingestimmt
+* Elementar - Auf Metall Eingestimmt
+* Elementar - Auf Sturm Eingestimmt
+* Elementar - Auf Wasser Eingestimmt
+* Elementar - Von Erde Durchdrungen
+* Elementar - Von Erde Erfüllt
+* Elementar - Von Feuer Durchdrungen
+* Elementar - Von Feuer Erfüllt
+* Elementar - Von Holz Durchdrungen
+* Elementar - Von Holz Erfüllt
+* Elementar - Von Kälte Durchdrungen
+* Elementar - Von Kälte Erfüllt
+* Elementar - Von Kristall Durchdrungen
+* Elementar - Von Kristall Erfüllt
+* Elementar - Von Luft Durchdrungen
+* Elementar - Von Luft Erfüllt
+* Elementar - Von Metall Durchdrungen
+* Elementar - Von Metall Erfüllt
+* Elementar - Von Sturm Durchdrungen
+* Elementar - Von Sturm Erfüllt
+* Elementar - Von Wasser Durchdrungen
+* Elementar - Von Wasser Erfüllt
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
