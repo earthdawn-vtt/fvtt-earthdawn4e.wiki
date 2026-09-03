@@ -711,57 +711,74 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 ## Masken
 Aktuell können Masken noch nicht auf Akteure gezogen werden um automatisch neue zu generieren, das folgt in kürze
-* Anführer - Häuptling
-* Anführer - Kriegsherr
-* Astral - Ätherisch
-* Astral - Empyreisch
-* Astral - Erwacht
-* Elementar - Auf Erde Eingestimmt
-* Elementar - Auf Feuer Eingestimmt
-* Elementar - Auf Holz Erfüllt
-* Elementar - Auf Kälte Eingestimmt
-* Elementar - Auf Kristall Eingestimmt
-* Elementar - Auf Luft Eingestimmt
-* Elementar - Auf Metall Eingestimmt
-* Elementar - Auf Sturm Eingestimmt
-* Elementar - Auf Wasser Eingestimmt
-* Elementar - Von Erde Durchdrungen
-* Elementar - Von Erde Erfüllt
-* Elementar - Von Feuer Durchdrungen
-* Elementar - Von Feuer Erfüllt
-* Elementar - Von Holz Durchdrungen
-* Elementar - Von Holz Erfüllt
-* Elementar - Von Kälte Durchdrungen
-* Elementar - Von Kälte Erfüllt
-* Elementar - Von Kristall Durchdrungen
-* Elementar - Von Kristall Erfüllt
-* Elementar - Von Luft Durchdrungen
-* Elementar - Von Luft Erfüllt
-* Elementar - Von Metall Durchdrungen
-* Elementar - Von Metall Erfüllt
-* Elementar - Von Sturm Durchdrungen
-* Elementar - Von Sturm Erfüllt
-* Elementar - Von Wasser Durchdrungen
-* Elementar - Von Wasser Erfüllt
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Anführer - Häuptling ✔️ 
+* Anführer - Kriegsherr ✔️ 
+* Astral - Ätherisch ✔️ 
+* Astral - Empyreisch ✔️ 
+* Astral - Erwacht ✔️ 
+* Elementar - Auf Erde Eingestimmt ✔️ 
+* Elementar - Auf Feuer Eingestimmt ✔️ 
+* Elementar - Auf Holz Erfüllt ✔️ 
+* Elementar - Auf Kälte Eingestimmt ✔️ 
+* Elementar - Auf Kristall Eingestimmt ✔️ 
+* Elementar - Auf Luft Eingestimmt ✔️ 
+* Elementar - Auf Metall Eingestimmt ✔️ 
+* Elementar - Auf Sturm Eingestimmt ✔️ 
+* Elementar - Auf Wasser Eingestimmt ✔️ 
+* Elementar - Von Erde Durchdrungen ✔️ 
+* Elementar - Von Erde Erfüllt ✔️ 
+* Elementar - Von Feuer Durchdrungen ✔️ 
+* Elementar - Von Feuer Erfüllt ✔️ 
+* Elementar - Von Holz Durchdrungen ✔️ 
+* Elementar - Von Holz Erfüllt ✔️ 
+* Elementar - Von Kälte Durchdrungen ✔️ 
+* Elementar - Von Kälte Erfüllt ✔️ 
+* Elementar - Von Kristall Durchdrungen ✔️ 
+* Elementar - Von Kristall Erfüllt ✔️ 
+* Elementar - Von Luft Durchdrungen ✔️ 
+* Elementar - Von Luft Erfüllt ✔️ 
+* Elementar - Von Metall Durchdrungen ✔️ 
+* Elementar - Von Metall Erfüllt ✔️ 
+* Elementar - Von Sturm Durchdrungen ✔️ 
+* Elementar - Von Sturm Erfüllt ✔️ 
+* Elementar - Von Wasser Durchdrungen ✔️ 
+* Elementar - Von Wasser Erfüllt ✔️ 
+* Elite Reittier ✔️ 
+* Giftig - Giftig ✔️ 
+* Giftig - Schädlich ✔️ 
+* Giftig - Toxisch ✔️ 
+* Grösse - Baby ✔️ 
+* Grösse - Gewaltig ✔️ 
+* Grösse - Gross ✔️ 
+* Größe - Jungtier ✔️ 
+* Grösse - Klein ✔️ 
+* Grösse - Riesig ✔️ 
+* Heimlich - Schatten ✔️ 
+* Heimlich - Verhüllt ✔️ 
+* Heimlich - Verschleiert ✔️ 
+* Kadaverhaft - Geringfügig ✔️ 
+* Kadaverhaft - Moderat ✔️ 
+* Kadaverhaft - Stark ✔️ 
+* Korrumpiert - Abweichend ✔️ 
+* Korrumpiert - Deformiert ✔️ 
+* Korrumpiert - Grausig ✔️ 
+* Korrumpiert - Grotesk ✔️ 
+* Korrumpiert - Monströs ✔️ 
+* Korrumpiert - Schreckenerregend ✔️ 
+* Rudeltaktiken - Phalanx ✔️ 
+* Rudeltaktiken - Scherge ✔️ 
+* Rudeltaktiken - Soldat ✔️ 
+* Schnell - Flink ✔️ 
+* Schnell - Schnell ✔️ 
+* Schnell - Wieselflink ✔️ 
+* Skeletthaft - Ausgemergelt ✔️ 
+* Skeletthaft - knochig ✔️ 
+* Skeletthaft - Verknöchert ✔️ 
+* Skeletthaft - Versteinert ✔️ 
+* Untot - Frisch ✔️ 
+* Untot - Ranzig ✔️ 
+* Untot - Verfault ✔️ 
+* Untot - Verrottet ✔️ 
+* Zauberentziehend - Geringfügig ✔️ 
+* Zauberentziehend - Moderat ✔️ 
+* Zauberentziehend - Stark ✔️ 
