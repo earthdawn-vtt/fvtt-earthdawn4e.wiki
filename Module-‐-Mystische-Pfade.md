@@ -30,15 +30,18 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Segler ✔️ 
 
 ## Pfade
-* Ausgestoßener
-* Befreier
-* Bote
-* Bruder des Steins
+* Ausgestoßener ✔️ 
+* Befreier ✔️ 
+* Bote ✔️ 
+* Bruder des Steins ✔️ 
 * Dämonenjäger
 * Feueresser
 * Gelehrter
 * Geselle
 * Läuterer
+* Schwanztänzer
+* Schwanztänzer
+* Schwanztänzer
 * Schwanztänzer
 * Waldläufer
 * Windmeister
