@@ -208,91 +208,88 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 
 
 
-
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+## Kniffe
+* Aufstacheln
+* Mückenstich
+* Reizender Angriff
+* Schwirren
+* Zur Weissglut treiben
+* Lektor
+* Historiker
+* Dämoneninterferenz
+* Äthergeist
+* Klare Sicht
+* Lauschen
+* Tragende Stimmen
+* Die Ehre des Ausgestossenen
+* Die Erlösung des Ausgestossenen
+* Unerbittlicher Ausgestossener
+* Ungebeugter Ausgestossener
+* Unnachgiebiger Ausgestossener
+* Feurige Vorführung
+* Aufstand
+* Inquisition der Tyrannen
+* Kreuzzug für die Freiheit
+* Rache des Befreiers
+* Sich Einfügen
+* Vergeltung des Befreiers
+* Widerspruch Säen
+* Bindungsgeheimnisse
+* Bindungsgeheimnisse (Ascher)
+* Bindungsgeheimnisse (Chajakto)
+* Bindungsgeheimnisse (Channa)
+* Bindungsgeheimnisse (Cresk)
+* Bindungsgeheimnisse (Dorniger Maeris)
+* Bindungsgeheimnisse (Firish)
+* Bindungsgeheimnisse (Pirsis)
+* Bindungsgeheimnisse (Pyre)
+* Bindungsgeheimnisse (Questrel)
+* Bindungsgeheimnisse (Yvns)
+* Investigative Expertise
+* Peer-Review
+* Blick des Abgrunds
+* Flussbeine
+* Luftsegeln
+* Mitreissende Strömung
+* Segeln
+* Ausdauer des Boten
+* Beharrlichkeit des Boten
+* Die Botschaft Sehen
+* Die Runde machen
+* Eid des Boten
+* Ermutigung des Boten
+* Fadenscheinige Höflichkeiten
+* Gesichtsloser Bote
+* Pflicht des Boten
+* Brennende Stärke
+* Affinität zu Erdelementaren
+* Erdbruder
+* Erdgespür
+* Erdumhang
+* Kraft des Steins
+* Stabilität des Steins
+* Steinfleisch
+* Widerstandsfähigkeit des Steins
+* Dokument Übertragen
+* Quelle des Wissens
+* Ch’tard-Fersendrehung
+* Ch’tard-Schlag
+* Ch’tard-Stich
+* Doppelter Schnitt
+* Korrumpierung Spüren
+* Alle Gefesselt
+* Auflösender Schlag
+* Baggi Formen
+* Blähform Aufstechen
+* Gejagter Jäger
+* Gezücht Abstechen
+* Ihre Schwäche ist meine Stärke
+* Mustererkennung
+* Nie Getäuscht
+* Schlag gegen die Dunkelheit
+* Verteidigung gegen die Dunkelheit
+* Wissen ist Macht
+* Wunderschöner Angriff
 * 
 * 
 * 
