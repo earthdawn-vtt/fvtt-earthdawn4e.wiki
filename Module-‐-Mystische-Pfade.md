@@ -320,30 +320,30 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Reichtum der Erde
 * Reinigung Verstärken
 * Wildwuchs
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Bebengespür
+* Erdbewusstsein
+* Erdexkursion
+* Erdlauf
+* Reise durch die Erde
+* Steinwandeln
+* Gruppen-Alibi
+* Gut Vernetzt
+* Improvisiertes Alibi
+* Lektionen in Höflichkeit
+* Bestechung
+* Erzitternder Stein
+* Fallende Felsen
+* Flügelbeherrschung
+* Geist entdecken
+* Gift Mischen
+* Schwanzverteidigung
+* Stärke der Bronze
+* Stärke des Eisens
+* Stärke des stahls
+* Steinschlag
+* Sturzbeherrschung
+* Verschiebende Erde
+* Windbeherrschung
 * 
 * 
 * 
