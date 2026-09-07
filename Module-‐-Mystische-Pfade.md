@@ -290,6 +290,150 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Verteidigung gegen die Dunkelheit
 * Wissen ist Macht
 * Wunderschöner Angriff
+* Den Tanz anführen
+* Edo-Fall
+* Edo-Federschritt
+* Greifschwanz
+* Langsamer Tanz
+* Schneller Schritt
+* Eiserne Standhaftigkeit
+* Eisernes Durchhaltevermögen
+* Energiereserven
+* Expositionsresistenz
+* Gesenkte Höhe
+* Unermüdliche Ausdauer
+* Unermüdlicher Geist
+* Herz Härten
+* Gefolgschaft Spüren
+* Leidenschaft Spüren
+* Mal der Gefangenschaft
+* Mal der Sklaverei
+* Manipulation Spüren
+* Voreingenommenheit Beiseitelegen
+* Irdene Rüstung
+* Stille des Steins
+* Erdheilung
+* Erdschlummer
+* Erdstrukturverbindung
+* Geteiltes Band, Geteiltes Blut
+* Rächer der Erde
+* Reichtum der Erde
+* Reinigung Verstärken
+* Wildwuchs
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
