@@ -394,12 +394,12 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Flammen der Schlacht
 * Herausforderung der Ka’tosh
 * Sengender Atem
-* 
-* 
-* 
-* 
-* 
-* 
+* Fliegerass
+* Lauf durch das Blätterdach
+* Leicht wie ein Blatt
+* Die Führung übernehmen
+* Dämonensucher
+* Kreisender Beobachter
 * 
 * 
 * 
