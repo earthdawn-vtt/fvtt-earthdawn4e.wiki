@@ -386,14 +386,14 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Unauffälliger Schritt
 * Unauffälliger Umhang
 * Verborgene Verbündete
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Geteilter Zorn
+* Wärmendes Lachen
+* Holzflügel
+* Holzhaut Teilen
+* Holztarnung
+* Flammen der Schlacht
+* Herausforderung der Ka’tosh
+* Sengender Atem
 * 
 * 
 * 
