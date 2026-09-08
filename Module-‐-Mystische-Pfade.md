@@ -344,48 +344,48 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Sturzbeherrschung
 * Verschiebende Erde
 * Windbeherrschung
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Brenne für dich
+* Brennender Gahad
+* Die Flammen schüren
+* Flammendes Inferno
+* Gahad Teilen
+* Immer wütend
+* Langsames Brennen
+* Leidenschaft Spüren
+* Brennende Einschüchterung
+* Brennendes Herz
+* Gahad Kontrollieren
+* Gahad Nutzen
+* Gahad Zügeln
+* Gemeinsamer Gahad
+* Harmonie mit dem Gahad
+* Navigation
+* Bibliothekar
+* Forschungsexpertise
+* Kollegen Beraten
+* Doppeldenk
+* Doppelsprech
+* Es beginnt mit einem Funken
+* Freier Geist
+* Gefolgschaft Spüren
+* Mal der Gefangenschaft
+* Mal der Sklaverei
+* Manipulation Spüren
+* Sklaven Spüren
+* Leidenschaft Entfachen
+* Geisterteam
+* Dämonensprache
+* Einsicht des Weisen
+* Kritisches Denken
+* Meister der Erinnerung
+* Praktisches Lernen
+* Angewandte Vielseitigkeit
+* Praktizierte Vielseitigkeit
+* Qualifizierte Vielseitigkeit
+* Hinterhaltstaktiken
+* Unauffälliger Schritt
+* Unauffälliger Umhang
+* Verborgene Verbündete
 * 
 * 
 * 
