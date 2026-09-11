@@ -400,6 +400,212 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Die Führung übernehmen
 * Dämonensucher
 * Kreisender Beobachter
+* Berührung des Läuterers
+* Mit der Wurzel Ausreissen
+* Rache des Läuterers
+* Vergeltung des Läuterers
+* Vorzeichen des Läuterers
+* Fokussierte Läuterung
+* Läuternde Berührung
+* Beschaffenheit des Geländes
+* Dämonenblick
+* Aufrüttelnde Botschaft
+* Kryptische Chiffre
+* Nachricht Entziffern
+* Unauffindbare Chiffre
+* Unknackbare Chiffre
+* Verschleierte Chiffre
+* Verschlüsselung Verstärken
+* Versteckte Botschaft
+* Leuchtende Pracht
+* Mut des Mannschaftskameraden
+* Schüre mein Feuer
+* Stoizismus
+* Mitreissende Strömung
+* Fang mich doch
+* Geschwindigkeitsfreak
+* Geschwindigkeit tötet
+* Ich bin noch nicht fertig mit dir
+* Dämonenkraft Verdrängen
+* Geschosspfad
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 * 
 * 
 * 
