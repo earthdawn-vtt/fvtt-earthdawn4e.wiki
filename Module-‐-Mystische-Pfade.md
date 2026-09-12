@@ -428,46 +428,46 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Ich bin noch nicht fertig mit dir
 * Dämonenkraft Verdrängen
 * Geschosspfad
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Bitterer Geschmack
+* Dämon Aufspüren
+* Korrumpierung Tragen
+* Schwächende Ernte
+* Vergiftete Ernte
+* Flink wie der Wind
+* Flugmanöver
+* Schlüpfriger kleiner Teufel
+* Wegbereiter
+* Schneller Schwanz
+* Windschnitt
+* Navigation durch die Erde
+* Pfad - Ausgestoßener
+* Pfad - Befreier
+* Pfad - Bote
+* Pfad - Bruder des Steins
+* Pfad - Dämonenjäger
+* Pfad - Feueresser
+* Pfad - Gelehrter
+* Pfad - Geselle
+* Pfad - Läuterer
+* Pfad - Schwanztänzer
+* Pfad - Waldläufer
+* Pfad - Windmeister
+* Heilender Frost
+* Reinigende Kühle
+* Beharrlichkeit der Ka’tosh
+* Ka’tosh Umarmen
+* Ka’tosh Verkörpern
+* Rüge der Ka’tosh
+* Was Ka’tosh fordert
+* Alle Gefesselt
+* Auflösender Schlag
+* Baggi Formen
+* Blähform Aufstechen
+* Dämon Einschliessen
+* Korrumpierung Ausnutzen
+* Mustererkennung
+* Nie Getäuscht
+* Wunderschöner Angriff
 * 
 * 
 * 
