@@ -468,47 +468,47 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Mustererkennung
 * Nie Getäuscht
 * Wunderschöner Angriff
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Entfesselte Bande
+* Falsche Fesseln
+* Versteckter Aufstand
+* Ausgeglichener Tanz
+* Das Tempo bestimmen
+* Den Boden räumen
+* Entfesselter Tanz
+* Ch’tard-Schaden
+* Edo-Klaps
+* Flusslauf
+* Flusstanz
+* Schwanzschlag
+* Schwanzverteidigung
+* Shivoavara-Vorstoss
+* Skora-Drehung
+* Tieftaucher
+* Verbesserte Kiemen
+* Boot Steuern
+* Luftsegeln
+* Mitreissende Strömung
+* Seemannsbeine
+* Flüchtiger Tänzer
+* Shivoavara-Schlag
+* Shivoavara-Schnelligkeit
+* Shivoavara-Sprung
+* Tanz im Dunkeln
+* Schwanzfeger
+* Skora-Wanken
+* Einschnüren
+* Eiserner Schwanz
+* Flüchtiger Tänzer
+* Skora-Gleiten
+* Skora-Parade
+* Skora-Verteidigung
+* Stahltanz
+* Feuer-Einstimmung
+* Rudeldeckung
+* Rudelschlag
+* Sich Winden
+* Trittsicher
+* Wunden Lecken
 * 
 * 
 * 
