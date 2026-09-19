@@ -577,3 +577,59 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Netz Werfen
 * Schleppende Parade
 * Schwanzangriff
+
+## Zauberkniffe
+* Bergsteigen
+* Erweitertes Erde Widerstehen
+* Erweitertes Holz Widerstehen
+* Mächtige Filterung
+* Natürliche Formation
+* Reinigende Kraft
+* Explosives Wachstum
+* Reiche Ernte
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
