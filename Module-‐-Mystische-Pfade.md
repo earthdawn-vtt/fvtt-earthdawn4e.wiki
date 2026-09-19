@@ -523,139 +523,57 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Zauber für Waldläufer
 * Furchterregender Sturzflug
 * Täuschender Sturzflug
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* Gassenwissen
+* Gefährtengestalt erweitern
+* Gefährtengestalt formen
+* Gefährtengestalt modellieren
+* Geölter Blitz
+* Dämon Vertreiben
+* Geteilter Schmerz
+* Schläge Horten
+* Aufstacheln
+* Zur Weissglut treiben
+* Rückhandschlag
+* Affinität zu Holzelementaren
+* Nordal-Verteidiger
+* Resp ke Felyat
+* Resp ke Lavota
+* Resp ke Thiel
+* Resp ke Vardan
+* Retishay
+* Waldläufers Heimat
+* Waldläufers Jagd
+* Bedrängendes Blattwerk
+* Der Wald ist mein Sinn
+* Griff des Waldes
+* Blatt im Wind
+* Der Wald kennt meine Freunde
+* Der Wald kennt meine Füsse
+* Feind des Hofes
+* Lauf durch das Blätterdach
+* Leicht wie ein Blatt
+* Wald Durchqueren
+* Waldexkursion
+* Waldsprung
+* Abweichende Gestalt
+* Adaptive Gestalt
+* Metamorphose
+* Schnelle Verschiebung
+* Vielseitige Gestalt
+* Überlebenskünstler
+* Lästige kleine …
+* Maz-Shyera-tis
+* Niemals allein
+* Shyera-tis
+* Tod von oben
+* Windmeister-Ausbildung
+* Windmeister-Technik
+* Windmeisters Tanz
+* Windmeisters Unverwüstbarkeit
+* Windmeisters Vorteil
+* Windtanz
+* Wohlüberlegtes Zaubern
+* Fesselnder Umhang
+* Netz Werfen
+* Schleppende Parade
+* Schwanzangriff
