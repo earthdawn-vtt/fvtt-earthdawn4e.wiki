@@ -509,20 +509,20 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Sich Winden
 * Trittsicher
 * Wunden Lecken
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Astrale Gestalt verfolgen
+* Schlag des Jägers
+* Wegbereiter
+* Erdaufstieg
+* Feuer Kanalisieren
+* Verbesserte Zauber Lernen
+* Zauber für Befreier
+* Zauber für Boten
+* Zauber für Brüder des Steins
+* Zauber für Gelehrte
+* Zauber für Läuterer
+* Zauber für Waldläufer
+* Furchterregender Sturzflug
+* Täuschender Sturzflug
 * 
 * 
 * 
