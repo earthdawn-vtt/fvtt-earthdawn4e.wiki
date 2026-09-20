@@ -587,13 +587,13 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Reinigende Kraft
 * Explosives Wachstum
 * Reiche Ernte
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Befestigte Erneuerung
+* Kultivierte Erneuerung
+* Splitternder Speer
+* Tückischer Boden
+* Wyrmwaldspeer
+* Eingedämmte Explosion
+* Erneuerung der Erde
 * 
 * 
 * 
