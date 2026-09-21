@@ -594,42 +594,35 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Wyrmwaldspeer
 * Eingedämmte Explosion
 * Erneuerung der Erde
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Selektive Erschütterungen
+* Erdpassage
+* Der Kuss der Königin
+* Giftiges Geschoss
+* Im Würgegriff der Steinhand
+* Steinwand
+* Tödliches Gift
+* Knochenkreis Benennen
+* Knochenkreis Teilen
+* Schattenbox
+* Benannte Grabesbotschaft
+* Grabesbotschaft Transkribieren
+* Durchdringende Überwachung
+* Fernüberwachung
+* Blutverschlüsselung
+* Teil der Menge
+* Temporäre Tätowierung
+* Unaufdringliches Gesicht
+* Unverfänglicher Text
+* Verschlüsseltes Kommuniqué
+* Verschlüsselung Erweitern
+* Zweifel Beseitigen
+* Harmlose Geschäftigkeit
+* Niemand Dort
+* Chango!
+* Nichts im Ärmel
+* Stunden des Schweigens
+* Tage des Schweigens
+* Gefühle Beobachten
+* Sitzung Vollstopfen
+* Überlandreise
+* Erhöhte Erkenntnis
