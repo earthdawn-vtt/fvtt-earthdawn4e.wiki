@@ -626,3 +626,11 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Sitzung Vollstopfen
 * Überlandreise
 * Erhöhte Erkenntnis
+
+## Ausrüstung
+* Nodaltres
+* Rüstungen
+* Teilrüstungen
+* schilde
+* Nahkampfwaffen
+* Wurfwaffen
