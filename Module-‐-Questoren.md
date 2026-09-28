@@ -16,7 +16,7 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Chorrolis
 * Dis
 * Floranuus 
-* Garlen
+* Garlen ✔️ 
 * Jaspree
 * Lochost
 * Mynbruje
@@ -31,49 +31,49 @@ Modul unterstützt das neue System ed4e, keine weitere Unterstützung für das S
 * Alchemie ✔️ 
 * Ansporn ✔️ 
 * Arzt ✔️ 
-* Astendars Muse
-* Astendars Stimme
-* Astralsicht
-* Aufmerksamkeit
-* Bande Brechen
-* Bardenstimme
-* Beeindrucken
-* Befestigen
-* Besessenheit Wecken
-* Bestechung
-* Beweisanalyse
-* Bildende Kunst
-* Bleibender Eindruck
-* Blühen und Gedeihen
-* Büchergedächtnis
-* Detailorientierung
-* Diplomatie
-* Dis‘ Herausforderung
-* Eidetisches Gedächtnis
-* Einfluss Beenden
-* Einfluss Widerstehen
-* Einschüchternder Ruf
-* Einsicht der Passion
-* Eiserner Wille
-* Eleganter Abgang
-* Empathische Wahrnehmung
-* Empathischer Befehl
-* Energie in Bewegung
-* Entwaffnendes Lächeln
-* Ermutigende Redekunst
-* Erster Eindruck
-* Erwachende Liebe
-* Etikette
-* Fälschen
-* Feilschen
-* Flinke Hand
-* Floranuus‘ Schritt
-* Foltern
-* Forschen
-* Fotografisches Gedächtnis
-* Freund des Landes
-* Fruchtbare Zeiten
-* Führung
+* Astendars Muse ✔️
+* Astendars Stimme ✔️
+* Astralsicht ✔️
+* Aufmerksamkeit ✔️
+* Bande Brechen ✔️
+* Bardenstimme ✔️
+* Beeindrucken ✔️
+* Befestigen ✔️
+* Besessenheit Wecken ✔️
+* Bestechung ✔️
+* Beweisanalyse ✔️
+* Bildende Kunst ✔️
+* Bleibender Eindruck ✔️
+* Blühen und Gedeihen ✔️
+* Büchergedächtnis ✔️
+* Detailorientierung ✔️
+* Diplomatie ✔️
+* Dis‘ Herausforderung ✔️
+* Eidetisches Gedächtnis ✔️
+* Einfluss Beenden ✔️
+* Einfluss Widerstehen ✔️
+* Einschüchternder Ruf ✔️
+* Einsicht der Passion ✔️
+* Eiserner Wille ✔️
+* Eleganter Abgang ✔️
+* Empathische Wahrnehmung ✔️
+* Empathischer Befehl ✔️
+* Energie in Bewegung ✔️
+* Entwaffnendes Lächeln ✔️
+* Ermutigende Redekunst ✔️
+* Erster Eindruck ✔️
+* Erwachende Liebe ✔️
+* Etikette ✔️
+* Fälschen ✔️
+* Feilschen ✔️
+* Flinke Hand ✔️
+* Floranuus‘ Schritt ✔️
+* Foltern ✔️
+* Forschen ✔️
+* Fotografisches Gedächtnis ✔️
+* Freund des Landes ✔️
+* Fruchtbare Zeiten ✔️
+* Führung ✔️
 * Garlens Berührung
 * Garlens Linderung
 * Garlens Trost
