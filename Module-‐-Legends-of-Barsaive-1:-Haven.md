@@ -15,13 +15,13 @@ Dieses Modul enthält:
 * Makros
 * Wissensjournale
 
-Die aktuelle Version ist V14.1.0.
+Die aktuelle Version ist V14.0.0.
 
 Benötigt werden Foundry VTT V14 und das System ed4e.
 
 # Changelog (neueste Version zuerst)
 
-## Inhalte mit V14.1.0
+## Inhalte mit V14.0.0
 
 ### Journale
 
