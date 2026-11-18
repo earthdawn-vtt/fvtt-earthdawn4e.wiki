@@ -2,6 +2,11 @@ Das Moudle Legenden von Barsaive 1: Haven ist herausgegeben und erhältlich bei 
 
 Das Modul bringt den Schauplatz Haven und neun Abenteuer nach **Foundry VTT 14** mit dem System **Earthdawn 4 (`ed4e`)**. 
 
+Aktuelle Version ist V14.0.0
+
+## Änderungen mit V14.0.0
+Erstellung
+
 ## Inhalt
 
 | Dokumenttyp | Anzahl |
