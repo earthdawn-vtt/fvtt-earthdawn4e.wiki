@@ -2,10 +2,12 @@
 
 **Klingen** bringt die deutschsprachige Kampagne um die Klingen von Cara Fahd nach Foundry VTT. Das Modul ist für **Foundry VTT 14** mit dem System **Earthdawn 4 (`ed4e`)** aufbereitet.
 
-**Modulversion:** 14.0.0  
-**Modul-ID:** `earthdawnklingen`
+Aktuelle Version ist V14.0.0
 
-## Kampagne
+## Änderungen mit V14.0.0
+Erstellung
+
+### Kampagne
 
 Die Kampagne ist für sechs bis acht Adepten ausgelegt. Jedes der fünf Abenteuer lässt sich einzeln importieren und enthält sein Zwischenspiel, das Abenteuerkapitel, die zugeordneten Akteure und Items sowie die vorhandenen Szenen.
 
