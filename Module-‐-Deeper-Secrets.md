@@ -149,3 +149,18 @@ The module now supports the new system ed4e. The old system will not get any fur
 * 
 * 
 * 
+
+## Masks
+* Bone Walker — Extra Thread Upgrade [#4027](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/4027)
+* Enhanced Bone Walker (Ancient) [#4027](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/4027)
+* Enhanced Bone Walker (Astral)
+* Enhanced Bone Walker (Fast)
+* Enhanced Bone Walker (Flying)
+* Enhanced Bone Walker (Juggernaut) [#4027](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/4027)
+* Enhanced Bone Walker (Large) [#4027](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/4027), [#3760](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/issues/3760)
+* Enhanced Bone Walker (Spell-Draining)
+
+
+
+
+
