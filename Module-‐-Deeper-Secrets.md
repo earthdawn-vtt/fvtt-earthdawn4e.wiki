@@ -17,15 +17,6 @@ Current public version is [V14.0.0](https://r2.foundryvtt.com/packages-public/ed
 
 # Changelog (newest version first)
 
-## Changes with V14.1.0
-
-- Prepared the English update for Foundry VTT 14 and the ed4e system.
-- Consolidated the reference material into one Deeper Secrets journal with 50 pages.
-- Organized the content into ten compendia with matching cover banners.
-- Repointed world-specific links to compendium documents.
-- Stored Mob Mentality as a Power on the standalone entry and the five affected Actors.
-- Keyed Bone Walker mask power entries by their referenced Power Item IDs.
-
 ## Changes with V14.0.0
 
 - Updated module compatibility for Foundry VTT 14.
