@@ -10,6 +10,7 @@ If you have questions, suggestions, or issues with any of the English premium mo
 * [Travar - The Merchant City](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Travar-%E2%80%90-City-of-Merchants)
 * [Iopos - Lair of Deceit](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Iopos,-Lair-of-Deceit)
 * [Vasgothia](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Vasgothia)
+* [Elven nations}(https://github.com/earthdawn-vtt/fvtt-earthdawn4e/wiki/Module-%E2%80%90-Elven-Nations)
 
 * [Legends of Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legends-of-Barsaive-1:-Haven)
 * [Empty Thrones](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Empty-Thrones)
