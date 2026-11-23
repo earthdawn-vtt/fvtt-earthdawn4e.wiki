@@ -27,5 +27,6 @@
     - [Vasgothia](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Vasgothia)
     - Legends of Barsaive 1: Haven
     - [Empty Thrones](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Empty-Thrones)
+    - [Elven Nations](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/wiki/Module-%E2%80%90-Elven-Nations)
 - Manuals
   - [German Handbuch](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/German-Handbuch)
