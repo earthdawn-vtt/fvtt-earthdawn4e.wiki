@@ -1,22 +1,43 @@
 Das Module Mystische Pfade ist ein Module für Earthdawn basierend auf dem gleichnamigen Buch, herausgegeben und erhältlich bei [Ulisses Spiele F-shop](https://www.f-shop.de/virtual-tabletops/earthdawn-vtt/).
 
-Das Module enthält:
-* Der gesamte Textinhalt des Modules Mystische Pfade als Journal
-* Alle Disziplinen aus Mystische Pfade bis Kreis 15 enthalten
-* Alle Pfade aus Mystische Pfade
-* Alle Talente aus Mystische Pfade
-* Alle Fertigkeiten aus Mystische Pfade
-* Alle Ausrüstungsgegenstände aus Mystische Pfade
-* Alle Zauber aus Mystische Pfade inklusive Würfeltabellen
-* Beispielcharaktere aus Mystische Pfade
-* Die Bindungsgeheimnisse aus Mystische Pfade
-* Die Geister aus Mystische Pfade
-* Alle neuen Kräfte aus Mystische Pfade
-* Alle Kniffe aus Mystische Pfade
-* Alle Zauberkniffe aus Mystische Pfade
-* Alle Fadengegenstände aus Mystische Pfade
+Kompendien
 
-Aktuelle Version ist V14.0.0
+| Kompendium | Inhalt |
+| --- | --- |
+| Mystische Pfade | 20 Journale mit 122 Seiten |
+| Disziplinen | 4 Disziplinen und 14 besondere Fähigkeiten |
+| Pfade | 15 Pfade |
+| Talente | 67 Talente |
+| Fertigkeiten | 9 Fertigkeiten |
+| Zauber | 47 Zauber |
+| Kniffe | 369 Einträge, einschließlich der Kniffe für Bindungsgeheimnisse |
+| Zauberkniffe | 48 Zauberkniffe |
+| Bindungsgeheimnisse | 0 Einträge im Kompendium |
+| Waren | 98 Einträge |
+| Geister | 91 Akteure |
+| Kräfte | 23 Einträge |
+| Grimoire | 11 Würfeltabellen mit 135 Ergebnissen |
+| Wissen | 0 Journale |
+| Beispielcharaktere | 8 Akteure |
+| Makros | 0 Makros
+
+Aktuelle Version ist V14.1.0
+
+Änderungen mit V14.1.0
+
+- In Journalen und Itembeschreibungen wurden Verweise auf Journale, Items und Akteure aktualisiert. Auch Verweise aus Beispielcharakteren und Geistern wurden korrigiert.
+- Die elf Grimoire-Würfeltabellen aus der früheren deutschen Fassung sind wieder im Kompendium verfügbar. Ihre Ergebnisse verweisen auf die aktuellen Zauber und Tabellen.
+- Die Tokenbilder von zwei Hundegeistern greifen auf die deutsche Moduldatei zu.
+- Der Kniff **Verbesserte Zauber Lernen** verwendet die vom System erwartete ED-ID. Die ED-IDs der zwölf Pfadtalente wurden auf ihre Pfade abgestimmt. Der **Läuterer** hat seine eigene Zuordnung.
+- Der Grundkniff **Bindungsgeheimnisse** setzt **Beschwören** auf Mindestrang 6 voraus. **Eins mit der Botschaft** hat eine gültige ED-ID und die Voraussetzungen **Gegenstand Verbergen** auf Rang 10 und **Bote** auf Rang 9. Die englische Dublette dieses Kniffs wurde aus dem deutschen Kompendium entfernt.
+- Bei weiteren Kniffen wurden die zugehörigen Talente, Mindestränge und Voraussetzungen nach den deutschen Regeln korrigiert.
+- Die Geisterkräfte **Hinterhalt** und **Sturmangriff** haben Effekte für die manuelle Aktivierung. Fehleinträge für Erholungsproben in Karmaeffekten, Karmapools von Primatengeistern und veraltete Felder für globale Boni wurden korrigiert.
+- Die Willkommensmeldung erscheint für die Spielleitung beim ersten Start nach einem Modulupdate erneut.
+
+Modulübergreifende Verweise setzen voraus, dass die Module mit den verlinkten Kompendien in der Welt aktiviert sind.
+
+Für die automatische Übertragung der Effekte von Faden-Zauberstäben und Talismanstatuen fehlt derzeit die Unterstützung im System.
+
 
 ## Änderungen mit V14.0.0
 
