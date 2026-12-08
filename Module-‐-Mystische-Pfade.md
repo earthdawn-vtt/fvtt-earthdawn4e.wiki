@@ -25,18 +25,16 @@ Aktuelle Version ist V14.1.0
 
 Änderungen mit V14.1.0
 
-- In Journalen und Itembeschreibungen wurden Verweise auf Journale, Items und Akteure aktualisiert. Auch Verweise aus Beispielcharakteren und Geistern wurden korrigiert.
+- In Journalen und Itembeschreibungen wurden Links auf Journale, Items und Akteure aktualisiert. Auch Links aus Beispielcharakteren und Geistern wurden korrigiert.
 - Die elf Grimoire-Würfeltabellen aus der früheren deutschen Fassung sind wieder im Kompendium verfügbar. Ihre Ergebnisse verweisen auf die aktuellen Zauber und Tabellen.
-- Die Tokenbilder von zwei Hundegeistern greifen auf die deutsche Moduldatei zu.
+- Die Tokenbilder von zwei Hundegeistern greifen nun auf die deutsche Moduldatei zu.
 - Der Kniff **Verbesserte Zauber Lernen** verwendet die vom System erwartete ED-ID. Die ED-IDs der zwölf Pfadtalente wurden auf ihre Pfade abgestimmt. Der **Läuterer** hat seine eigene Zuordnung.
 - Der Grundkniff **Bindungsgeheimnisse** setzt **Beschwören** auf Mindestrang 6 voraus. **Eins mit der Botschaft** hat eine gültige ED-ID und die Voraussetzungen **Gegenstand Verbergen** auf Rang 10 und **Bote** auf Rang 9. Die englische Dublette dieses Kniffs wurde aus dem deutschen Kompendium entfernt.
 - Bei weiteren Kniffen wurden die zugehörigen Talente, Mindestränge und Voraussetzungen nach den deutschen Regeln korrigiert.
 - Die Geisterkräfte **Hinterhalt** und **Sturmangriff** haben Effekte für die manuelle Aktivierung. Fehleinträge für Erholungsproben in Karmaeffekten, Karmapools von Primatengeistern und veraltete Felder für globale Boni wurden korrigiert.
 - Die Willkommensmeldung erscheint für die Spielleitung beim ersten Start nach einem Modulupdate erneut.
 
-Modulübergreifende Verweise setzen voraus, dass die Module mit den verlinkten Kompendien in der Welt aktiviert sind.
-
-Für die automatische Übertragung der Effekte von Faden-Zauberstäben und Talismanstatuen fehlt derzeit die Unterstützung im System.
+Modulübergreifende Links setzen voraus, dass die Module mit den verlinkten Kompendien in der Welt aktiviert sind.
 
 
 ## Änderungen mit V14.0.0
