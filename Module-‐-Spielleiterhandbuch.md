@@ -8,7 +8,15 @@ Das Module enthält:
 * Zwei Szenen von Barsaive, eine mit allem Markierungen und eine ohne.
 * Ein Journal das den Textinhalt des Spielleiterhandbuches beinhaltet.
 
-Aktuelle Version ist V14.0.0
+# Änderungsübersicht (neueste Version zuerst)
+
+## Änderungen mit V14.1.0
+
+- Bild- und Tokenpfade führen zu den Dateien des deutschen Moduls.
+- Journalverweise führen zu den aktuellen Kompendien.
+- Giftregeln stehen bei den Akteuren und in ihren Kräften.
+- Barsaive-Karten sind in der aktiven Szenenebene hinterlegt.
+- Dschungelgreif Erschrecken wurde umbenannt in "Revierfurcht" um Überschneidungen mit anderen Kräften zu vermeiden.
 
 ## Änderungen mit V14.0.0
 
