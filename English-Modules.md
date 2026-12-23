@@ -14,3 +14,4 @@ If you have questions, suggestions, or issues with any of the English premium mo
 
 * [Legends of Barsaive 1: Haven](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Legends-of-Barsaive-1:-Haven)
 * [Empty Thrones](https://github.com/patrickmohrmann/earthdawn4eV2/wiki/Module-%E2%80%90-Empty-Thrones)
+* [Dance with the Serpent](https://github.com/earthdawn-vtt/fvtt-earthdawn4e/wiki/Module-%E2%80%90-Dance-with-the-Serpent)
