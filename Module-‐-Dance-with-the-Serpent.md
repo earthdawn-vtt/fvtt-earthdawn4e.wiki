@@ -10,8 +10,9 @@ This module brings the English-language Earthdawn Fourth Edition campaign Dance 
 **Module version 14.0.0** for Foundry VTT 14 and the Earthdawn Fourth Edition system (ed4e). Requires the Player’s Guide and Gamemaster’s Guide modules.
 
 - 26 journals with 516 pages
-- 13 scenes and 44 actors
-- 27 standalone items and 2 module-specific Active Effect templates
+- 13 scenes
+- 44 actors
+- 27 standalone items
 - One importable adventure
 
 # Changelog (newest version first)
